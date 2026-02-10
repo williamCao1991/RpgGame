@@ -1,3 +1,3 @@
 # CSC 450 - Low Budget Legend
 ## Created By...
-lead_developers = ["Austin C."]
+lead_developer = ["Austin C."]
