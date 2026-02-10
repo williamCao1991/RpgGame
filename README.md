@@ -1,2 +1,3 @@
-# CSC 450 - Team Project
-## Team Members
+# CSC 450 - Low Budget Legend
+## Created By...
+developers = ["Austin C.", "Jonathon K.", "Jovani R.", "Shane G.", William C."]
