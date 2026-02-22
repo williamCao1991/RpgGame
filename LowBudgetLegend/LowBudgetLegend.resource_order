@@ -1,4 +1,6 @@
 {
   "FolderOrderSettings":[],
-  "ResourceOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"Obj_Player","order":1,"path":"objects/Obj_Player/Obj_Player.yy",},
+  ],
 }
