@@ -2,6 +2,7 @@
   "FolderOrderSettings":[],
   "ResourceOrderSettings":[
     {"name":"Obj_Enemy","order":1,"path":"objects/Obj_Enemy/Obj_Enemy.yy",},
+    {"name":"Obj_Item","order":2,"path":"objects/Obj_Item/Obj_Item.yy",},
     {"name":"Golden_Scar","order":1,"path":"sprites/Golden_Scar/Golden_Scar.yy",},
   ],
 }
