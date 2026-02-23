@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"BackgroundMusic",
   "parent":{
-    "name":"LowBudgetLegend",
-    "path":"LowBudgetLegend.yyp",
+    "name":"Sounds",
+    "path":"folders/Sounds.yy",
   },
   "preload":false,
   "resourceType":"GMSound",
