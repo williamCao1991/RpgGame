@@ -24,5 +24,8 @@
     {"name":"spr_button","order":1,"path":"sprites/spr_button/spr_button.yy",},
     {"name":"Sprite24","order":2,"path":"sprites/Sprite24/Sprite24.yy",},
     {"name":"Desert_Map_Col","order":5,"path":"tilesets/Desert_Map_Col/Desert_Map_Col.yy",},
+    {"name":"Obj_Enemy","order":1,"path":"objects/Obj_Enemy/Obj_Enemy.yy",},
+    {"name":"Obj_Item","order":2,"path":"objects/Obj_Item/Obj_Item.yy",},
+    {"name":"Golden_Scar","order":1,"path":"sprites/Golden_Scar/Golden_Scar.yy",},
   ],
 }
