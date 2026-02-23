@@ -1,4 +1,18 @@
 {
-  "FolderOrderSettings":[],
-  "ResourceOrderSettings":[],
+  "FolderOrderSettings":[
+    {"name":"Fonts","order":4,"path":"folders/Fonts.yy",},
+    {"name":"Objects","order":2,"path":"folders/Objects.yy",},
+    {"name":"Rooms","order":1,"path":"folders/Rooms.yy",},
+    {"name":"Sprites","order":3,"path":"folders/Sprites.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"obj_button_achievements","order":5,"path":"objects/obj_button_achievements/obj_button_achievements.yy",},
+    {"name":"obj_button_newgame","order":1,"path":"objects/obj_button_newgame/obj_button_newgame.yy",},
+    {"name":"obj_button_parent","order":2,"path":"objects/obj_button_parent/obj_button_parent.yy",},
+    {"name":"obj_button_quit_game","order":3,"path":"objects/obj_button_quit_game/obj_button_quit_game.yy",},
+    {"name":"obj_button_settings","order":6,"path":"objects/obj_button_settings/obj_button_settings.yy",},
+    {"name":"obj_menu_title","order":4,"path":"objects/obj_menu_title/obj_menu_title.yy",},
+    {"name":"spr_button","order":1,"path":"sprites/spr_button/spr_button.yy",},
+    {"name":"Sprite24","order":2,"path":"sprites/Sprite24/Sprite24.yy",},
+  ],
 }
