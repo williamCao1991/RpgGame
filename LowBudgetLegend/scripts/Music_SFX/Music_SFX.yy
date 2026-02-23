@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"Music_SFX",
   "parent":{
-    "name":"LowBudgetLegend",
-    "path":"LowBudgetLegend.yyp",
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",
