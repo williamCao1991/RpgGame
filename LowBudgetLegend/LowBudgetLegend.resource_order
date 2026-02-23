@@ -1,14 +1,5 @@
 {
-  "FolderOrderSettings":[
-
-    {"name":"Fonts","order":4,"path":"folders/Fonts.yy",},
-    {"name":"Objects","order":2,"path":"folders/Objects.yy",},
-    {"name":"Rooms","order":1,"path":"folders/Rooms.yy",},
-    {"name":"Scripts","order":5,"path":"folders/Scripts.yy",},
-    {"name":"Sounds","order":6,"path":"folders/Sounds.yy",},
-    {"name":"Sprites","order":3,"path":"folders/Sprites.yy",}
-
-  ],
+  "FolderOrderSettings":[],
   "ResourceOrderSettings":[
     {"name":"obj_button_achievements","order":5,"path":"objects/obj_button_achievements/obj_button_achievements.yy",},
     {"name":"obj_button_newgame","order":1,"path":"objects/obj_button_newgame/obj_button_newgame.yy",},
