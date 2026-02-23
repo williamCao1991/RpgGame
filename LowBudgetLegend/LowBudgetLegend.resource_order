@@ -1,11 +1,13 @@
 {
   "FolderOrderSettings":[
+
     {"name":"Fonts","order":4,"path":"folders/Fonts.yy",},
     {"name":"Objects","order":2,"path":"folders/Objects.yy",},
     {"name":"Rooms","order":1,"path":"folders/Rooms.yy",},
     {"name":"Scripts","order":5,"path":"folders/Scripts.yy",},
     {"name":"Sounds","order":6,"path":"folders/Sounds.yy",},
     {"name":"Sprites","order":3,"path":"folders/Sprites.yy",}
+
   ],
   "ResourceOrderSettings":[
     {"name":"obj_button_achievements","order":5,"path":"objects/obj_button_achievements/obj_button_achievements.yy",},
@@ -17,10 +19,16 @@
     {"name":"spr_button","order":1,"path":"sprites/spr_button/spr_button.yy",},
     {"name":"Sprite24","order":2,"path":"sprites/Sprite24/Sprite24.yy",},
     {"name":"obj_controller","order":7,"path":"objects/obj_controller/obj_controller.yy",},
+    {"name":"Obj_Npc","order":8,"path":"objects/Obj_Npc/Obj_Npc.yy",},
+    {"name":"Obj_Player","order":1,"path":"objects/Obj_Player/Obj_Player.yy",},
     {"name":"Music_SFX","order":3,"path":"scripts/Music_SFX/Music_SFX.yy",},
     {"name":"SaveData","order":6,"path":"scripts/SaveData/SaveData.yy",},
     {"name":"BackgroundMusic","order":5,"path":"sounds/BackgroundMusic/BackgroundMusic.yy",},
     {"name":"HurtSFX","order":4,"path":"sounds/HurtSFX/HurtSFX.yy",},
+<<<<<<< HEAD
+  ],
+=======
     {"name":"Obj_Player","order":8,"path":"objects/Obj_Player/Obj_Player.yy",}
   ]
+>>>>>>> main
 }
