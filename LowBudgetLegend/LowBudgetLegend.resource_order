@@ -19,8 +19,10 @@
     {"name":"Room1","order":1,"path":"rooms/Room1/Room1.yy",},
     {"name":"SaveData","order":1,"path":"scripts/SaveData/SaveData.yy",},
     {"name":"HurtSFX","order":1,"path":"sounds/HurtSFX/HurtSFX.yy",},
-    {"name":"Desert_Map","order":3,"path":"sprites/Desert_Map/Desert_Map.yy",},
+    {"name":"Desert_Map_Barriers_Sprite","order":4,"path":"sprites/Desert_Map_Barriers_Sprite/Desert_Map_Barriers_Sprite.yy",},
+    {"name":"Desert_Map_Sprite","order":3,"path":"sprites/Desert_Map_Sprite/Desert_Map_Sprite.yy",},
     {"name":"spr_button","order":1,"path":"sprites/spr_button/spr_button.yy",},
     {"name":"Sprite24","order":2,"path":"sprites/Sprite24/Sprite24.yy",},
+    {"name":"Desert_Map_Col","order":5,"path":"tilesets/Desert_Map_Col/Desert_Map_Col.yy",},
   ],
 }
