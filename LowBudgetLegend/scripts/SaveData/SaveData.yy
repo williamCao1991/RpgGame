@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"SaveData",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"SaveData",
+  "parent":{
+    "name":"LowBudgetLegend",
+    "path":"LowBudgetLegend.yyp",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

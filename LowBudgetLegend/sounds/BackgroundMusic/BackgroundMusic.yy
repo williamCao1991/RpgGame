@@ -1,0 +1,26 @@
+{
+  "$GMSound":"v2",
+  "%Name":"BackgroundMusic",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "channelFormat":0,
+  "compression":0,
+  "compressionQuality":4,
+  "conversionMode":0,
+  "duration":100.493065,
+  "exportDir":"",
+  "name":"BackgroundMusic",
+  "parent":{
+    "name":"LowBudgetLegend",
+    "path":"LowBudgetLegend.yyp",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"BackgroundMusic.mp3",
+  "volume":1.0,
+}
