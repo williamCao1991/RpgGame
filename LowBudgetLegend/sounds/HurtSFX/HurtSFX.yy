@@ -14,8 +14,8 @@
   "exportDir":"",
   "name":"HurtSFX",
   "parent":{
-    "name":"Sounds",
-    "path":"folders/Sounds.yy",
+    "name":"LowBudgetLegend",
+    "path":"LowBudgetLegend.yyp",
   },
   "preload":false,
   "resourceType":"GMSound",

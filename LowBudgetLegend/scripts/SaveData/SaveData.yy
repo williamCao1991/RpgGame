@@ -5,8 +5,8 @@
   "isDnD":false,
   "name":"SaveData",
   "parent":{
-    "name":"Scripts",
-    "path":"folders/Scripts.yy",
+    "name":"LowBudgetLegend",
+    "path":"LowBudgetLegend.yyp",
   },
   "resourceType":"GMScript",
   "resourceVersion":"2.0",
