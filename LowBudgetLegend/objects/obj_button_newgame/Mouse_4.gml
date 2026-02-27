@@ -6,6 +6,6 @@ event_inherited();
 /// @DnDAction : YoYo Games.Rooms.Go_To_Room
 /// @DnDVersion : 1
 /// @DnDHash : 53D9741A
-/// @DnDArgument : "room" "Room2"
-/// @DnDSaveInfo : "room" "Room2"
-room_goto(Room2);
+/// @DnDArgument : "room" "Room1"
+/// @DnDSaveInfo : "room" "Room1"
+room_goto(Room1);
