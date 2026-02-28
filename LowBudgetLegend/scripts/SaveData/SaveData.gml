@@ -13,5 +13,5 @@ function SaveData()
     // Pretend to save player + map data
     global.saveMessage = "Saved successfully!";
 
-if room = Room1 {global.StageData = _roomStruct = global.StageData.Room1;}
+if room = Room1 { _roomStruct = global.StageData.Room1;}
 }
