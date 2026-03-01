@@ -5,16 +5,17 @@
   "managed":true,
   "name":"obj_achievement3",
   "overriddenProperties":[
-    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_achievment_parent","path":"objects/obj_achievment_parent/obj_achievment_parent.yy",},"propertyId":{"name":"achievement_title","path":"objects/obj_achievment_parent/obj_achievment_parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"The Next Town Over",},
-    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_achievment_parent","path":"objects/obj_achievment_parent/obj_achievment_parent.yy",},"propertyId":{"name":"achievement_desc","path":"objects/obj_achievment_parent/obj_achievment_parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Make it to the second stage.\\nYour name is getting some attention...",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_achievement_parent","path":"objects/obj_achievement_parent/obj_achievement_parent.yy",},"propertyId":{"name":"achievement_title","path":"objects/obj_achievement_parent/obj_achievement_parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"The Next Town Over",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_achievement_parent","path":"objects/obj_achievement_parent/obj_achievement_parent.yy",},"propertyId":{"name":"achievement_desc","path":"objects/obj_achievement_parent/obj_achievement_parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"Make it to the second stage.\\nYour name is getting some attention...",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_achievement_parent","path":"objects/obj_achievement_parent/obj_achievement_parent.yy",},"propertyId":{"name":"achievement_id","path":"objects/obj_achievement_parent/obj_achievement_parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"2",},
   ],
   "parent":{
     "name":"obj_achievements-folder",
     "path":"folders/Objects/obj_achievements-folder.yy",
   },
   "parentObjectId":{
-    "name":"obj_achievment_parent",
-    "path":"objects/obj_achievment_parent/obj_achievment_parent.yy",
+    "name":"obj_achievement_parent",
+    "path":"objects/obj_achievement_parent/obj_achievement_parent.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,

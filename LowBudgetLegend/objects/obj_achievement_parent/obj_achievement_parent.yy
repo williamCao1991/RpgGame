@@ -1,11 +1,13 @@
 {
   "$GMObject":"",
-  "%Name":"obj_achievment_parent",
+  "%Name":"obj_achievement_parent",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_achievment_parent",
+  "name":"obj_achievement_parent",
   "overriddenProperties":[],
   "parent":{
     "name":"obj_achievements-folder",
@@ -28,6 +30,7 @@
   "properties":[
     {"$GMObjectProperty":"v2","%Name":"achievement_title","filters":[],"listItems":[],"multiselect":false,"name":"achievement_title","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":2,},
     {"$GMObjectProperty":"v2","%Name":"achievement_desc","filters":[],"listItems":[],"multiselect":false,"name":"achievement_desc","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"","varType":2,},
+    {"$GMObjectProperty":"v2","%Name":"achievement_id","filters":[],"listItems":[],"multiselect":false,"name":"achievement_id","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"-1","varType":1,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
