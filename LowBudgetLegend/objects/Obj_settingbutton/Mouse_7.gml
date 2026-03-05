@@ -1,7 +1,7 @@
 switch (button_id)
 {
 	case 0:// Back
-		layer_set_visible("SettingLayer", false);
+		layer_set_visible("SettingLayer", true);
 	break;
 	
 	case 1://controls
