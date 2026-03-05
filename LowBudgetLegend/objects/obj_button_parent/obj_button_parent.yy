@@ -9,8 +9,8 @@
   "name":"obj_button_parent",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"obj_buttons_folder",
+    "path":"folders/Objects/obj_buttons_folder.yy",
   },
   "parentObjectId":null,
   "persistent":false,
