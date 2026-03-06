@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"Save_conditional",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"Save_conditional",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
