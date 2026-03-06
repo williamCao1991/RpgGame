@@ -2,45 +2,34 @@
   "$GMProject":"v1",
   "%Name":"LowBudgetLegend",
   "AudioGroups":[
-    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,}
+    {"$GMAudioGroup":"v1","%Name":"audiogroup_default","exportDir":"","name":"audiogroup_default","resourceType":"GMAudioGroup","resourceVersion":"2.0","targets":-1,},
   ],
   "configs":{
     "children":[],
-    "name":"Default"
+    "name":"Default",
   },
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"Fonts","folderPath":"folders/Fonts.yy","name":"Fonts","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"obj_achievements-folder","folderPath":"folders/Objects/obj_achievements-folder.yy","name":"obj_achievements-folder","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"obj_buttons_folder","folderPath":"folders/Objects/obj_buttons_folder.yy","name":"obj_buttons_folder","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"Pop_ups","folderPath":"folders/Objects/Pop_ups.yy","name":"Pop_ups","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Scripts","folderPath":"folders/Scripts.yy","name":"Scripts","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Sounds","folderPath":"folders/Sounds.yy","name":"Sounds","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"TileSets","folderPath":"folders/TileSets.yy","name":"TileSets","resourceType":"GMFolder","resourceVersion":"2.0",}
+    {"$GMFolder":"","%Name":"TileSets","folderPath":"folders/TileSets.yy","name":"TileSets","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
   "ForcedPrefabProjectReferences":[],
   "IncludedFiles":[],
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.3.217"
+    "IDEVersion":"2024.14.3.217",
   },
   "name":"LowBudgetLegend",
   "resources":[
     {"id":{"name":"fnt_menu","path":"fonts/fnt_menu/fnt_menu.yy",},},
     {"id":{"name":"Classes","path":"objects/Classes/Classes.yy",},},
-    {"id":{"name":"No_button","path":"objects/No_button/No_button.yy",},},
-    {"id":{"name":"obj_achievement_parent","path":"objects/obj_achievement_parent/obj_achievement_parent.yy",},},
-    {"id":{"name":"obj_achievement1","path":"objects/obj_achievement1/obj_achievement1.yy",},},
-    {"id":{"name":"obj_achievement2","path":"objects/obj_achievement2/obj_achievement2.yy",},},
-    {"id":{"name":"obj_achievement3","path":"objects/obj_achievement3/obj_achievement3.yy",},},
-    {"id":{"name":"obj_achievement4","path":"objects/obj_achievement4/obj_achievement4.yy",},},
-    {"id":{"name":"obj_achievement5","path":"objects/obj_achievement5/obj_achievement5.yy",},},
     {"id":{"name":"obj_button_achievements","path":"objects/obj_button_achievements/obj_button_achievements.yy",},},
-    {"id":{"name":"obj_button_back","path":"objects/obj_button_back/obj_button_back.yy",},},
     {"id":{"name":"obj_button_load","path":"objects/obj_button_load/obj_button_load.yy",},},
     {"id":{"name":"obj_button_newgame","path":"objects/obj_button_newgame/obj_button_newgame.yy",},},
     {"id":{"name":"obj_button_parent","path":"objects/obj_button_parent/obj_button_parent.yy",},},
@@ -52,42 +41,23 @@
     {"id":{"name":"obj_menu_title","path":"objects/obj_menu_title/obj_menu_title.yy",},},
     {"id":{"name":"Obj_Npc","path":"objects/Obj_Npc/Obj_Npc.yy",},},
     {"id":{"name":"Obj_Player","path":"objects/Obj_Player/Obj_Player.yy",},},
-    {"id":{"name":"obj_scrollbar","path":"objects/obj_scrollbar/obj_scrollbar.yy",},},
-    {"id":{"name":"Save_Override_Check","path":"objects/Save_Override_Check/Save_Override_Check.yy",},},
-    {"id":{"name":"Yes_button","path":"objects/Yes_button/Yes_button.yy",},},
-
     {"id":{"name":"Desert_Map","path":"rooms/Desert_Map/Desert_Map.yy",},},
     {"id":{"name":"Mushroom_Map","path":"rooms/Mushroom_Map/Mushroom_Map.yy",},},
-    {"id":{"name":"rm_achievements_page","path":"rooms/rm_achievements_page/rm_achievements_page.yy",},},
     {"id":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
-    {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
-    {"id":{"name":"RoomUI","path":"roomui/RoomUI/RoomUI.yy",},},
-
     {"id":{"name":"Music_SFX","path":"scripts/Music_SFX/Music_SFX.yy",},},
-    {"id":{"name":"Save_conditional","path":"scripts/Save_conditional/Save_conditional.yy",},},
-    {"id":{"name":"Save_Universal","path":"scripts/Save_Universal/Save_Universal.yy",},},
     {"id":{"name":"SaveData","path":"scripts/SaveData/SaveData.yy",},},
-    {"id":{"name":"scr_scrollable","path":"scripts/scr_scrollable/scr_scrollable.yy",},},
-    {"id":{"name":"scr_unlock_achievement","path":"scripts/scr_unlock_achievement/scr_unlock_achievement.yy",},},
-
     {"id":{"name":"BackgroundMusic","path":"sounds/BackgroundMusic/BackgroundMusic.yy",},},
     {"id":{"name":"HurtSFX","path":"sounds/HurtSFX/HurtSFX.yy",},},
-
     {"id":{"name":"Desert_Map_Barriers_Sprite","path":"sprites/Desert_Map_Barriers_Sprite/Desert_Map_Barriers_Sprite.yy",},},
     {"id":{"name":"Desert_Map_Sprite","path":"sprites/Desert_Map_Sprite/Desert_Map_Sprite.yy",},},
     {"id":{"name":"Golden_Scar","path":"sprites/Golden_Scar/Golden_Scar.yy",},},
     {"id":{"name":"KeyOfAngerAndMalice","path":"sprites/KeyOfAngerAndMalice/KeyOfAngerAndMalice.yy",},},
     {"id":{"name":"Mushroom_Map_Sprite","path":"sprites/Mushroom_Map_Sprite/Mushroom_Map_Sprite.yy",},},
-    {"id":{"name":"spr_achievements_box","path":"sprites/spr_achievements_box/spr_achievements_box.yy",},},
     {"id":{"name":"spr_button","path":"sprites/spr_button/spr_button.yy",},},
-    {"id":{"name":"spr_locked_ach","path":"sprites/spr_locked_ach/spr_locked_ach.yy",},},
-    {"id":{"name":"spr_menu_background","path":"sprites/spr_menu_background/spr_menu_background.yy",},},
-    {"id":{"name":"spr_title","path":"sprites/spr_title/spr_title.yy",},},
-    {"id":{"name":"spr_ui_back","path":"sprites/spr_ui_back/spr_ui_back.yy",},},
-    {"id":{"name":"spr_ui_box","path":"sprites/spr_ui_box/spr_ui_box.yy",},},
-    {"id":{"name":"spr_ui_button","path":"sprites/spr_ui_button/spr_ui_button.yy",},},
     {"id":{"name":"Sprite1","path":"sprites/Sprite1/Sprite1.yy",},},
-    {"id":{"name":"Desert_Map_Col","path":"tilesets/Desert_Map_Col/Desert_Map_Col.yy",},}
+    {"id":{"name":"Sprite22","path":"sprites/Sprite22/Sprite22.yy",},},
+    {"id":{"name":"Sprite24","path":"sprites/Sprite24/Sprite24.yy",},},
+    {"id":{"name":"Desert_Map_Col","path":"tilesets/Desert_Map_Col/Desert_Map_Col.yy",},},
   ],
   "resourceType":"GMProject",
   "resourceVersion":"2.0",
@@ -95,11 +65,9 @@
     {"roomId":{"name":"rm_menu","path":"rooms/rm_menu/rm_menu.yy",},},
     {"roomId":{"name":"Desert_Map","path":"rooms/Desert_Map/Desert_Map.yy",},},
     {"roomId":{"name":"Mushroom_Map","path":"rooms/Mushroom_Map/Mushroom_Map.yy",},},
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
-    {"roomId":{"name":"rm_achievements_page","path":"rooms/rm_achievements_page/rm_achievements_page.yy",},}
   ],
   "templateType":"game",
   "TextureGroups":[
-    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,}
-  ]
+    {"$GMTextureGroup":"","%Name":"Default","autocrop":true,"border":2,"compressFormat":"bz2","customOptions":"","directory":"","groupParent":null,"isScaled":true,"loadType":"default","mipsToGenerate":0,"name":"Default","resourceType":"GMTextureGroup","resourceVersion":"2.0","targets":-1,},
+  ],
 }
