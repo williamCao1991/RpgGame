@@ -21,6 +21,7 @@
     {"name":"obj_controller","order":10,"path":"objects/obj_controller/obj_controller.yy",},
     {"name":"Obj_Enemy","order":3,"path":"objects/Obj_Enemy/Obj_Enemy.yy",},
     {"name":"Obj_Item","order":5,"path":"objects/Obj_Item/Obj_Item.yy",},
+    {"name":"obj_Keys","order":16,"path":"objects/obj_Keys/obj_Keys.yy",},
     {"name":"obj_menu_title","order":7,"path":"objects/obj_menu_title/obj_menu_title.yy",},
     {"name":"Obj_Npc","order":1,"path":"objects/Obj_Npc/Obj_Npc.yy",},
     {"name":"Obj_Player","order":11,"path":"objects/Obj_Player/Obj_Player.yy",},
