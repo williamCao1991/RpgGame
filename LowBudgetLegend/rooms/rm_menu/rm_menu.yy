@@ -12,6 +12,8 @@
     {"name":"inst_594D5AD4","path":"rooms/rm_menu/rm_menu.yy",},
     {"name":"inst_5B2EB626","path":"rooms/rm_menu/rm_menu.yy",},
     {"name":"inst_6688E3FE","path":"rooms/rm_menu/rm_menu.yy",},
+    {"name":"inst_5827F081","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_54A951CD","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[
