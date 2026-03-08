@@ -8,8 +8,8 @@
   "name":"Classes",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"LowBudgetLegend",
+    "path":"LowBudgetLegend.yyp",
   },
   "parentObjectId":null,
   "persistent":false,
