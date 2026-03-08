@@ -40,6 +40,7 @@
     {"name":"obj_scrollbar","order":8,"path":"objects/obj_scrollbar/obj_scrollbar.yy",},
     {"name":"Yes_button","order":1,"path":"objects/Yes_button/Yes_button.yy",},
     {"name":"rm_achievements_page","order":1,"path":"rooms/rm_achievements_page/rm_achievements_page.yy",},
+    {"name":"rm_combat_1","order":2,"path":"rooms/rm_combat_1/rm_combat_1.yy",},
     {"name":"Room1","order":1,"path":"rooms/Room1/Room1.yy",},
     {"name":"RoomUI","order":7,"path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"Save_conditional","order":3,"path":"scripts/Save_conditional/Save_conditional.yy",},
