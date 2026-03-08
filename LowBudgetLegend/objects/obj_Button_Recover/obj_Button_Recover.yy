@@ -9,7 +9,10 @@
     "name":"obj_combat_folder",
     "path":"folders/Objects/obj_combat_folder.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_combat_button_parent",
+    "path":"objects/obj_combat_button_parent/obj_combat_button_parent.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
