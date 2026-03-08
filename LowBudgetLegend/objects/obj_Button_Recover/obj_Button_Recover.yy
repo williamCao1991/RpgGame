@@ -30,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"Button_Recover",
+    "path":"sprites/Button_Recover/Button_Recover.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

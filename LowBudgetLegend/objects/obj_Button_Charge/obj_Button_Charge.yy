@@ -30,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"Button_Charge",
+    "path":"sprites/Button_Charge/Button_Charge.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

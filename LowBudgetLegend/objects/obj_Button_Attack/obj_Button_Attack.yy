@@ -30,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"Button_Attack",
+    "path":"sprites/Button_Attack/Button_Attack.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

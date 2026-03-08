@@ -30,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"Button_End_Turn",
+    "path":"sprites/Button_End_Turn/Button_End_Turn.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

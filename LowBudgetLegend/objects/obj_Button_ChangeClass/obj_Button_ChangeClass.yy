@@ -30,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"Button_Change_Class",
+    "path":"sprites/Button_Change_Class/Button_Change_Class.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }
