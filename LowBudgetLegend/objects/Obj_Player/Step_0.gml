@@ -27,3 +27,5 @@ if (encounter_timer > 60) { // wait 60 frames before allowing encounter
             room_goto(rm_combat_1);
     }
 }
+move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_mushroom);
+move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_lava);
