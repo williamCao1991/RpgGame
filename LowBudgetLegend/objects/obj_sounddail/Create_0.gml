@@ -1,14 +1,19 @@
-dragging = false;
+// slider width
+slider_width = 300;
 
-// set the movement range for the knob
-slider_left = x;
-slider_right = x + 700;
+// center the slider
+slider_left = x - slider_width / 2;
+slider_right = x + slider_width / 2;
 
-// keep the knob on one horizontal line
+// lock vertical position
 slider_y = y;
 
 // starting volume
-global.game_volume = 1;
+if (!variable_global_exists("game_volume"))
+{
+    global.game_volume = 1;
+}
 
-// start knob at full volume
-x = slider_right;
+// position knob based on volume
+x = slider_left + ((slider_right - slider_left) * global.game_volume);
+y = slider_y;
