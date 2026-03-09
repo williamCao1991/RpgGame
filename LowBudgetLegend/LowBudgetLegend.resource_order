@@ -13,7 +13,6 @@
   ],
   "ResourceOrderSettings":[
     {"name":"No_button","order":2,"path":"objects/No_button/No_button.yy",},
-    {"name":"obj_achievement_parent","order":4,"path":"objects/obj_achievement_parent/obj_achievement_parent.yy",},
     {"name":"obj_achievement2","order":1,"path":"objects/obj_achievement2/obj_achievement2.yy",},
     {"name":"obj_achievement3","order":2,"path":"objects/obj_achievement3/obj_achievement3.yy",},
     {"name":"obj_achievement4","order":3,"path":"objects/obj_achievement4/obj_achievement4.yy",},

@@ -30,6 +30,7 @@
   },
   "name":"LowBudgetLegend",
   "resources":[
+    {"id":{"name":"fnt_achievement_text","path":"fonts/fnt_achievement_text/fnt_achievement_text.yy",},},
     {"id":{"name":"fnt_menu","path":"fonts/fnt_menu/fnt_menu.yy",},},
     {"id":{"name":"Classes","path":"objects/Classes/Classes.yy",},},
     {"id":{"name":"No_button","path":"objects/No_button/No_button.yy",},},
