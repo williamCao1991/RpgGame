@@ -1,25 +1,25 @@
 {
   "$GMTileSet":"v1",
-  "%Name":"Desert_Map_Col",
+  "%Name":"ts_mushroom_map_col",
   "autoTileSets":[],
   "macroPageTiles":{
     "SerialiseHeight":0,
     "SerialiseWidth":0,
     "TileSerialiseData":[],
   },
-  "name":"Desert_Map_Col",
+  "name":"ts_mushroom_map_col",
   "out_columns":61,
   "out_tilehborder":2,
   "out_tilevborder":2,
   "parent":{
-    "name":"Sprites",
-    "path":"folders/Sprites.yy",
+    "name":"TileSets",
+    "path":"folders/TileSets.yy",
   },
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
   "spriteId":{
-    "name":"Desert_Map_Barriers_Sprite",
-    "path":"sprites/Desert_Map_Barriers_Sprite/Desert_Map_Barriers_Sprite.yy",
+    "name":"spr_mushroom_map_col",
+    "path":"sprites/spr_mushroom_map_col/spr_mushroom_map_col.yy",
   },
   "spriteNoExport":false,
   "textureGroupId":{

@@ -1,6 +1,6 @@
 {
   "$GMSprite":"v2",
-  "%Name":"Desert_Map_Sprite",
+  "%Name":"spr_mushroom_map",
   "bboxMode":0,
   "bbox_bottom":735,
   "bbox_left":0,
@@ -12,16 +12,16 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"afed0860-f630-44fd-ab3a-f4492cc4d4e4","name":"afed0860-f630-44fd-ab3a-f4492cc4d4e4","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"ad78a115-8b14-4a41-bf98-9582d61c9464","name":"ad78a115-8b14-4a41-bf98-9582d61c9464","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
-  "gridX":0,
-  "gridY":0,
+  "gridX":16,
+  "gridY":16,
   "height":736,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"29a7950d-fd2d-4b07-83d4-7d9cbe98b0ee","blendMode":0,"displayName":"default","isLocked":false,"name":"29a7950d-fd2d-4b07-83d4-7d9cbe98b0ee","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"b4a1fcd5-b487-4ad5-b290-846342e35f8f","blendMode":0,"displayName":"default","isLocked":false,"name":"b4a1fcd5-b487-4ad5-b290-846342e35f8f","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"Desert_Map_Sprite",
+  "name":"spr_mushroom_map",
   "nineSlice":null,
   "origin":0,
   "parent":{
@@ -33,7 +33,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"Desert_Map_Sprite",
+    "%Name":"spr_mushroom_map",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -57,7 +57,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"Desert_Map_Sprite",
+    "name":"spr_mushroom_map",
     "playback":1,
     "playbackSpeed":30.0,
     "playbackSpeedType":0,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"afed0860-f630-44fd-ab3a-f4492cc4d4e4","path":"sprites/Desert_Map_Sprite/Desert_Map_Sprite.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"3d5f57f8-594e-463c-80b0-ce1e4cd04c62","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"ad78a115-8b14-4a41-bf98-9582d61c9464","path":"sprites/spr_mushroom_map/spr_mushroom_map.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"0f100d26-6f3f-4b4f-aea2-d5e239651a61","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
