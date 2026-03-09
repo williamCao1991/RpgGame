@@ -1,10 +1,10 @@
 {
   "$GMSprite":"v2",
-  "%Name":"Combat_Screen",
+  "%Name":"spr_Button_End_Turn",
   "bboxMode":0,
-  "bbox_bottom":212,
-  "bbox_left":0,
-  "bbox_right":319,
+  "bbox_bottom":1023,
+  "bbox_left":4,
+  "bbox_right":1524,
   "bbox_top":0,
   "collisionKind":1,
   "collisionTolerance":0,
@@ -12,16 +12,16 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"26d3322c-ac17-45a0-87ef-2064b1c2a2a0","name":"26d3322c-ac17-45a0-87ef-2064b1c2a2a0","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"4f8a777a-eb20-4dca-b8f8-bfca582f7096","name":"4f8a777a-eb20-4dca-b8f8-bfca582f7096","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
-  "height":213,
+  "height":1024,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"f9af2398-164e-48c7-a86e-a34bef51bd6d","blendMode":0,"displayName":"default","isLocked":false,"name":"f9af2398-164e-48c7-a86e-a34bef51bd6d","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"62dfb360-6b26-4e23-8138-db4ec17c2360","blendMode":0,"displayName":"default","isLocked":false,"name":"62dfb360-6b26-4e23-8138-db4ec17c2360","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"Combat_Screen",
+  "name":"spr_Button_End_Turn",
   "nineSlice":null,
   "origin":0,
   "parent":{
@@ -33,7 +33,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"Combat_Screen",
+    "%Name":"spr_Button_End_Turn",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -57,7 +57,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"Combat_Screen",
+    "name":"spr_Button_End_Turn",
     "playback":1,
     "playbackSpeed":30.0,
     "playbackSpeedType":0,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"26d3322c-ac17-45a0-87ef-2064b1c2a2a0","path":"sprites/Combat_Screen/Combat_Screen.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"0d705c71-0b27-4b4c-b2b5-2b0aed7c2aed","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4f8a777a-eb20-4dca-b8f8-bfca582f7096","path":"sprites/spr_Button_End_Turn/spr_Button_End_Turn.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"d323b34d-4910-4080-acc6-c48cca2c12e1","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -86,5 +86,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":320,
+  "width":1536,
 }

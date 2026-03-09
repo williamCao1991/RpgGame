@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Button_Attack",
-    "path":"sprites/Button_Attack/Button_Attack.yy",
+    "name":"spr_Button_Attack",
+    "path":"sprites/spr_Button_Attack/spr_Button_Attack.yy",
   },
   "spriteMaskId":null,
   "visible":true,

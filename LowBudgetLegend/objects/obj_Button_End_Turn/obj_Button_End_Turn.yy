@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Button_End_Turn",
-    "path":"sprites/Button_End_Turn/Button_End_Turn.yy",
+    "name":"spr_Button_End_Turn",
+    "path":"sprites/spr_Button_End_Turn/spr_Button_End_Turn.yy",
   },
   "spriteMaskId":null,
   "visible":true,

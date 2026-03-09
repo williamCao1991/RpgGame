@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Button_Change_Class",
-    "path":"sprites/Button_Change_Class/Button_Change_Class.yy",
+    "name":"spr_Button_Change_Class",
+    "path":"sprites/spr_Button_Change_Class/spr_Button_Change_Class.yy",
   },
   "spriteMaskId":null,
   "visible":true,

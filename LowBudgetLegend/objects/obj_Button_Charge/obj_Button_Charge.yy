@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Button_Charge",
-    "path":"sprites/Button_Charge/Button_Charge.yy",
+    "name":"spr_Button_Charge",
+    "path":"sprites/spr_Button_Charge/spr_Button_Charge.yy",
   },
   "spriteMaskId":null,
   "visible":true,

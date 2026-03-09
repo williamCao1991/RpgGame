@@ -1,9 +1,9 @@
 {
   "$GMSprite":"v2",
-  "%Name":"Button_Recover",
+  "%Name":"spr_Button_Attack",
   "bboxMode":0,
   "bbox_bottom":1023,
-  "bbox_left":12,
+  "bbox_left":4,
   "bbox_right":1524,
   "bbox_top":0,
   "collisionKind":1,
@@ -12,16 +12,16 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"7baa2e75-47cf-4d7f-8cb2-a41097964403","name":"7baa2e75-47cf-4d7f-8cb2-a41097964403","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"6ff5be85-742b-4056-80ef-933f88fddc25","name":"6ff5be85-742b-4056-80ef-933f88fddc25","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":1024,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"55f03bac-a945-499d-8f92-7f78e3ea973c","blendMode":0,"displayName":"default","isLocked":false,"name":"55f03bac-a945-499d-8f92-7f78e3ea973c","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"ac5bca0e-869a-4bcd-b24b-bb6896ac7496","blendMode":0,"displayName":"default","isLocked":false,"name":"ac5bca0e-869a-4bcd-b24b-bb6896ac7496","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
-  "name":"Button_Recover",
+  "name":"spr_Button_Attack",
   "nineSlice":null,
   "origin":0,
   "parent":{
@@ -33,7 +33,7 @@
   "resourceVersion":"2.0",
   "sequence":{
     "$GMSequence":"v1",
-    "%Name":"Button_Recover",
+    "%Name":"spr_Button_Attack",
     "autoRecord":true,
     "backdropHeight":768,
     "backdropImageOpacity":0.5,
@@ -57,7 +57,7 @@
       "resourceType":"KeyframeStore<MomentsEventKeyframe>",
       "resourceVersion":"2.0",
     },
-    "name":"Button_Recover",
+    "name":"spr_Button_Attack",
     "playback":1,
     "playbackSpeed":30.0,
     "playbackSpeedType":0,
@@ -69,8 +69,8 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"7baa2e75-47cf-4d7f-8cb2-a41097964403","path":"sprites/Button_Recover/Button_Recover.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"795da3e8-ad30-4625-a554-b1c5ebffe8a3","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6ff5be85-742b-4056-80ef-933f88fddc25","path":"sprites/spr_Button_Attack/spr_Button_Attack.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"3a64a710-5a5d-4723-961b-a81efbf33092","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,

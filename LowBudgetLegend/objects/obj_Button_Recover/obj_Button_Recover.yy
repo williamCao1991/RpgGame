@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Button_Recover",
-    "path":"sprites/Button_Recover/Button_Recover.yy",
+    "name":"spr_Button_Recover",
+    "path":"sprites/spr_Button_Recover/spr_Button_Recover.yy",
   },
   "spriteMaskId":null,
   "visible":true,
