@@ -27,7 +27,7 @@ else
 	/// @DnDVersion : 1
 	/// @DnDHash : 53D9741A
 	/// @DnDParent : 624A5FDB
-	/// @DnDArgument : "room" "Room1"
-	/// @DnDSaveInfo : "room" "Room1"
-	room_goto(Room1);
+	/// @DnDArgument : "room" "rm_stage_1"
+	/// @DnDSaveInfo : "room" "rm_stage_1"
+	room_goto(rm_stage_1);
 }
