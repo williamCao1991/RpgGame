@@ -8,3 +8,5 @@ class = [adventurer, knight, wizard, rogue];
 
 items = [];
 achievements = [];
+
+encounter_timer = 0;
