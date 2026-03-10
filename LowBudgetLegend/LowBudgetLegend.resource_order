@@ -27,7 +27,6 @@
     {"name":"Obj_pause_menu","order":12,"path":"objects/Obj_pause_menu/Obj_pause_menu.yy",},
     {"name":"Obj_settingbutton","order":9,"path":"objects/Obj_settingbutton/Obj_settingbutton.yy",},
     {"name":"obj_sounddail","order":14,"path":"objects/obj_sounddail/obj_sounddail.yy",},
-    {"name":"Room1","order":1,"path":"rooms/Room1/Room1.yy",},
     {"name":"obj_boss_key_1","order":10,"path":"objects/obj_boss_key_1/obj_boss_key_1.yy",},
     {"name":"obj_boss_key_2","order":12,"path":"objects/obj_boss_key_2/obj_boss_key_2.yy",},
     {"name":"obj_boss_key_3","order":13,"path":"objects/obj_boss_key_3/obj_boss_key_3.yy",},
