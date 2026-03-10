@@ -112,6 +112,7 @@
     {"id":{"name":"spr_ui_box","path":"sprites/spr_ui_box/spr_ui_box.yy",},},
     {"id":{"name":"spr_ui_button","path":"sprites/spr_ui_button/spr_ui_button.yy",},},
     {"id":{"name":"Sprite1","path":"sprites/Sprite1/Sprite1.yy",},},
+    {"id":{"name":"TileSet4","path":"tilesets/TileSet4/TileSet4.yy",},},
     {"id":{"name":"ts_desert_map_col","path":"tilesets/ts_desert_map_col/ts_desert_map_col.yy",},},
     {"id":{"name":"ts_lava_map_col","path":"tilesets/ts_lava_map_col/ts_lava_map_col.yy",},},
     {"id":{"name":"ts_mushroom_map_col","path":"tilesets/ts_mushroom_map_col/ts_mushroom_map_col.yy",},},

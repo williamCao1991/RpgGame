@@ -78,6 +78,7 @@
     {"name":"spr_ui_box","order":11,"path":"sprites/spr_ui_box/spr_ui_box.yy",},
     {"name":"spr_ui_button","order":12,"path":"sprites/spr_ui_button/spr_ui_button.yy",},
     {"name":"Sprite1","order":1,"path":"sprites/Sprite1/Sprite1.yy",},
+    {"name":"TileSet4","order":22,"path":"tilesets/TileSet4/TileSet4.yy",},
     {"name":"ts_desert_map_col","order":1,"path":"tilesets/ts_desert_map_col/ts_desert_map_col.yy",},
     {"name":"ts_lava_map_col","order":2,"path":"tilesets/ts_lava_map_col/ts_lava_map_col.yy",},
   ],
