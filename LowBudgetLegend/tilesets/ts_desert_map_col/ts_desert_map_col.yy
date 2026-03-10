@@ -1,30 +1,30 @@
 {
   "$GMTileSet":"v1",
-  "%Name":"ts_Desert_Map_Col",
+  "%Name":"ts_desert_map_col",
   "autoTileSets":[],
   "macroPageTiles":{
     "SerialiseHeight":0,
     "SerialiseWidth":0,
-    "TileSerialiseData":[]
+    "TileSerialiseData":[],
   },
-  "name":"ts_Desert_Map_Col",
+  "name":"ts_desert_map_col",
   "out_columns":61,
   "out_tilehborder":2,
   "out_tilevborder":2,
   "parent":{
     "name":"TileSets",
-    "path":"folders/TileSets.yy"
+    "path":"folders/TileSets.yy",
   },
   "resourceType":"GMTileSet",
   "resourceVersion":"2.0",
   "spriteId":{
-    "name":"spr_Desert_Map_Col",
-    "path":"sprites/spr_Desert_Map_Col/spr_Desert_Map_Col.yy"
+    "name":"spr_desert_map_col",
+    "path":"sprites/spr_desert_map_col/spr_desert_map_col.yy",
   },
   "spriteNoExport":false,
   "textureGroupId":{
     "name":"Default",
-    "path":"texturegroups/Default"
+    "path":"texturegroups/Default",
   },
   "tileAnimationFrames":[],
   "tileAnimationSpeed":15.0,
@@ -34,5 +34,5 @@
   "tileWidth":16,
   "tilexoff":0,
   "tileyoff":0,
-  "tile_count":3680
+  "tile_count":3680,
 }
