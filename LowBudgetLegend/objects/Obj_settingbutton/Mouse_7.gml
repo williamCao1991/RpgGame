@@ -1,20 +1,27 @@
 switch (button_id)
 {
-	case 0://Back
+	case 0: // Back
+		with (obj_button_newgame) enabled = true;
+		with (obj_button_load) enabled = true;
+		with (obj_button_quit_game) enabled = true;
+		with (obj_button_achievements) enabled = true;
 		layer_set_visible("SettingLayer", false);
-	break;
+		break;
 	
-	case 1://controls
+	case 1: // controls
 		layer_set_visible("ControlLayer", true);
-	break;
+		break;
 	
-	case 2://controls back
+	case 2: // controls back
 		layer_set_visible("ControlLayer", false);
+		break;
 	
-	case 3://easy mode
+	case 3: // easy mode
+		break;
 	
-	case 4://medium mode
+	case 4: // medium mode
+		break;
 	
-	case 5://hard mode
-	
+	case 5: // hard mode
+		break;
 }

@@ -62,7 +62,7 @@
     {"$GMRUILayer":"v1","%Name":"SettingLayer","alignItems":2,"children":[
         {"$GMRFlexPanel":"","%Name":"SettingPanel","alignItems":2,"children":[
             {"$GMRFlexPanel":"","%Name":"SoundText","alignItems":2,"children":[
-                {"$GMRTextItem":"v3","%Name":"text_25181E7B","alignment":0,"charSpacing":0.0,"colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"fontId":{"name":"fnt_menu","path":"fonts/fnt_menu/fnt_menu.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_25181E7B","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"text":"Sound:","wrap":false,"x":0.0,"y":0.0,},
+                {"$GMRTextItem":"v3","%Name":"text_25181E7B","alignment":0,"charSpacing":0.0,"colour":4294967295,"flexProperties":{"$InstanceFlexProps":"v1","anchor":0,"resourceType":"InstanceFlexProps",},"fontId":{"name":"fnt_menu","path":"fonts/fnt_menu/fnt_menu.yy",},"frameH":0.0,"frameW":0.0,"frozen":false,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"lineSpacing":0.0,"name":"text_25181E7B","paragraphSpacing":0.0,"resourceType":"GMRTextItem","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"text":"Sound (< >):","wrap":false,"x":0.0,"y":0.0,},
               ],"flexDirection":0,"height":{"unit":3,"value":55.0,},"justifyContent":1,"name":"SoundText","nodeColour":4286204146,"resourceType":"GMRFlexPanel","resourceVersion":"2.0","width":{"unit":3,"value":265.0,},},
             {"$GMRFlexPanel":"","%Name":"SoundBar","alignItems":2,"children":[
                 {"$GMRFlexPanel":"","%Name":"FlexPanel_1","alignItems":2,"children":[
@@ -151,5 +151,5 @@
   "resourceType":"GMRoomUI",
   "resourceVersion":"2.0",
   "viewspaceChildren":[],
-  "visible":false
+  "visible":true,
 }
