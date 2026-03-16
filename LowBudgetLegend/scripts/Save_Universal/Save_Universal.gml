@@ -1,4 +1,4 @@
-function SaveData(){
+function SaveNewGame(){
               //can add more save data by adding more ds map adds. 
         var _saveFile = ds_map_create();
         ds_map_add(_saveFile, "rm_stage_1", json_stringify(rm_stage_1));     
