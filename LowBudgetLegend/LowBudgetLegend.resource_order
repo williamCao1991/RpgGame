@@ -1,5 +1,7 @@
 {
-  "FolderOrderSettings":[],
+  "FolderOrderSettings":[
+    {"name":"npc_interactions","order":15,"path":"folders/Objects/npc_interactions.yy",},
+  ],
   "ResourceOrderSettings":[
     {"name":"No_button","order":2,"path":"objects/No_button/No_button.yy",},
     {"name":"obj_achievement2","order":1,"path":"objects/obj_achievement2/obj_achievement2.yy",},
@@ -30,6 +32,7 @@
     {"name":"Obj_Item","order":2,"path":"objects/Obj_Item/Obj_Item.yy",},
     {"name":"obj_Keys","order":11,"path":"objects/obj_Keys/obj_Keys.yy",},
     {"name":"obj_menu_title","order":4,"path":"objects/obj_menu_title/obj_menu_title.yy",},
+    {"name":"obj_npc","order":1,"path":"objects/obj_npc/obj_npc.yy",},
     {"name":"Obj_pause_menu","order":12,"path":"objects/Obj_pause_menu/Obj_pause_menu.yy",},
     {"name":"Obj_Player","order":8,"path":"objects/Obj_Player/Obj_Player.yy",},
     {"name":"obj_scrollbar","order":8,"path":"objects/obj_scrollbar/obj_scrollbar.yy",},
