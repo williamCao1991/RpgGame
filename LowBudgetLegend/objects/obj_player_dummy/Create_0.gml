@@ -10,3 +10,4 @@ items = [];
 achievements = [];
 
 encounter_timer = 0;
+current_talking = false;

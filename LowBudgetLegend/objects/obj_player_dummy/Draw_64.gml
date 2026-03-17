@@ -1,3 +1,11 @@
+/*
+ * Text Box Gui
+ *Builds a text box for the player to see what is the NPC talking about
+ * 
+ * arg: bool current_talking
+ * returns a text box on players screen
+ */
+
 if (current_talking){
               var x1 = 0;
               var y1 = window_get_height() -160;

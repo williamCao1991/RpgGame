@@ -1,7 +1,10 @@
 var _hor = keyboard_check(ord ("D")) - keyboard_check(ord("A"));
 var _ver = keyboard_check(ord ("S")) - keyboard_check(ord("W"));
 
-move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_desert);
+
+if (current_talking == false){
+              
+move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_desert);}
 
 encounter_timer++;
 
@@ -35,11 +38,14 @@ move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_lava);
 /* this can be copied into the main player obj once the player is done being configured */
 
 if (keyboard_check_pressed(vk_space)){
+              if (current_talking == false){
               var npc_obj = instance_place(x,y-1,obj_npc);
               if (npc_obj != noone){
                             current_text = npc_obj.Dialogue_Interaction;
                             current_talking = true;
                             
               }
+              }
+              else{current_talking = false;}
               
 }
