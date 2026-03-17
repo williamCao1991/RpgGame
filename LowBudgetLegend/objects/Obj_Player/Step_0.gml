@@ -2,6 +2,9 @@ var _hor = keyboard_check(ord ("D")) - keyboard_check(ord("A"));
 var _ver = keyboard_check(ord ("S")) - keyboard_check(ord("W"));
 
 move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_desert);
+move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_mushroom);
+move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_lava);
+move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_void);
 
 encounter_timer++;
 
@@ -27,5 +30,3 @@ if (encounter_timer > 60) { // wait 60 frames before allowing encounter
             room_goto(rm_combat_1);
     }
 }
-move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_mushroom);
-move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_lava);
