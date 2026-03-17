@@ -1,2 +1,2 @@
-enemy_Hp =  1000;
+hp_total =  20;
 enemy_Atk = 2;

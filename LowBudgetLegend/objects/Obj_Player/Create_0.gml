@@ -10,3 +10,7 @@ items = [];
 achievements = [];
 
 encounter_timer = 0;
+
+hp = 10;
+hp_total = hp;
+damage = 10;
