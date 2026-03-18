@@ -1,5 +1,7 @@
 {
-  "FolderOrderSettings":[],
+  "FolderOrderSettings":[
+    {"name":"Player_Sprites","order":26,"path":"folders/Sprites/Player_Sprites.yy",},
+  ],
   "ResourceOrderSettings":[
     {"name":"No_button","order":2,"path":"objects/No_button/No_button.yy",},
     {"name":"obj_achievement2","order":1,"path":"objects/obj_achievement2/obj_achievement2.yy",},
@@ -67,6 +69,9 @@
     {"name":"spr_menu_background","order":6,"path":"sprites/spr_menu_background/spr_menu_background.yy",},
     {"name":"spr_mushroom_map_col","order":17,"path":"sprites/spr_mushroom_map_col/spr_mushroom_map_col.yy",},
     {"name":"spr_mushroom_map","order":18,"path":"sprites/spr_mushroom_map/spr_mushroom_map.yy",},
+    {"name":"spr_player_leftview","order":1,"path":"sprites/spr_player_leftview/spr_player_leftview.yy",},
+    {"name":"spr_player_rearview","order":2,"path":"sprites/spr_player_rearview/spr_player_rearview.yy",},
+    {"name":"spr_player_rightview","order":3,"path":"sprites/spr_player_rightview/spr_player_rightview.yy",},
     {"name":"spr_soundbar","order":14,"path":"sprites/spr_soundbar/spr_soundbar.yy",},
     {"name":"spr_sounddail","order":15,"path":"sprites/spr_sounddail/spr_sounddail.yy",},
     {"name":"spr_tileset","order":20,"path":"sprites/spr_tileset/spr_tileset.yy",},
@@ -74,7 +79,6 @@
     {"name":"spr_ui_box","order":11,"path":"sprites/spr_ui_box/spr_ui_box.yy",},
     {"name":"spr_ui_button","order":12,"path":"sprites/spr_ui_button/spr_ui_button.yy",},
     {"name":"spr_ui_check","order":9,"path":"sprites/spr_ui_check/spr_ui_check.yy",},
-    {"name":"Sprite1","order":1,"path":"sprites/Sprite1/Sprite1.yy",},
     {"name":"ts_desert_map_col","order":1,"path":"tilesets/ts_desert_map_col/ts_desert_map_col.yy",},
     {"name":"ts_lava_map_col","order":2,"path":"tilesets/ts_lava_map_col/ts_lava_map_col.yy",},
   ],
