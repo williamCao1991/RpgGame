@@ -12,18 +12,18 @@
   "edgeFiltering":false,
   "For3D":false,
   "frames":[
-    {"$GMSpriteFrame":"v1","%Name":"957188a4-2cf7-4dd2-a6a4-8449822a5a5b","name":"957188a4-2cf7-4dd2-a6a4-8449822a5a5b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"035fd072-ca77-45ab-8743-1a61033a2366","name":"035fd072-ca77-45ab-8743-1a61033a2366","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"0aef3ed6-e9a8-4e26-ac2d-281053987e7f","name":"0aef3ed6-e9a8-4e26-ac2d-281053987e7f","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"642c8c5e-4f72-4dff-a644-cda8790781d9","name":"642c8c5e-4f72-4dff-a644-cda8790781d9","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
-    {"$GMSpriteFrame":"v1","%Name":"4957aa57-b514-4bad-9135-1f47f810d2e3","name":"4957aa57-b514-4bad-9135-1f47f810d2e3","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"0778156a-7c6d-46ac-a18c-63d9db77f72b","name":"0778156a-7c6d-46ac-a18c-63d9db77f72b","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"913ab87b-0a75-4f26-8e56-599ebec8830d","name":"913ab87b-0a75-4f26-8e56-599ebec8830d","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"ef8dfc90-fb95-4806-bdaf-214a903ab28e","name":"ef8dfc90-fb95-4806-bdaf-214a903ab28e","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"6b88c6f1-fa03-4b33-adf9-866d1b6cf1db","name":"6b88c6f1-fa03-4b33-adf9-866d1b6cf1db","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
+    {"$GMSpriteFrame":"v1","%Name":"45de333e-5bb3-4acc-a608-080835a48422","name":"45de333e-5bb3-4acc-a608-080835a48422","resourceType":"GMSpriteFrame","resourceVersion":"2.0",},
   ],
   "gridX":0,
   "gridY":0,
   "height":136,
   "HTile":false,
   "layers":[
-    {"$GMImageLayer":"","%Name":"7f3542fc-0403-4d0b-9328-fc0cd816b0cb","blendMode":0,"displayName":"default","isLocked":false,"name":"7f3542fc-0403-4d0b-9328-fc0cd816b0cb","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
+    {"$GMImageLayer":"","%Name":"57367984-1cb2-400d-8e6c-08e26d70c435","blendMode":0,"displayName":"default","isLocked":false,"name":"57367984-1cb2-400d-8e6c-08e26d70c435","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
   ],
   "name":"spr_achievement_icons",
   "nineSlice":null,
@@ -73,20 +73,20 @@
     "tracks":[
       {"$GMSpriteFramesTrack":"","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<SpriteFrameKeyframe>":"","Keyframes":[
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"957188a4-2cf7-4dd2-a6a4-8449822a5a5b","path":"sprites/spr_achievement_icons/spr_achievement_icons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"235d8e68-204f-4660-9b32-f1671710718c","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0778156a-7c6d-46ac-a18c-63d9db77f72b","path":"sprites/spr_achievement_icons/spr_achievement_icons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"d23528c0-e52a-4d99-8f4f-64ed9bad447b","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"035fd072-ca77-45ab-8743-1a61033a2366","path":"sprites/spr_achievement_icons/spr_achievement_icons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"da713371-d8e7-478a-8350-c9e8cd8c72cf","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"913ab87b-0a75-4f26-8e56-599ebec8830d","path":"sprites/spr_achievement_icons/spr_achievement_icons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"26f52efd-92bd-4e81-85f1-afbab6fb9302","IsCreationKey":false,"Key":1.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"0aef3ed6-e9a8-4e26-ac2d-281053987e7f","path":"sprites/spr_achievement_icons/spr_achievement_icons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"efec2310-a503-425a-8ec7-2f53a9618445","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"ef8dfc90-fb95-4806-bdaf-214a903ab28e","path":"sprites/spr_achievement_icons/spr_achievement_icons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"b1115a07-6e7f-4440-a5b1-2e3873990019","IsCreationKey":false,"Key":2.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"642c8c5e-4f72-4dff-a644-cda8790781d9","path":"sprites/spr_achievement_icons/spr_achievement_icons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"7c09b9cc-a4ad-4b4e-aad8-a37d1b2614eb","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"6b88c6f1-fa03-4b33-adf9-866d1b6cf1db","path":"sprites/spr_achievement_icons/spr_achievement_icons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"9a2831c2-8675-405c-bdf7-65eb44d6a11c","IsCreationKey":false,"Key":3.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
             {"$Keyframe<SpriteFrameKeyframe>":"","Channels":{
-                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"4957aa57-b514-4bad-9135-1f47f810d2e3","path":"sprites/spr_achievement_icons/spr_achievement_icons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
-              },"Disabled":false,"id":"7805f126-35f3-4a40-a8d1-43ff287aabd9","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                "0":{"$SpriteFrameKeyframe":"","Id":{"name":"45de333e-5bb3-4acc-a608-080835a48422","path":"sprites/spr_achievement_icons/spr_achievement_icons.yy",},"resourceType":"SpriteFrameKeyframe","resourceVersion":"2.0",},
+              },"Disabled":false,"id":"ffd6e559-c8e0-425d-b5dd-d3bba142c5c4","IsCreationKey":false,"Key":4.0,"Length":1.0,"resourceType":"Keyframe<SpriteFrameKeyframe>","resourceVersion":"2.0","Stretch":false,},
           ],"resourceType":"KeyframeStore<SpriteFrameKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"frames","resourceType":"GMSpriteFramesTrack","resourceVersion":"2.0","spriteId":null,"trackColour":0,"tracks":[],"traits":0,},
     ],
     "visibleRange":null,
@@ -94,16 +94,7 @@
     "xorigin":0,
     "yorigin":-3,
   },
-  "swatchColours":[
-    4278190335,4278255615,4278255360,4294967040,4294901760,4294902015,4294967295,4293717228,4293059298,4292335575,
-    4291677645,4290230199,4287993237,4280556782,4278252287,4283540992,4293963264,4287770926,4287365357,4287203721,
-    4286414205,4285558896,4284703587,4283782485,4281742902,4278190080,4286158839,4286688762,4287219453,4288280831,
-    4288405444,4288468131,4288465538,4291349882,4294430829,4292454269,4291466115,4290675079,4290743485,4290943732,
-    4288518390,4293963264,4283862775,4284329979,4285068799,4285781164,4285973884,4286101564,4290034460,4294164224,
-    4291529796,4289289312,4289290373,4289291432,4289359601,4286410226,4280556782,4280444402,4280128760,4278252287,
-    4282369933,4283086137,4283540992,4288522496,4293963264,4290540032,4289423360,4289090560,4287770926,4287704422,
-    4287571858,4287365357,4284159214,4279176094,4279058848,4278870691,4278231211,4281367321,
-  ],
+  "swatchColours":null,
   "swfPrecision":0.5,
   "textureGroupId":{
     "name":"Default",
