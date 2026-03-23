@@ -1,31 +1,33 @@
-name: Continuous Integration for Windows export
+name: CI Build
 
 on:
   push:
-    branches: [ "main", "icstuffpt2" ] # Add your branch name here
+    branches: [ "main", "icstuffpt2" ]
   pull_request:
     branches: [ "main", "icstuffpt2" ]
-  workflow_dispatch: # This adds a "Run workflow" button manually
-#This line allows you to run the workflow manually from the GitHub Actions page
-  workflow_call: #This line allows you to run the workflow from another workflow
+
 jobs:
   build:
     runs-on: windows-latest
     steps:
-      - name: Checkout Repository
+      - name: Checkout
         uses: actions/checkout@v4
         with:
           lfs: true
 
-      - name: Setup Igor
-        # We are moving to v2 which is much more stable on Windows
-        uses: bscotch/igor-setup@v2
+      - name: Setup GameMaker
+        # This action handles the Igor setup without the chmod bug
+        uses: gamemaker-homebrew/setup-gamemaker@v1
         with:
-          target-yyp: LowBudgetLegend/LowBudgetLegend.yyp
-          access-key: ${{ secrets.ACCESS_KEY }}
+          # This pulls the runtime version directly from your .yyp file
+          runtime-version: 'latest' 
 
       - name: Build Game
-        uses: bscotch/igor-build@v1
+        uses: gamemaker-homebrew/build-gamemaker@v1
         with:
-          target-yyp: LowBudgetLegend/LowBudgetLegend.yyp
+          # Your project path from the previous logs
+          project-path: LowBudgetLegend/LowBudgetLegend.yyp
+          # Your access key from GitHub Secrets
           access-key: ${{ secrets.ACCESS_KEY }}
+          # Target platform (e.g., Windows, Web, etc.)
+          target: 'Windows'
