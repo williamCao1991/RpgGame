@@ -15,20 +15,31 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
         with:
-          lfs: true # Essential for GameMaker assets
+          lfs: true  # Ensures sprites/sounds are actually downloaded
 
-      - name: Create Bootstrapper Directory
-        # This prevents the "no such file or directory" error by making it first
-        run: mkdir bootstrapper
-
-      - name: Setup Igor
-        uses: bscotch/igor-setup@v1
-        with:
-          # Use the relative path we found in your logs
-          target-yyp: LowBudgetLegend/LowBudgetLegend.yyp
-          access-key: ${{ secrets.ACCESS_KEY }}
+      - name: Manual Setup (Works on all PCs)
+        shell: pwsh
+        run: |
+          # 1. Create the folder if it doesn't exist
+          if (!(Test-Path "bootstrapper")) { New-Item -ItemType Directory -Path "bootstrapper" }
+          
+          # 2. Download the build tool directly from source
+          # This skips the buggy "igor-setup" action entirely
+          Invoke-WebRequest -Uri "https://github.com/bscotch/igor/releases/latest/download/igor-win-x64.zip" -OutFile "igor.zip"
+          
+          # 3. Unzip it into our folder
+          Expand-Archive -Path "igor.zip" -DestinationPath "bootstrapper" -Force
+          
+          # 4. Standardize the name so the next step always finds it
+          if (Test-Path "bootstrapper/igor-win-x64.exe") { 
+              Move-Item "bootstrapper/igor-win-x64.exe" "bootstrapper/Igor.exe" -Force 
+          }
 
       - name: Build Game
         uses: bscotch/igor-build@v1
         with:
+          # Use the relative path to your project
           target-yyp: LowBudgetLegend/LowBudgetLegend.yyp
+          # Tell the builder exactly where we put the tool
+          igor-path: ${{ github.workspace }}\bootstrapper\Igor.exe
+          access-key: ${{ secrets.ACCESS_KEY }}
