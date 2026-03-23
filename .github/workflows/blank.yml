@@ -1,57 +1,47 @@
 name: Continuous Integration for Windows export
 
 on: 
-  push:
-    branches: [ "main", "icstuffpt2" ]
-  workflow_dispatch: 
-
-env:
-  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
+  # push: #Uncomment this line to run the workflow on push
+  workflow_dispatch: #This line allows you to run the workflow manually from the GitHub Actions page
+  workflow_call: #This line allows you to run the workflow from another workflow
 
 jobs:
   build:
     runs-on: windows-2022
-    
     steps:
+      # Check out the repository with the GameMaker project
       - uses: actions/checkout@v4
         with:
-          clean: true
-
-      # Step 1: Manual Cleanup to prevent ENOENT conflicts
-      - name: Cleanup Bootstrapper
-        shell: pwsh
-        run: |
-          if (Test-Path "bootstrapper") { Remove-Item -Recurse -Force "bootstrapper" }
-          New-Item -ItemType Directory -Force -Path "bootstrapper"
-
-      # Step 2: Find your project
+          lfs: true
+      # This step finds the yyp file in the repository and saves the path to an output
       - id: find_yyp
         name: Find the yyp file
-        shell: pwsh
         run: |
-          $yyp = (Get-ChildItem -Path ${{ github.workspace }} -Recurse -Filter *.yyp | Select-Object -First 1).FullName
+          $yyp = Get-ChildItem -Path ${{ github.workspace }} -Recurse -Filter *.yyp
+          Write-Output "YYP file found at: $yyp"
           "yyp-path=$yyp" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-
-      # Step 3: Use Setup v2 with a confirmed stable runtime
-      - name: Use Igor Setup
-        uses: bscotch/igor-setup@v2
+      # This step sets up the GameMaker build CLI tool Igor https://github.com/bscotch/igor-setup
+      - name: use Igor Setup
+        uses: bscotch/igor-setup@v1
         id: igor
         with:
-          access-key: ${{ secrets.ACCESS_KEY }} 
-          # Trying a confirmed stable 2024 runtime
-          runtime-version: '2024.2.0.163' 
-          modules: 'windows'
-
-      # Step 4: Build
-      - name: Use Igor Build
-        uses: bscotch/igor-build@v2
+          target-yyp: ${{ steps.find_yyp.outputs.yyp-path }}
+          access-key: ${{ secrets.ACCESS_KEY }} # To generate your Access Key, check out the Access Key section of the GameMaker Manual's Building via Command Line page: https://manual.gamemaker.io/monthly/en/#t=Settings%2FBuilding_via_Command_Line.htm
+      # This step uses Igor to build the GameMaker project https://github.com/bscotch/igor-build
+      - name: use Igor build
+        uses: bscotch/igor-build@v1
         id: build
         with:
           yyp-path: ${{ steps.find_yyp.outputs.yyp-path }}
           user-dir: ${{ steps.igor.outputs.user-dir }}
-          target: 'Windows'
-
-      - name: Upload Build Artifact
+      # This step uploads the build to the artifacts, so you can download it from the GitHub Actions page or use it in another workflow
+      - name: upload-build
+        uses: actions/upload-artifact@v4
+        with:
+          name: igor-build-windows
+          path: ${{ steps.build.outputs.out-dir }}
+          retention-days: 1 # Longer retention days can incur additional charges. See https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts
+          
         uses: actions/upload-artifact@v4
         with:
           name: igor-build-windows
