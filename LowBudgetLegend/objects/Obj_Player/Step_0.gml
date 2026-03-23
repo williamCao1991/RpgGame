@@ -4,6 +4,7 @@ var _ver = keyboard_check(ord ("S")) - keyboard_check(ord("W"));
 move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_desert);
 
 
+// Handles random encounters while the player is moving by using a timer and chance, then initializes combat and switches rooms
 encounter_timer++;
 if (_hor !=0 || _ver !=0) {
   if (encounter_timer > 60) { // wait 60 frames before allowing encounter

@@ -1,3 +1,4 @@
+//a hotkey for automatically opening combat
 if(instance_exists(obj_combat_switcher)) exit;
             
 var _switcher = instance_create_depth(0,0,0,obj_combat_switcher);

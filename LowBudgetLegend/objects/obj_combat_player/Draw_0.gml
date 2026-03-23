@@ -1,3 +1,4 @@
+// Draws the object and a health bar that scales based on current HP relative to max HP
 draw_self();
 
 var _x = xstart;
