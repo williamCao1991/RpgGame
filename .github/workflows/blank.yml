@@ -1,53 +1,63 @@
 name: Continuous Integration for Windows export
+
 on: 
-  push: #Uncomment this line to run the workflow on push
-  workflow_dispatch: #This line allows you to run the workflow manually from the GitHub Actions page
-  workflow_call: #This line allows you to run the workflow from another workflow
+  push:
+    branches: [ "main" ] # It's best practice to specify a branch
+  workflow_dispatch: 
+  workflow_call: 
+
 jobs:
   build:
     runs-on: windows-2022
+    
     steps:
-      # Check out the repository with the GameMaker project
+      # Check out the repository
       - uses: actions/checkout@v4
         with:
-         clean: true
-      # This step finds the yyp file in the repository and saves the path to an output
+          clean: true
+
+      # Find the .yyp file and save its path
       - id: find_yyp
         name: Find the yyp file
+        shell: pwsh
         run: |
           $yyp = (Get-ChildItem -Path ${{ github.workspace }} -Recurse -Filter *.yyp | Select-Object -First 1).FullName
+          if (-not $yyp) { throw "No .yyp file found in the workspace!" }
           Write-Output "YYP file found at: $yyp"
           "yyp-path=$yyp" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-      # This step sets up the GameMaker build CLI tool Igor https://github.com/bscotch/igor-setup
+
+      # Security check for the Access Key
       - name: Verify Secret Presence
         shell: pwsh
         run: |
-          if ("${{ secrets.ACCESS_KEY }}" -eq "") {
+          if ([string]::IsNullOrWhiteSpace("${{ secrets.ACCESS_KEY }}")) {
             Write-Error "The ACCESS_KEY secret is empty or missing!"
             exit 1
           } else {
             Write-Host "ACCESS_KEY secret found. Proceeding..."
           }
-      - name: use Igor Setup
+
+      # Setup the GameMaker build CLI tool (Igor)
+      - name: Use Igor Setup
         uses: bscotch/igor-setup@v1
         id: igor
         with:
           access-key: ${{ secrets.ACCESS_KEY }} 
           runtime-version: '2024.14.3.260'
-          
-          # 📝 To generate your Access Key, check out the Access Key section of the GameMaker Manual's Building via Command Line page: https://manual.gamemaker.io/monthly/en/#t=Settings%2FBuilding_via_Command_Line.htm
-      # This step uses Igor to build the GameMaker project https://github.com/bscotch/igor-build
-      - name: use Igor build
+
+      # Build the GameMaker project
+      - name: Use Igor Build
         uses: bscotch/igor-build@v1
         id: build
         with:
           yyp-path: ${{ steps.find_yyp.outputs.yyp-path }}
           user-dir: ${{ steps.igor.outputs.user-dir }}
           target: 'Windows'
-      # This step uploads the build to the artifacts, so you can download it from the GitHub Actions page or use it in another workflow
-      - name: upload-build
+
+      # Upload the executable as a GitHub artifact
+      - name: Upload Build Artifact
         uses: actions/upload-artifact@v4
         with:
           name: igor-build-windows
           path: ${{ steps.build.outputs.out-dir }}
-          retention-days: 1 # Longer retention days can incur additional charges. See https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts
+          retention-days: 7 # Kept for a week; 1 day might be too short if you miss a notification
