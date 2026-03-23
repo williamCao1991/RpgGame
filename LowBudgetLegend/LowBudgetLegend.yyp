@@ -84,6 +84,7 @@
     {"id":{"name":"rm_stage_2","path":"rooms/rm_stage_2/rm_stage_2.yy",},},
     {"id":{"name":"rm_stage_3","path":"rooms/rm_stage_3/rm_stage_3.yy",},},
     {"id":{"name":"RoomUI","path":"roomui/RoomUI/RoomUI.yy",},},
+    {"id":{"name":"global_data","path":"scripts/global_data/global_data.yy",},},
     {"id":{"name":"Music_SFX","path":"scripts/Music_SFX/Music_SFX.yy",},},
     {"id":{"name":"Save_conditional","path":"scripts/Save_conditional/Save_conditional.yy",},},
     {"id":{"name":"Save_Universal","path":"scripts/Save_Universal/Save_Universal.yy",},},

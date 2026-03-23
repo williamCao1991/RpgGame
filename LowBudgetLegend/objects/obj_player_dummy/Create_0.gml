@@ -4,7 +4,7 @@ tilemap_desert = layer_tilemap_get_id("Desert_Tiles_Col")
 tilemap_mushroom = layer_tilemap_get_id("Mushroom_Tiles_Col ")
 tilemap_lava = layer_tilemap_get_id("Lava_Tiles_Col ")
 
-//class = [adventurer, knight, wizard, rogue];
+class = ["adventurer", "knight", "wizard", "rogue"];
 
 items = [];
 achievements = [];

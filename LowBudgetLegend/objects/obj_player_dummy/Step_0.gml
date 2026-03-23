@@ -40,9 +40,7 @@ if (keyboard_check_pressed(vk_space)){
               if (current_talking == false){
               var npc_obj = instance_place(x,y-1,obj_npc);
               if (npc_obj != noone){
-                            current_text = npc_obj.Dialogue_Interaction[0];
-                            current_talking = true;
-                            
+                            with(npc_obj){event_user(0);}
               }
                             }
               else{current_talking = false;}

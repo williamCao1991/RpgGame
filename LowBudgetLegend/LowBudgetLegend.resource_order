@@ -45,6 +45,7 @@
     {"name":"rm_stage_2","order":2,"path":"rooms/rm_stage_2/rm_stage_2.yy",},
     {"name":"rm_stage_3","order":3,"path":"rooms/rm_stage_3/rm_stage_3.yy",},
     {"name":"RoomUI","order":7,"path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"global_data","order":5,"path":"scripts/global_data/global_data.yy",},
     {"name":"Save_conditional","order":3,"path":"scripts/Save_conditional/Save_conditional.yy",},
     {"name":"Save_Universal","order":4,"path":"scripts/Save_Universal/Save_Universal.yy",},
     {"name":"SaveData","order":1,"path":"scripts/SaveData/SaveData.yy",},

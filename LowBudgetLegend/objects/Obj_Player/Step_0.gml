@@ -29,3 +29,18 @@ if (encounter_timer > 60) { // wait 60 frames before allowing encounter
 }
 move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_mushroom);
 move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_lava);
+
+
+//Npc Interactoin step
+/* this can be copied into the main player obj once the player is done being configured */
+
+if (keyboard_check_pressed(vk_space)){
+              if (current_talking == false){
+              var npc_obj = instance_place(x,y-1,obj_npc);
+              if (npc_obj != noone){
+                            with(npc_obj){event_user(0);}
+              }
+                            }
+              else{current_talking = false;}
+              
+}
