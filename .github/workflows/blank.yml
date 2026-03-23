@@ -41,9 +41,4 @@ jobs:
           name: igor-build-windows
           path: ${{ steps.build.outputs.out-dir }}
           retention-days: 1 # Longer retention days can incur additional charges. See https://docs.github.com/en/actions/using-workflows/storing-workflow-data-as-artifacts
-          
-        uses: actions/upload-artifact@v4
-        with:
-          name: igor-build-windows
-          path: ${{ steps.build.outputs.out-dir }}
-          retention-days: 1
+     
