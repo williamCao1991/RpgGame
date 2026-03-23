@@ -1,2 +1,3 @@
-hp_total =  20;
-enemy_Atk = 2;
+hp = 20
+hp_total =  hp;
+enemy_atk = 2;

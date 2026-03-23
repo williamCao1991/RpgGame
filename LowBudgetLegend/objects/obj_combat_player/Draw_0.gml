@@ -1,7 +1,7 @@
 draw_self();
 
-var _x = xstart-20;
-var _y = ystart+20;
+var _x = xstart;
+var _y = ystart+50;
 var _w = 40;
 var _h = 10;
 
