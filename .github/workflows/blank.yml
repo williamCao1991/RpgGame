@@ -19,11 +19,19 @@ jobs:
           Write-Output "YYP file found at: $yyp"
           "yyp-path=$yyp" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
       # This step sets up the GameMaker build CLI tool Igor https://github.com/bscotch/igor-setup
+      - name: Verify Secret Presence
+        shell: pwsh
+        run: |
+          if ("${{ secrets.ACCESS_KEY }}" -eq "") {
+            Write-Error "The ACCESS_KEY secret is empty or missing!"
+            exit 1
+          } else {
+            Write-Host "ACCESS_KEY secret found. Proceeding..."
+          }
       - name: use Igor Setup
         uses: bscotch/igor-setup@v1
         id: igor
         with:
-        
           access-key: ${{ secrets.ACCESS_KEY }} 
           runtime-version : 2024.14.3.260
           
