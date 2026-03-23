@@ -10,7 +10,7 @@ jobs:
       # Check out the repository with the GameMaker project
       - uses: actions/checkout@v4
         with:
-          lfs: true
+         clean: true
       # This step finds the yyp file in the repository and saves the path to an output
       - id: find_yyp
         name: Find the yyp file
@@ -23,7 +23,7 @@ jobs:
         uses: bscotch/igor-setup@v1
         id: igor
         with:
-          target-yyp: ${{ steps.find_yyp.outputs.yyp-path }}
+          target-yyp: 'LowBudgetLegend/LowBudgetLegend.yyp'
           access-key: ${{ secrets.ACCESS_KEY }} 
           runtime-version : 2024.14.3.260 # 📝 To generate your Access Key, check out the Access Key section of the GameMaker Manual's Building via Command Line page: https://manual.gamemaker.io/monthly/en/#t=Settings%2FBuilding_via_Command_Line.htm
       # This step uses Igor to build the GameMaker project https://github.com/bscotch/igor-build
