@@ -1,7 +1,7 @@
 {
   "FolderOrderSettings":[
-    {"name":"obj_keys","order":17,"path":"folders/Objects/obj_keys.yy",},
     {"name":"obj_doors","order":16,"path":"folders/Objects/obj_doors.yy",},
+    {"name":"obj_keys","order":17,"path":"folders/Objects/obj_keys.yy",},
     {"name":"Combat_Sprites","order":2,"path":"folders/Sprites/Combat_Sprites.yy",},
     {"name":"Map_Sprites","order":26,"path":"folders/Sprites/Map_Sprites.yy",},
   ],
