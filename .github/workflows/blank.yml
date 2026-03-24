@@ -1,4 +1,4 @@
-name: GameMaker CI
+name: CI Build
 
 on:
   push:
@@ -17,33 +17,21 @@ jobs:
         with:
           lfs: true
 
-      - name: Find yyp
-        id: find_yyp
-        shell: pwsh
-        run: |
-          $yyp = Get-ChildItem -Path ${{ github.workspace }} -Recurse -Filter *.yyp | Select-Object -First 1
-          if (-not $yyp) {
-            Write-Error "No .yyp file found."
-            exit 1
-          }
-          "yyp-path=$($yyp.FullName)" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-
-      - name: Setup Igor
-        id: igor
-        uses: bscotch/igor-setup@v1
+      - name: Setup GameMaker
+        uses: gamemaker-homebrew/setup-gamemaker@v1
         with:
-          target-yyp: ${{ steps.find_yyp.outputs.yyp-path }}
+          runtime-version: latest
+
+      - name: Build Game
+        uses: gamemaker-homebrew/build-gamemaker@v1
+        with:
+          project-path: LowBudgetLegend/LowBudgetLegend.yyp
           access-key: ${{ secrets.ACCESS_KEY }}
-
-      - name: Build
-        id: build
-        uses: bscotch/igor-build@v1
-        with:
-          yyp-path: ${{ steps.find_yyp.outputs.yyp-path }}
-          user-dir: ${{ steps.igor.outputs.user-dir }}
+          target: Windows
 
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: igor-build-windows
-          path: ${{ steps.build.outputs.out-dir }}
+          name: LowBudgetLegend-windows-build
+          path: build
+          if-no-files-found: warn
