@@ -35,5 +35,5 @@
     "path":"sprites/spr_key_of_sadness_and_despair/spr_key_of_sadness_and_despair.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }

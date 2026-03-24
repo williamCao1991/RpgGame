@@ -8,6 +8,5 @@ if (file_exists("save_data.json") == 0)
 	script_execute(Save_conditional);
 }
 else
-{
-	room_goto(rm_stage_1);
-}
+
+room_goto(rm_stage_1);
