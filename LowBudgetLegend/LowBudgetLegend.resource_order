@@ -33,6 +33,7 @@
     {"name":"Obj_pause_menu","order":12,"path":"objects/Obj_pause_menu/Obj_pause_menu.yy",},
     {"name":"Obj_Player","order":8,"path":"objects/Obj_Player/Obj_Player.yy",},
     {"name":"obj_scrollbar","order":8,"path":"objects/obj_scrollbar/obj_scrollbar.yy",},
+    {"name":"Obj_settingbutton_1","order":15,"path":"objects/Obj_settingbutton_1/Obj_settingbutton_1.yy",},
     {"name":"Obj_settingbutton","order":9,"path":"objects/Obj_settingbutton/Obj_settingbutton.yy",},
     {"name":"obj_sounddail","order":14,"path":"objects/obj_sounddail/obj_sounddail.yy",},
     {"name":"Yes_button","order":1,"path":"objects/Yes_button/Yes_button.yy",},

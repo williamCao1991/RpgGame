@@ -1,6 +1,9 @@
-/// @DnDAction : YoYo Games.Rooms.Go_To_Room
-/// @DnDVersion : 1
-/// @DnDHash : 129AF6A7
-/// @DnDArgument : "room" "rm_menu"
-/// @DnDSaveInfo : "room" "rm_menu"
-room_goto(rm_menu);
+
+if (room_exists(global.previous_room))
+{
+    room_goto(global.previous_room);
+}
+else
+{
+    room_goto(rm_menu);
+}

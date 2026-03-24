@@ -71,6 +71,7 @@
     {"id":{"name":"Obj_pause_menu","path":"objects/Obj_pause_menu/Obj_pause_menu.yy",},},
     {"id":{"name":"Obj_Player","path":"objects/Obj_Player/Obj_Player.yy",},},
     {"id":{"name":"obj_scrollbar","path":"objects/obj_scrollbar/obj_scrollbar.yy",},},
+    {"id":{"name":"Obj_settingbutton_1","path":"objects/Obj_settingbutton_1/Obj_settingbutton_1.yy",},},
     {"id":{"name":"Obj_settingbutton","path":"objects/Obj_settingbutton/Obj_settingbutton.yy",},},
     {"id":{"name":"obj_sounddail","path":"objects/obj_sounddail/obj_sounddail.yy",},},
     {"id":{"name":"Save_Override_Check","path":"objects/Save_Override_Check/Save_Override_Check.yy",},},
