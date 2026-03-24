@@ -13,6 +13,7 @@ function scr_save_game()
     
     ds_map_destroy(_map);
     global.saveMessage = "Progress Saved!";
+    global.saveMessageTimer = room_speed * 5.0; // 5 seconds
 }
 
 function scr_load_game() {
