@@ -16,3 +16,6 @@ global.achievements_unlocked = [false, false, false, false, false];
 
 // Call load funct immediately to see if achievements were already unlocked.
 scr_load_game();
+
+// Create usable counter for boss key collection
+global.boss_unlock = 0;
