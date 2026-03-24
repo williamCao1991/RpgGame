@@ -1,4 +1,4 @@
-move_speed=2;
+move_speed=1;
 
 tilemap_desert = layer_tilemap_get_id("Desert_Tiles_Col")
 tilemap_mushroom = layer_tilemap_get_id("Mushroom_Tiles_Col ")
@@ -9,6 +9,8 @@ class = ["adventurer", "knight", "wizard", "rogue"];
 
 items = [];
 achievements = [];
+
+current_talking = false;
 
 encounter_timer = 0;
 
