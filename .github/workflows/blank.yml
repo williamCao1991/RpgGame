@@ -1,12 +1,12 @@
 name: GameMaker CI
 
 on:
-  push:
-    branches: [main, icstuffpt2]
+  push: #this makes sure the build is run on all branches
+    branches: '**'
   pull_request:
-    branches: [main, icstuffpt2]
+    branches: '**'
   workflow_dispatch:
-
+#core function of the Build, job to check the igor and setup for debugging
 jobs:
   build:
     runs-on: windows-2022
@@ -34,7 +34,7 @@ jobs:
             exit 1
           }
           "yyp_path=$($yyp.FullName)" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
-
+       #igor set up built-in GML command line analyzer
       - name: Setup Igor
         id: igor
         uses: bscotch/igor-setup@v1.3.0
@@ -48,7 +48,7 @@ jobs:
         with:
           yyp-path: ${{ steps.find_yyp.outputs.yyp_path }}
           user-dir: ${{ steps.igor.outputs.user-dir }}
-
+#files made that can be seen by the build CI
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
