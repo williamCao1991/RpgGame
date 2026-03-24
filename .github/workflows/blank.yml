@@ -53,5 +53,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: windows-build
-          path: windows-build-${{ github.ref_name }}
+          path: ${{ steps.build.outputs.out-dir }}
           if-no-files-found: error
