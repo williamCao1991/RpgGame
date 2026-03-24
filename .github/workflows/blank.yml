@@ -8,43 +8,42 @@ on:
   workflow_dispatch:
 
 jobs:
-  build-windows:
+  build:
     runs-on: windows-2022
 
     steps:
-      - name: Checkout repository
+      - name: Checkout
         uses: actions/checkout@v4
         with:
           lfs: true
 
-      - name: Find GameMaker project
+      - name: Find yyp
         id: find_yyp
         shell: pwsh
         run: |
           $yyp = Get-ChildItem -Path ${{ github.workspace }} -Recurse -Filter *.yyp | Select-Object -First 1
           if (-not $yyp) {
-            Write-Error "No .yyp file found in repository."
+            Write-Error "No .yyp file found."
             exit 1
           }
-          Write-Host "Found YYP: $($yyp.FullName)"
           "yyp-path=$($yyp.FullName)" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
 
       - name: Setup Igor
         id: igor
-        uses: bscotch/igor-setup@v2
+        uses: bscotch/igor-setup@v1
         with:
-          access-key: ${{ secrets.ACCESS_KEY }}
           target-yyp: ${{ steps.find_yyp.outputs.yyp-path }}
+          access-key: ${{ secrets.ACCESS_KEY }}
 
-      - name: Build Windows game
+      - name: Build
         id: build
         uses: bscotch/igor-build@v1
         with:
           yyp-path: ${{ steps.find_yyp.outputs.yyp-path }}
           user-dir: ${{ steps.igor.outputs.user-dir }}
 
-      - name: Upload build artifact
+      - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: gamemaker-windows-build
+          name: igor-build-windows
           path: ${{ steps.build.outputs.out-dir }}
