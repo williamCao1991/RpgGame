@@ -1,11 +1,8 @@
 name: GameMaker CI
 
 on:
-  push:
-    branches: [main, icstuffpt2]
-  pull_request:
-    branches: [main, icstuffpt2]
-  workflow_dispatch:
+ workflow_dispatch: #This line allows you to run the workflow manually from the GitHub Actions page
+  workflow_call:
 
 jobs:
   build:
