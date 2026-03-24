@@ -1,0 +1,57 @@
+name: GameMaker CI
+
+on:
+  push: #this makes sure the build is run on all branches
+    branches: '**'
+  pull_request:
+    branches: '**'
+  workflow_dispatch:
+#core function of the Build, job to check the igor and setup for debugging
+jobs:
+  build:
+    runs-on: windows-2022
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - name: Debug workspace
+        shell: pwsh
+        run: |
+          Write-Host "Workspace: ${{ github.workspace }}"
+          Get-ChildItem -Path "${{ github.workspace }}"
+          Get-ChildItem -Path "${{ github.workspace }}" -Recurse -Filter *.yyp
+
+      - name: Find yyp
+        id: find_yyp
+        shell: pwsh
+        run: |
+          $yyp = Get-ChildItem -Path "${{ github.workspace }}" -Recurse -Filter *.yyp | Select-Object -First 1
+          if (-not $yyp) {
+            Write-Error "No .yyp file found."
+            exit 1
+          }
+          "yyp_path=$($yyp.FullName)" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+       #igor set up built-in GML command line analyzer
+      - name: Setup Igor
+        id: igor
+        uses: bscotch/igor-setup@v1.3.0
+        with:
+          target-yyp: ${{ steps.find_yyp.outputs.yyp_path }}
+          access-key: ${{ secrets.ACCESS_KEY }}
+
+      - name: Build Windows
+        id: build
+        uses: bscotch/igor-build@v1.2.0
+        with:
+          yyp-path: ${{ steps.find_yyp.outputs.yyp_path }}
+          user-dir: ${{ steps.igor.outputs.user-dir }}
+#files made that can be seen by the build CI
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-build
+          path: ${{ steps.build.outputs.out-dir }}
+          if-no-files-found: error
