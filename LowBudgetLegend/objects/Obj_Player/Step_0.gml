@@ -1,5 +1,18 @@
-var _hor = keyboard_check(ord ("D")) - keyboard_check(ord("A"));
-var _ver = keyboard_check(ord ("S")) - keyboard_check(ord("W"));
+// Check if either pause or settings UI is active
+var paused = layer_get_visible("PauseLayer2");
+var in_settings = layer_get_visible("SettingLayer");
+
+// If either is active, freeze the player
+if (paused || in_settings) {
+    exit;
+}
+
+
+
+var _hor = keyboard_check(ord("D")) - keyboard_check(ord("A"));
+var _ver = keyboard_check(ord("S")) - keyboard_check(ord("W"));
+
+
 
 move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_desert);
 move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_mushroom);
@@ -32,3 +45,18 @@ if (_hor !=0 || _ver !=0) {
 }
  move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_mushroom);
 move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_lava);
+
+
+//Npc Interactoin step
+/* this can be copied into the main player obj once the player is done being configured */
+
+if (keyboard_check_pressed(vk_space)){
+              if (current_talking == false){
+              var npc_obj = instance_place(x,y-1,obj_npc);
+              if (npc_obj != noone){
+                            with(npc_obj){event_user(0);}
+              }
+                            }
+              else{current_talking = false;}
+              
+}

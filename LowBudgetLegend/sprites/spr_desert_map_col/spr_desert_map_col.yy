@@ -1,7 +1,7 @@
 {
   "$GMSprite":"v2",
   "%Name":"spr_desert_map_col",
-  "bboxMode":0,
+  "bboxMode":1,
   "bbox_bottom":735,
   "bbox_left":0,
   "bbox_right":1279,
