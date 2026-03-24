@@ -43,10 +43,8 @@ scr_scrollable_set_Last_Item_Position(id, 1046);
 // false = locked, true = unlocked
 global.achievements_unlocked = [false, false, false, false, false];
 
-// Call load funct immediately to see if achievements were already unlocked.
-scr_load_game();
-
 // Create usable counter for boss key collection
 global.boss_unlock = 0;
+
 // Load saved achievement data (if it exists) when the game starts
 scr_load_game();

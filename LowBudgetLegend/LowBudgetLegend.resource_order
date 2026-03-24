@@ -1,10 +1,10 @@
 {
   "FolderOrderSettings":[
+    {"name":"npc_interactions","order":15,"path":"folders/Objects/npc_interactions.yy",},
     {"name":"obj_doors","order":16,"path":"folders/Objects/obj_doors.yy",},
     {"name":"obj_keys","order":17,"path":"folders/Objects/obj_keys.yy",},
     {"name":"Combat_Sprites","order":2,"path":"folders/Sprites/Combat_Sprites.yy",},
     {"name":"Map_Sprites","order":26,"path":"folders/Sprites/Map_Sprites.yy",},
-    {"name":"npc_interactions","order":15,"path":"folders/Objects/npc_interactions.yy",},
   ],
   "ResourceOrderSettings":[
     {"name":"No_button","order":2,"path":"objects/No_button/No_button.yy",},
