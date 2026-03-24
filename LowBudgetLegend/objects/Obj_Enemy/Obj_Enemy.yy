@@ -29,7 +29,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_enemy_placeholder",
+    "path":"sprites/spr_enemy_placeholder/spr_enemy_placeholder.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }
