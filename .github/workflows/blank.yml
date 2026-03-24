@@ -2,7 +2,7 @@ name: GameMaker CI
 
 on:
  workflow_dispatch: #This line allows you to run the workflow manually from the GitHub Actions page
-  workflow_call:
+ workflow_call:
 
 jobs:
   build:
