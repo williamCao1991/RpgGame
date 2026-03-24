@@ -15,6 +15,9 @@ var _ver = keyboard_check(ord("S")) - keyboard_check(ord("W"));
 
 
 move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_desert);
+move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_mushroom);
+move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_lava);
+move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_void);
 
 
 // Handles random encounters while the player is moving by using a timer and chance, then initializes combat and switches rooms
