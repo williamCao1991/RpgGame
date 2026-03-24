@@ -2,9 +2,9 @@ name: GameMaker CI
 
 on:
   push: #this makes sure the build is run on all branches
-    branches: [**]
+    branches: '**'
   pull_request:
-    branches: [**]
+    branches: '**'
   workflow_dispatch:
 #core function of the Build, job to check the igor and setup for debugging
 jobs:
