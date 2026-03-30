@@ -14,6 +14,10 @@ current_talking = false;
 
 encounter_timer = 0;
 
-hp = 50;
-hp_total = hp;
+atk = 2;
+def = 2;
+agi = 2;
+mag = 2;
+hp = 10 + 10*def;
+hp_total = 10 + 10*def;
 damage = 10;
