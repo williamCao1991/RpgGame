@@ -12,10 +12,10 @@
   "Folders":[
     {"$GMFolder":"","%Name":"Fonts","folderPath":"folders/Fonts.yy","name":"Fonts","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"obj_collision","folderPath":"folders/Objects/obj_collision.yy","name":"obj_collision","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"npc_interactions","folderPath":"folders/Objects/npc_interactions.yy","name":"npc_interactions","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"obj_achievements-folder","folderPath":"folders/Objects/obj_achievements-folder.yy","name":"obj_achievements-folder","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"obj_buttons_folder","folderPath":"folders/Objects/obj_buttons_folder.yy","name":"obj_buttons_folder","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"obj_collision","folderPath":"folders/Objects/obj_collision.yy","name":"obj_collision","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"obj_combat_folder","folderPath":"folders/Objects/obj_combat_folder.yy","name":"obj_combat_folder","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"obj_doors","folderPath":"folders/Objects/obj_doors.yy","name":"obj_doors","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"obj_keys","folderPath":"folders/Objects/obj_keys.yy","name":"obj_keys","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -34,7 +34,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.3.217",
+    "IDEVersion":"2024.14.4.221",
   },
   "name":"LowBudgetLegend",
   "resources":[
@@ -120,6 +120,7 @@
     {"id":{"name":"spr_Button_Recover","path":"sprites/spr_Button_Recover/spr_Button_Recover.yy",},},
     {"id":{"name":"spr_button","path":"sprites/spr_button/spr_button.yy",},},
     {"id":{"name":"spr_Combat_Screen","path":"sprites/spr_Combat_Screen/spr_Combat_Screen.yy",},},
+    {"id":{"name":"spr_desert_knight","path":"sprites/spr_desert_knight/spr_desert_knight.yy",},},
     {"id":{"name":"spr_desert_map_col","path":"sprites/spr_desert_map_col/spr_desert_map_col.yy",},},
     {"id":{"name":"spr_desert_map","path":"sprites/spr_desert_map/spr_desert_map.yy",},},
     {"id":{"name":"spr_enemy_placeholder","path":"sprites/spr_enemy_placeholder/spr_enemy_placeholder.yy",},},

@@ -1,7 +1,7 @@
 {
   "FolderOrderSettings":[
-    {"name":"obj_collision","order":18,"path":"folders/Objects/obj_collision.yy",},
     {"name":"npc_interactions","order":15,"path":"folders/Objects/npc_interactions.yy",},
+    {"name":"obj_collision","order":18,"path":"folders/Objects/obj_collision.yy",},
     {"name":"obj_doors","order":16,"path":"folders/Objects/obj_doors.yy",},
     {"name":"obj_keys","order":17,"path":"folders/Objects/obj_keys.yy",},
     {"name":"Combat_Sprites","order":2,"path":"folders/Sprites/Combat_Sprites.yy",},
@@ -75,6 +75,7 @@
     {"name":"spr_Button_End_Turn","order":1,"path":"sprites/spr_Button_End_Turn/spr_Button_End_Turn.yy",},
     {"name":"spr_Button_Recover","order":5,"path":"sprites/spr_Button_Recover/spr_Button_Recover.yy",},
     {"name":"spr_button","order":7,"path":"sprites/spr_button/spr_button.yy",},
+    {"name":"spr_desert_knight","order":8,"path":"sprites/spr_desert_knight/spr_desert_knight.yy",},
     {"name":"spr_desert_map_col","order":3,"path":"sprites/spr_desert_map_col/spr_desert_map_col.yy",},
     {"name":"spr_desert_map","order":5,"path":"sprites/spr_desert_map/spr_desert_map.yy",},
     {"name":"spr_enemy_placeholder","order":6,"path":"sprites/spr_enemy_placeholder/spr_enemy_placeholder.yy",},
