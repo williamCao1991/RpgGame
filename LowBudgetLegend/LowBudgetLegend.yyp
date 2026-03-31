@@ -15,6 +15,7 @@
     {"$GMFolder":"","%Name":"npc_interactions","folderPath":"folders/Objects/npc_interactions.yy","name":"npc_interactions","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"obj_achievements-folder","folderPath":"folders/Objects/obj_achievements-folder.yy","name":"obj_achievements-folder","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"obj_buttons_folder","folderPath":"folders/Objects/obj_buttons_folder.yy","name":"obj_buttons_folder","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"obj_collision","folderPath":"folders/Objects/obj_collision.yy","name":"obj_collision","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"obj_combat_folder","folderPath":"folders/Objects/obj_combat_folder.yy","name":"obj_combat_folder","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Pop_ups","folderPath":"folders/Objects/Pop_ups.yy","name":"Pop_ups","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Rooms","folderPath":"folders/Rooms.yy","name":"Rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -29,7 +30,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2024.14.3.217",
+    "IDEVersion":"2024.14.4.222",
   },
   "name":"LowBudgetLegend",
   "resources":[
@@ -78,6 +79,7 @@
     {"id":{"name":"Obj_settingbutton_1","path":"objects/Obj_settingbutton_1/Obj_settingbutton_1.yy",},},
     {"id":{"name":"Obj_settingbutton","path":"objects/Obj_settingbutton/Obj_settingbutton.yy",},},
     {"id":{"name":"obj_sounddail","path":"objects/obj_sounddail/obj_sounddail.yy",},},
+    {"id":{"name":"obj_textbox","path":"objects/obj_textbox/obj_textbox.yy",},},
     {"id":{"name":"Save_Override_Check","path":"objects/Save_Override_Check/Save_Override_Check.yy",},},
     {"id":{"name":"Yes_button","path":"objects/Yes_button/Yes_button.yy",},},
     {"id":{"name":"rm_achievements_page","path":"rooms/rm_achievements_page/rm_achievements_page.yy",},},
