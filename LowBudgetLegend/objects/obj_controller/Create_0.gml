@@ -1,3 +1,8 @@
+if (!variable_global_exists("has_saved"))
+{
+    global.has_saved = false;
+}
+
 // Check if the global variable "paused" exists
 // If not, create it and set it to false (game starts unpaused)
 if (!variable_global_exists("paused"))
@@ -46,5 +51,5 @@ global.achievements_unlocked = [false, false, false, false, false];
 // Create usable counter for boss key collection
 global.boss_unlock = 0;
 
-// Load saved achievement data (if it exists) when the game starts
+// Load saved achievement data and other data(if it exists) when the game starts
 scr_load_game();

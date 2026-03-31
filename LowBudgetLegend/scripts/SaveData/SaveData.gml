@@ -1,34 +1,70 @@
 function scr_save_game()
 {
     var _map = ds_map_create();
-    
-    // Add our achievement array to the map
-    // We turn the array into a string so it saves easily
+
+    // Find the player
+    var _player = instance_find(Obj_Player, 0);
+
+    // Save achievements
     ds_map_add(_map, "achievements", json_stringify(global.achievements_unlocked));
-    
-    // Save to a file
+
+    // Save room
+    ds_map_add(_map, "saved_room", room_get_name(room));
+
+    // Save player position (ONLY if player exists)
+    if (_player != noone)
+    {
+        ds_map_add(_map, "player_x", _player.x);
+        ds_map_add(_map, "player_y", _player.y);
+    }
+
     var _file = file_text_open_write("save_data.json");
     file_text_write_string(_file, json_encode(_map));
     file_text_close(_file);
-    
+
     ds_map_destroy(_map);
+
     global.saveMessage = "Progress Saved!";
-    global.saveMessageTimer = room_speed * 5.0; // 5 seconds
+    global.saveMessageTimer = room_speed * 5;
+	
+	global.has_saved = true;
 }
 
-function scr_load_game() {
-    if (file_exists("save_data.json")) {
-        var _file = file_text_open_read("save_data.json");
-        var _json = file_text_read_string(_file);
-        file_text_close(_file);
-        
-        var _map = json_decode(_json);
-        
-        // Pull the data back out and turn the string back into an array
-        if (ds_map_exists(_map, "achievements")) {
-            global.achievements_unlocked = json_parse(_map[? "achievements"]);
-        }
-        
-        ds_map_destroy(_map);
+function scr_load_game()
+{
+    if (!file_exists("save_data.json"))
+    {
+        return false;
     }
+
+    var _file = file_text_open_read("save_data.json");
+    var _json = file_text_read_string(_file);
+    file_text_close(_file);
+
+    var _map = json_decode(_json);
+
+    // Load achievements
+    if (ds_map_exists(_map, "achievements"))
+    {
+        global.achievements_unlocked = json_parse(_map[? "achievements"]);
+    }
+
+    // Load room FIRST
+    var _room_name = _map[? "saved_room"];
+    var _room_index = asset_get_index(_room_name);
+
+    if (_room_index != -1)
+    {
+        room_goto(_room_index);
+    }
+
+    // Store position globally (IMPORTANT)
+    if (ds_map_exists(_map, "player_x"))
+    {
+        global.load_x = _map[? "player_x"];
+        global.load_y = _map[? "player_y"];
+    }
+
+    ds_map_destroy(_map);
+    return true;
 }
