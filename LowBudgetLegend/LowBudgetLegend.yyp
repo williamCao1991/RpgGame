@@ -134,6 +134,7 @@
     {"id":{"name":"spr_locked_boss_door","path":"sprites/spr_locked_boss_door/spr_locked_boss_door.yy",},},
     {"id":{"name":"spr_map_entrance","path":"sprites/spr_map_entrance/spr_map_entrance.yy",},},
     {"id":{"name":"spr_map_exit","path":"sprites/spr_map_exit/spr_map_exit.yy",},},
+    {"id":{"name":"spr_mecharogue","path":"sprites/spr_mecharogue/spr_mecharogue.yy",},},
     {"id":{"name":"spr_menu_background","path":"sprites/spr_menu_background/spr_menu_background.yy",},},
     {"id":{"name":"spr_mushroom_map_col","path":"sprites/spr_mushroom_map_col/spr_mushroom_map_col.yy",},},
     {"id":{"name":"spr_mushroom_map","path":"sprites/spr_mushroom_map/spr_mushroom_map.yy",},},
