@@ -137,6 +137,7 @@
     {"id":{"name":"spr_menu_background","path":"sprites/spr_menu_background/spr_menu_background.yy",},},
     {"id":{"name":"spr_mushroom_map_col","path":"sprites/spr_mushroom_map_col/spr_mushroom_map_col.yy",},},
     {"id":{"name":"spr_mushroom_map","path":"sprites/spr_mushroom_map/spr_mushroom_map.yy",},},
+    {"id":{"name":"spr_mushroomancer","path":"sprites/spr_mushroomancer/spr_mushroomancer.yy",},},
     {"id":{"name":"spr_player_back_idle","path":"sprites/spr_player_back_idle/spr_player_back_idle.yy",},},
     {"id":{"name":"spr_player_front_idle","path":"sprites/spr_player_front_idle/spr_player_front_idle.yy",},},
     {"id":{"name":"spr_player_front_view","path":"sprites/spr_player_front_view/spr_player_front_view.yy",},},
