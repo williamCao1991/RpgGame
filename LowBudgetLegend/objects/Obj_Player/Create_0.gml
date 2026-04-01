@@ -17,3 +17,7 @@ encounter_timer = 0;
 hp = 50;
 hp_total = hp;
 damage = 10;
+def = 2;
+mag = 2;
+eng = 10; // Set to 10 for now. If we need to change for better class implementation, do so.
+eng_total = eng;
