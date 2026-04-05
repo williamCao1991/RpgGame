@@ -2,7 +2,7 @@ if (menu_open) {
     
     // swap font for this room
     var old_font = draw_get_font();
-    draw_set_font(fnt_menu);
+    draw_set_font(fnt_small);
     
     for (var i = 0; i < array_length(options); i++) {
         

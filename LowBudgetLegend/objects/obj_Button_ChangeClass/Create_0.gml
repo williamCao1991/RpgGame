@@ -1,5 +1,5 @@
 action = function() {
-    var dropdown = instance_find(obj_class_change_dropdown, 0);
+    var dropdown = instance_find(obj_dropdown_change_class, 0);
 
     if (dropdown != noone) {
         dropdown.menu_open = !dropdown.menu_open;

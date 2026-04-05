@@ -13,7 +13,7 @@ if (menu_open && mouse_check_button_pressed(mb_left)) {
     var clicked = false;
     
     for (var i = 0; i < array_length(options); i++) {
-        var ox = x;
+        var ox = x-50;
         var oy = y + i * menu_item_h;
 
         if (point_in_rectangle(mouse_x, mouse_y, ox, oy, ox + menu_width, oy + menu_item_h)) {
