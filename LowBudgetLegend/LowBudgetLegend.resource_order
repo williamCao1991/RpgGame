@@ -28,6 +28,7 @@
     {"name":"obj_button_quit_game","order":3,"path":"objects/obj_button_quit_game/obj_button_quit_game.yy",},
     {"name":"obj_Button_Recover","order":8,"path":"objects/obj_Button_Recover/obj_Button_Recover.yy",},
     {"name":"obj_button_settings","order":6,"path":"objects/obj_button_settings/obj_button_settings.yy",},
+    {"name":"obj_class_change_dropdown","order":11,"path":"objects/obj_class_change_dropdown/obj_class_change_dropdown.yy",},
     {"name":"obj_col_desert","order":1,"path":"objects/obj_col_desert/obj_col_desert.yy",},
     {"name":"obj_col_lava","order":2,"path":"objects/obj_col_lava/obj_col_lava.yy",},
     {"name":"obj_col_mushroom","order":4,"path":"objects/obj_col_mushroom/obj_col_mushroom.yy",},

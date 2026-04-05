@@ -6,29 +6,15 @@ player_attack = function(_damage) {
     enemy_turn = 1;
     alarm[0] = 40;
 }
-player_change_class = function(class) {
-    if class == "adventurer" {
-        Obj_Player.atk = 2;
-        Obj_Player.def = 2;
-        Obj_Player.agi = 2;
-        Obj_Player.mag = 2;
-    } else if class == "knight" {
-        Obj_Player.atk = 3;
-        Obj_Player.def = 5;
-        Obj_Player.agi = 2;
-        Obj_Player.mag = 2;
-    } else if class == "rogue" {
-        Obj_Player.atk = 3;
-        Obj_Player.def = 3;
-        Obj_Player.agi = 5;
-        Obj_Player.mag = 1;
-    } else if class == "wizard" {
-        Obj_Player.atk = 5;
-        Obj_Player.def = 1;
-        Obj_Player.agi = 1;
-        Obj_Player.mag = 5;
+
+player_change_class = function(class_name) {
+    switch (class_name) {
+        case "adventurer": global.player_class_stats = {atk:2, def:2, agi:2, mag:2}; break;
+        case "knight":    global.player_class_stats = {atk:3, def:5, agi:2, mag:2}; break;
+        case "rogue":     global.player_class_stats = {atk:3, def:3, agi:5, mag:1}; break;
+        case "wizard":    global.player_class_stats = {atk:5, def:1, agi:1, mag:5}; break;
     }
-}
+};
 
 // Checks if combat should end by seeing if either the player or enemy has 0 or less HP
 check_for_end = function () {
