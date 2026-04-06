@@ -15,4 +15,4 @@ function playAudio(musicTrack, soundEffect)
 
 playAudio(BackgroundMusic, -1);
 
-playAudio(-1, HurtSFX);
+//playAudio(-1, HurtSFX);

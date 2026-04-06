@@ -1,1 +1,1 @@
-SaveData();
+scr_save_game();

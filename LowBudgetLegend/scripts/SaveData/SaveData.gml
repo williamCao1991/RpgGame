@@ -4,6 +4,7 @@ function scr_save_game()
     
     // Add our achievement array to the map
     // We turn the array into a string so it saves easily
+	ds_map_add(_saveFile, "rm_stage_1", json_stringify(rm_stage_1));
     ds_map_add(_map, "achievements", json_stringify(global.achievements_unlocked));
     
     // Save to a file
@@ -13,8 +14,9 @@ function scr_save_game()
     
     ds_map_destroy(_map);
     global.saveMessage = "Progress Saved!";
-    global.saveMessageTimer = room_speed * 5.0; // 5 seconds
+    global.saveMessageTimer = speed * 5.0; // 5 seconds
 }
+
 
 function scr_load_game() {
     if (file_exists("save_data.json")) {
