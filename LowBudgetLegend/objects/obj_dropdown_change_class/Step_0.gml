@@ -21,14 +21,7 @@ if (menu_open && mouse_check_button_pressed(mb_left)) {
             selected_option = i;
             clicked = true;
             
-            // Call the class change function
             obj_combat_manager.player_change_class(options[i]);
-            
-            //Update combat stats
-            var combat = instance_find(obj_combat_player, 0); // get first combat instance in the room
-            if (combat != noone) {
-                combat.sync_stats_from_player(); // updates obj_player stats
-            }
         }
     }
     

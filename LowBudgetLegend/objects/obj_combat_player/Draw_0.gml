@@ -1,10 +1,27 @@
-// Draws the object and a health bar that scales based on current HP relative to max HP
 draw_self();
 
-var _x = xstart;
-var _y = ystart+50;
-var _w = 40;
+var _w = 80;
 var _h = 10;
 
-draw_sprite_stretched(spr_health_box, 0, _x, _y, _w, _h)
-draw_sprite_stretched_ext(spr_health_box, 1, _x, _y, _w*(data.hp/data.hp_total), _h, c_green, 1);
+// keep the visual horizontal alignment you liked
+var _x = x - _w * 0.20;
+
+// fixed position under the character
+var _y = y + 55;
+
+var hp_ratio = clamp(data.hp / data.hp_total, 0, 1);
+
+// background
+draw_sprite_stretched(spr_health_box, 0, _x, _y, _w, _h);
+
+// fill
+draw_sprite_stretched_ext(
+    spr_health_box,
+    1,
+    _x,
+    _y,
+    _w * hp_ratio,
+    _h,
+    c_green,
+    1
+);

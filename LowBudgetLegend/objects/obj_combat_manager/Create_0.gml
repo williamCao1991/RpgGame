@@ -8,11 +8,34 @@ player_attack = function(_damage) {
 }
 
 player_change_class = function(class_name) {
+    global.player_class = class_name;
+
     switch (class_name) {
-        case "adventurer": global.player_class_stats = {atk:2, def:2, agi:2, mag:2}; break;
-        case "knight":    global.player_class_stats = {atk:3, def:5, agi:2, mag:2}; break;
-        case "rogue":     global.player_class_stats = {atk:3, def:3, agi:5, mag:1}; break;
-        case "wizard":    global.player_class_stats = {atk:5, def:1, agi:1, mag:5}; break;
+        case "adventurer":
+            global.player_class_stats = {atk:2, def:2, agi:2, mag:2};
+            break;
+
+        case "knight":
+            global.player_class_stats = {atk:3, def:5, agi:2, mag:2};
+            break;
+
+        case "rogue":
+            global.player_class_stats = {atk:3, def:3, agi:5, mag:1};
+            break;
+
+        case "wizard":
+            global.player_class_stats = {atk:5, def:1, agi:1, mag:5};
+            break;
+    }
+
+    var player = instance_find(Obj_Player, 0);
+    if (player != noone) {
+        player.apply_class_change();
+    }
+
+    var combat = instance_find(obj_combat_player, 0);
+    if (combat != noone) {
+        combat.apply_class_change();
     }
 };
 

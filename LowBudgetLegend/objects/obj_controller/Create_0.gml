@@ -49,7 +49,9 @@ global.boss_unlock = 0;
 // Load saved achievement data (if it exists) when the game starts
 scr_load_game();
 
-//initializes player stats as adventurer
+// initializes player stats as adventurer
+global.player_class = "adventurer";
+
 global.player_class_stats = {
     atk: 2,
     def: 2,
