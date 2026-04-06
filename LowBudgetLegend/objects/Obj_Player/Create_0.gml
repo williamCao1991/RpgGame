@@ -1,4 +1,4 @@
-move_speed=1;
+move_speed=2;
 
 //tilemap_desert = layer_tilemap_get_id("Desert_Tiles_Col")
 //tilemap_mushroom = layer_tilemap_get_id("Mushroom_Tiles_Col ")
@@ -14,6 +14,12 @@ current_talking = false;
 
 encounter_timer = 0;
 
-hp = 50;
-hp_total = hp;
-damage = 10;
+
+atk = global.player_class_stats.atk;
+def = global.player_class_stats.def;
+agi = global.player_class_stats.agi;
+mag = global.player_class_stats.mag;
+
+hp = 10 + 10*def;
+hp_total = 10 + 10*def;
+damage = 10*atk;

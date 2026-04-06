@@ -9,6 +9,7 @@
     {"name":"spr_player_animation","order":18,"path":"folders/Sprites/spr_player_animation.yy",},
   ],
   "ResourceOrderSettings":[
+    {"name":"fnt_small","order":1,"path":"fonts/fnt_small/fnt_small.yy",},
     {"name":"No_button","order":2,"path":"objects/No_button/No_button.yy",},
     {"name":"obj_achievement2","order":1,"path":"objects/obj_achievement2/obj_achievement2.yy",},
     {"name":"obj_achievement3","order":2,"path":"objects/obj_achievement3/obj_achievement3.yy",},
@@ -42,6 +43,7 @@
     {"name":"obj_door_boss","order":3,"path":"objects/obj_door_boss/obj_door_boss.yy",},
     {"name":"obj_door_entrance","order":1,"path":"objects/obj_door_entrance/obj_door_entrance.yy",},
     {"name":"obj_door_exit","order":2,"path":"objects/obj_door_exit/obj_door_exit.yy",},
+    {"name":"obj_dropdown_change_class","order":11,"path":"objects/obj_dropdown_change_class/obj_dropdown_change_class.yy",},
     {"name":"Obj_Enemy","order":1,"path":"objects/Obj_Enemy/Obj_Enemy.yy",},
     {"name":"Obj_Item","order":2,"path":"objects/Obj_Item/Obj_Item.yy",},
     {"name":"obj_menu_title","order":4,"path":"objects/obj_menu_title/obj_menu_title.yy",},
