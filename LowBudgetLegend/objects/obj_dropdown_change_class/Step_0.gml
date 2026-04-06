@@ -21,7 +21,9 @@ if (menu_open && mouse_check_button_pressed(mb_left)) {
             selected_option = i;
             clicked = true;
             
-            obj_combat_manager.player_change_class(options[i]);
+            with (obj_combat_manager) {
+                player_change_class(other.options[i]);
+}
         }
     }
     

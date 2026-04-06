@@ -1,4 +1,4 @@
 image_speed = 0.4;
+alarm[0] = 10; // simple lifetime for now
 
-// destroy when animation ends
-alarm[0] = sprite_get_number(sprite_index) / image_speed;
+depth = -1000;

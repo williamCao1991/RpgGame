@@ -25,3 +25,29 @@ draw_sprite_stretched_ext(
     c_green,
     1
 );
+
+// HP text
+draw_set_font(fnt_small);
+draw_set_halign(fa_center);
+draw_set_valign(fa_middle);
+
+var tx = _x + (_w * 0.5);
+var ty = _y + _h + 8;
+var txt = string(floor(data.hp)) + " / " + string(floor(data.hp_total));
+
+// outline
+draw_set_color(c_black);
+draw_text(tx - 1, ty, txt);
+draw_text(tx + 1, ty, txt);
+draw_text(tx, ty - 1, txt);
+draw_text(tx, ty + 1, txt);
+
+// main text
+draw_set_color(c_white);
+draw_text(tx, ty, txt);
+
+// reset draw settings
+draw_set_halign(fa_left);
+draw_set_valign(fa_top);
+draw_set_color(c_white);
+draw_set_alpha(1);

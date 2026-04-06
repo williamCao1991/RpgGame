@@ -41,6 +41,7 @@
     {"name":"obj_Combat_Screen","order":4,"path":"objects/obj_Combat_Screen/obj_Combat_Screen.yy",},
     {"name":"obj_combat_switcher","order":5,"path":"objects/obj_combat_switcher/obj_combat_switcher.yy",},
     {"name":"obj_controller","order":7,"path":"objects/obj_controller/obj_controller.yy",},
+    {"name":"obj_damage_popup","order":13,"path":"objects/obj_damage_popup/obj_damage_popup.yy",},
     {"name":"obj_door_boss","order":3,"path":"objects/obj_door_boss/obj_door_boss.yy",},
     {"name":"obj_door_entrance","order":1,"path":"objects/obj_door_entrance/obj_door_entrance.yy",},
     {"name":"obj_door_exit","order":2,"path":"objects/obj_door_exit/obj_door_exit.yy",},

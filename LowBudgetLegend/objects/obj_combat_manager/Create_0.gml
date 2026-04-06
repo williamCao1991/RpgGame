@@ -1,11 +1,32 @@
 enemy_turn = 0;
 damage_to_enemy = 0;
+attack_vfx_sprite = -1;
+
 // Handles the player attacking: stores damage, switches to enemy turn, and starts a delay using an alarm
 player_attack = function(_damage) {
     damage_to_enemy = _damage;
     enemy_turn = 1;
+
+    switch (global.player_class) {
+        case "knight":
+            attack_vfx_sprite = -1;
+            break;
+
+        case "rogue":
+            attack_vfx_sprite = -1;
+            break;
+
+        case "wizard":
+            attack_vfx_sprite = -1;
+            break;
+
+        default:
+            attack_vfx_sprite = -1;
+            break;
+    }
+
     alarm[0] = 40;
-}
+};
 
 player_change_class = function(class_name) {
     global.player_class = class_name;
@@ -39,7 +60,6 @@ player_change_class = function(class_name) {
     }
 };
 
-// Checks if combat should end by seeing if either the player or enemy has 0 or less HP
-check_for_end = function () {
-    return (obj_combat_enemy.data.hp <= 0 || obj_combat_player.data.hp <= 0)
-}
+check_for_end = function() {
+    return (obj_combat_enemy.data.hp <= 0 || obj_combat_player.data.hp <= 0);
+};
