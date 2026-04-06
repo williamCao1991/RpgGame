@@ -1,17 +1,15 @@
 function scr_save_game()
 {
     var _map = ds_map_create();
-
-    // Find the player
     var _player = instance_find(Obj_Player, 0);
 
     // Save achievements
     ds_map_add(_map, "achievements", json_stringify(global.achievements_unlocked));
 
-    // Save room
+    // Save current room
     ds_map_add(_map, "saved_room", room_get_name(room));
 
-    // Save player position (ONLY if player exists)
+    // Save player position if player exists
     if (_player != noone)
     {
         ds_map_add(_map, "player_x", _player.x);
@@ -26,9 +24,10 @@ function scr_save_game()
 
     global.saveMessage = "Progress Saved!";
     global.saveMessageTimer = room_speed * 5;
-	
-	global.has_saved = true;
+
+    global.has_saved = true;
 }
+
 
 function scr_load_game()
 {
@@ -43,28 +42,35 @@ function scr_load_game()
 
     var _map = json_decode(_json);
 
-    // Load achievements
     if (ds_map_exists(_map, "achievements"))
     {
         global.achievements_unlocked = json_parse(_map[? "achievements"]);
     }
 
-    // Load room FIRST
-    var _room_name = _map[? "saved_room"];
-    var _room_index = asset_get_index(_room_name);
-
-    if (_room_index != -1)
-    {
-        room_goto(_room_index);
-    }
-
-    // Store position globally (IMPORTANT)
-    if (ds_map_exists(_map, "player_x"))
+    if (ds_map_exists(_map, "player_x") && ds_map_exists(_map, "player_y"))
     {
         global.load_x = _map[? "player_x"];
         global.load_y = _map[? "player_y"];
     }
+    else
+    {
+        global.load_x = undefined;
+        global.load_y = undefined;
+    }
+
+    global.is_loading_game = true;
+    global.has_saved = true;
+
+    var _room_name = _map[? "saved_room"];
+    var _room_index = asset_get_index(_room_name);
 
     ds_map_destroy(_map);
-    return true;
+
+    if (_room_index != -1)
+    {
+        room_goto(_room_index);
+        return true;
+    }
+
+    return false;
 }
