@@ -1,0 +1,69 @@
+name: GameMaker CI
+
+# Define what triggers this workflow
+on:
+  # Triggers the build on every push to any branch
+  push:
+    branches: '**'
+  # Triggers the build when a Pull Request is opened or updated for any branch
+  pull_request:
+    branches: '**'
+  # Allows you to manually run this workflow from the GitHub Actions tab
+  workflow_dispatch:
+
+jobs:
+  build:
+    # GameMaker builds generally require a Windows environment
+    runs-on: windows-2022
+
+    steps:
+      # Step 1: Download the repository code onto the runner
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          lfs: true # Ensures Large File Storage assets (sprites, sounds) are pulled correctly
+
+      # Step 2: Print workspace details to the log to verify file structure
+      - name: Debug workspace
+        shell: pwsh
+        run: |
+          Write-Host "Workspace: ${{ github.workspace }}"
+          Get-ChildItem -Path "${{ github.workspace }}"
+          Get-ChildItem -Path "${{ github.workspace }}" -Recurse -Filter *.yyp
+
+      # Step 3: Locate the GameMaker Project file (.yyp) dynamically
+      - name: Find yyp
+        id: find_yyp
+        shell: pwsh
+        run: |
+          $yyp = Get-ChildItem -Path "${{ github.workspace }}" -Recurse -Filter *.yyp | Select-Object -First 1
+          if (-not $yyp) {
+            Write-Error "No .yyp file found. Build cannot continue."
+            exit 1
+          }
+          # Save the path to an output variable for use in later steps
+          "yyp_path=$($yyp.FullName)" | Out-File -FilePath $env:GITHUB_OUTPUT -Append
+
+      # Step 4: Initialize Igor (the GameMaker command-line tool)
+      - name: Setup Igor
+        id: igor
+        uses: bscotch/igor-setup@v1.3.0
+        with:
+          target-yyp: ${{ steps.find_yyp.outputs.yyp_path }}
+          access-key: ${{ secrets.ACCESS_KEY }} # Uses your encrypted GitHub Secret for licensing
+
+      # Step 5: Execute the actual compilation for Windows
+      - name: Build Windows
+        id: build
+        uses: bscotch/igor-build@v1.2.0
+        with:
+          yyp-path: ${{ steps.find_yyp.outputs.yyp_path }}
+          user-dir: ${{ steps.igor.outputs.user-dir }}
+
+      # Step 6: Save the resulting .zip or .exe so it can be downloaded from GitHub
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-build
+          path: ${{ steps.build.outputs.out-dir }}
+          if-no-files-found: error # Fails the workflow if the build didn't actually produce a file

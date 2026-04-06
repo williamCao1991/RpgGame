@@ -13,35 +13,51 @@ var _hor = keyboard_check(ord("D")) - keyboard_check(ord("A"));
 var _ver = keyboard_check(ord("S")) - keyboard_check(ord("W"));
 
 
-
-move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_desert);
-
-
-// Handles random encounters while the player is moving by using a timer and chance, then initializes combat and switches rooms
-encounter_timer++;
-if (_hor !=0 || _ver !=0) {
-  if (encounter_timer > 60) { // wait 60 frames before allowing encounter
-      encounter_timer = 0;
-      
-      if (random(1) < 0.05) { // 20% chance to encounter
-          if(instance_exists(obj_combat_switcher)) exit;
-              
-          var _switcher = instance_create_depth(0,0,0,obj_combat_switcher);
-          
-          _switcher.player_data = self;
-           _switcher.enemy_data = {
-               hp: Obj_Enemy.hp,
-               hp_total: Obj_Enemy.hp_total,
-               enemy_atk: Obj_Enemy.enemy_atk,
-           };
-          _switcher.original_room = room;
-          room_goto(rm_combat_1)
-  
-      }
-  } 
+// Movement and collision
+if (_hor != 0) {
+    if (!place_meeting(x + _hor * move_speed, y, obj_col_parent)) {
+        x += _hor * move_speed;
+    }
 }
- move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_mushroom);
-move_and_collide(_hor * move_speed, _ver * move_speed, tilemap_lava);
+if (_ver != 0) {
+    if (!place_meeting(x, y + _ver * move_speed, obj_col_parent)) {
+        y += _ver * move_speed;
+    }
+}
+
+// Animation
+if (_hor != 0 or _ver != 0) {
+    if (_ver > 0)      sprite_index = spr_player_front_view;
+    else if (_ver < 0) sprite_index = spr_player_rear_view;
+    else if (_hor > 0) sprite_index = spr_player_right_view;
+    else if (_hor < 0) sprite_index = spr_player_left_view;
+} else {
+    if      (sprite_index == spr_player_right_view) sprite_index = spr_player_right_idle;
+    else if (sprite_index == spr_player_left_view)  sprite_index = spr_player_left_idle;
+    else if (sprite_index == spr_player_front_view) sprite_index = spr_player_front_idle;
+    else if (sprite_index == spr_player_rear_view)  sprite_index = spr_player_back_idle;
+}
+
+// Random encounter logic (only increases while moving)
+if (_hor != 0 || _ver != 0) {
+    encounter_timer++;
+    if (encounter_timer > 60) {
+        encounter_timer = 0;
+        if (random(1) < 0.05) {
+            if (!instance_exists(obj_combat_switcher)) {
+                var _switcher = instance_create_depth(0, 0, 0, obj_combat_switcher);
+                _switcher.player_data = self;
+                _switcher.enemy_data = {
+                    hp: Obj_Enemy.hp,
+                    hp_total: Obj_Enemy.hp_total,
+                    enemy_atk: Obj_Enemy.enemy_atk,
+                };
+                _switcher.original_room = room;
+                room_goto(rm_combat_1);
+            }
+        }
+    }
+}
 
 
 //Npc Interactoin step

@@ -6,8 +6,8 @@
   "name":"obj_boss_key_1",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"obj_keys",
+    "path":"folders/Objects/obj_keys.yy",
   },
   "parentObjectId":{
     "name":"obj_Keys",
