@@ -7,7 +7,14 @@ if (paused || in_settings) {
     exit;
 }
 
+if (global.door_cooldown > 0) {
+    global.door_cooldown -= 1;
 
+    if (global.door_cooldown <= 0) {
+        global.door_cooldown = 0;
+        global.spawn_from_door = false;
+    }
+}
 
 var _hor = keyboard_check(ord("D")) - keyboard_check(ord("A"));
 var _ver = keyboard_check(ord("S")) - keyboard_check(ord("W"));

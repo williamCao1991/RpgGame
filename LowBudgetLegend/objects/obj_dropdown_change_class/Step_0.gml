@@ -4,7 +4,7 @@ if (menu_open && !menu_positioned) {
     if (btn != noone) {
         x = btn.x;
         y = btn.y - (array_length(options) * menu_item_h); // positions menu above button
-        menu_positioned = true; //mark as positioned
+        menu_positioned = true; // mark as positioned
     }
 }
 
@@ -12,15 +12,12 @@ if (menu_open && !menu_positioned) {
 if (menu_open && mouse_check_button_pressed(mb_left)) {
     var clicked = false;
     
-    for (var i = 0; i < array_length(options); i++) { //x and y position for each menu item
-        var ox = x-50;
+    for (var i = 0; i < array_length(options); i++) {
+        var ox = x - 50;
         var oy = y + i * menu_item_h;
 
-        //checks for mouse hovering over item
+        // checks for mouse hovering over item
         if (point_in_rectangle(mouse_x, mouse_y, ox, oy, ox + menu_width, oy + menu_item_h)) {
-            selected_option = i;
-            clicked = true;
-            
             var selected = options[i];
             
             if (
@@ -29,6 +26,9 @@ if (menu_open && mouse_check_button_pressed(mb_left)) {
                 (selected == "rogue" && global.class_unlocked.rogue) ||
                 (selected == "wizard" && global.class_unlocked.wizard)
             ) {
+                selected_option = i;
+                clicked = true;
+
                 with (obj_combat_manager) {
                     player_change_class(selected);
                 }
@@ -36,9 +36,9 @@ if (menu_open && mouse_check_button_pressed(mb_left)) {
         }
     }
     
-    // Close menu if any option was clicked
+    // Close menu only if a valid unlocked option was clicked
     if (clicked) {
-        menu_open = false; //close the menu
-        menu_positioned = false; // reset for next time
+        menu_open = false;
+        menu_positioned = false;
     }
 }

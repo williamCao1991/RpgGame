@@ -25,12 +25,20 @@ if (part_class == "knight") {
 if (part_class == "rogue") {
     if (global.class_parts[? "rogue_1"] && global.class_parts[? "rogue_2"] && global.class_parts[? "rogue_3"]) {
         global.class_unlocked.rogue = true;
+
+        var unlock_popup = instance_create_layer(x, y - 32, "Instances", obj_pickup_popup);
+        unlock_popup.text = "ROGUE UNLOCKED!";
+        unlock_popup.text_color = c_lime;
     }
 }
 
 if (part_class == "wizard") {
     if (global.class_parts[? "wizard_1"] && global.class_parts[? "wizard_2"] && global.class_parts[? "wizard_3"]) {
         global.class_unlocked.wizard = true;
+
+        var unlock_popup = instance_create_layer(x, y - 32, "Instances", obj_pickup_popup);
+        unlock_popup.text = "WIZARD UNLOCKED!";
+        unlock_popup.text_color = c_lime;
     }
 }
 

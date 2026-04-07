@@ -67,6 +67,11 @@ if (!variable_global_exists("class_unlocked")) {
     };
 }
 
+if (!variable_global_exists("spawn_from_door")) global.spawn_from_door = false;
+if (!variable_global_exists("spawn_x")) global.spawn_x = 0;
+if (!variable_global_exists("spawn_y")) global.spawn_y = 0;
+    if (!variable_global_exists("door_cooldown")) global.door_cooldown = 0;
+
 // local controller vars
 scrollY = 0;
 scrollTop = 0;
@@ -75,6 +80,7 @@ dragData = 0;
 
 scr_scrollable_set_First_Item_Position(id, 27); 
 scr_scrollable_set_Last_Item_Position(id, 1046);
+
 
 // leave this disabled for now unless you want save-loading on startup
 // scr_load_game();
