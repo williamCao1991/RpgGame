@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"src_game_txt",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"src_game_txt",
+  "parent":{
+    "name":"npc",
+    "path":"folders/Scripts/npc.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
