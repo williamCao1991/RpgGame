@@ -8,8 +8,8 @@
   "name":"Obj_BackButton",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"Pop_ups",
+    "path":"folders/Objects/Pop_ups.yy",
   },
   "parentObjectId":null,
   "persistent":false,

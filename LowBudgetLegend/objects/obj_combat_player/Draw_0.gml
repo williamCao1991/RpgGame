@@ -51,3 +51,7 @@ draw_set_halign(fa_left);
 draw_set_valign(fa_top);
 draw_set_color(c_white);
 draw_set_alpha(1);
+
+// ENG bar
+draw_sprite_stretched(spr_health_box, 0, _x, _y + 12, _w, _h);
+draw_sprite_stretched_ext(spr_health_box, 1, _x, _y + 12, _w * (data.eng / data.eng_total), _h, c_blue, 1);

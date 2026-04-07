@@ -43,3 +43,6 @@ apply_class_change = function() {
 };
 
 apply_class_change();
+
+eng = 10; // Set to 10 for now. If we need to change for better class implementation, do so.
+eng_total = eng;
