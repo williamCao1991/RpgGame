@@ -17,5 +17,9 @@ global.skip_loading = true;
 layer_set_visible("popup_SaveCheck", false);
 global.ui_block = false;
 
+if (!instance_exists(obj_controller)) {
+    instance_create_depth(0, 0, 0, obj_controller);
+}
+
 // Go to first stage
 room_goto(rm_stage_1);
