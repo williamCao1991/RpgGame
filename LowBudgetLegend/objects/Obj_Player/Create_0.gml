@@ -21,6 +21,14 @@ achievements = [];
 current_talking = false;
 encounter_timer = 0;
 
-hp = 50;
-hp_total = hp;
-damage = 10;
+
+atk = global.player_class_stats.atk;
+def = global.player_class_stats.def;
+agi = global.player_class_stats.agi;
+mag = global.player_class_stats.mag;
+
+hp = 10 + 10*def;
+hp_total = 10 + 10*def;
+damage = 10*atk;
+eng = 10; // Set to 10 for now. If we need to change for better class implementation, do so.
+eng_total = eng;

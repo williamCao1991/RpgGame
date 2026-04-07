@@ -37,5 +37,23 @@ dragData = 0;
 scr_scrollable_set_First_Item_Position(id, 27); 
 scr_scrollable_set_Last_Item_Position(id, 1046);
 
-// Only reset these if you actually want them reset every time controller is created
+// Create an array to track 5 achievements
+// false = locked, true = unlocked
+if (!variable_global_exists("achievements_unlocked"))
+{
+	global.achievements_unlocked = [false, false, false, false, false];
+}
+
+// Create usable counter for boss key collection
 global.boss_unlock = 0;
+
+// Load saved achievement data (if it exists) when the game starts
+scr_load_game();
+
+//initializes player stats as adventurer
+global.player_class_stats = {
+    atk: 2,
+    def: 2,
+    agi: 2,
+    mag: 2
+};

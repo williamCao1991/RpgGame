@@ -18,6 +18,7 @@ if (file_exists("save_data.json"))
 if (file_exists("save_data.json"))
 {
     file_delete("save_data.json");
+	layer_set_visible("Popup_SaveCheck",true);
 }
 
 
