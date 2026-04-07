@@ -12,6 +12,7 @@
   "fontName":"Harrington",
   "glyphOperations":0,
   "glyphs":{
+
     "32":{"character":32,"h":47,"offset":0,"shift":9,"w":9,"x":2,"y":2,},
     "33":{"character":33,"h":47,"offset":3,"shift":9,"w":4,"x":150,"y":100,},
     "34":{"character":34,"h":47,"offset":2,"shift":14,"w":10,"x":138,"y":100,},
@@ -108,6 +109,7 @@
     "125":{"character":125,"h":47,"offset":1,"shift":13,"w":11,"x":446,"y":2,},
     "126":{"character":126,"h":47,"offset":2,"shift":20,"w":16,"x":104,"y":149,},
     "9647":{"character":9647,"h":47,"offset":7,"shift":34,"w":20,"x":122,"y":149,},
+
   },
   "hinting":0,
   "includeTTF":false,
@@ -2125,7 +2127,11 @@
     {"amount":3,"first":123,"second":74,},
   ],
   "last":0,
+<<<<<<< HEAD
   "lineHeight":47,
+=======
+  "lineHeight":42,
+>>>>>>> main
   "maintainGms1Font":false,
   "name":"fnt_menu",
   "parent":{
@@ -2142,7 +2148,7 @@
   "resourceVersion":"2.0",
   "sampleText":"abcdef ABCDEF\n0123456789 .,<>\"'&!?\nthe quick brown fox jumps over the lazy dog\nTHE QUICK BROWN FOX JUMPS OVER THE LAZY DOG\nDefault character: ▯ (9647)",
   "sdfSpread":8,
-  "size":26.0,
+  "size":27.0,
   "styleName":"Regular",
   "textureGroupId":{
     "name":"Default",

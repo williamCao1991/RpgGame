@@ -1,3 +1,5 @@
+if (layer_get_visible("popup_SaveCheck")) exit;
+
 layer_set_visible("SettingLayer", true);
 
 with (obj_button_newgame) enabled = false;
