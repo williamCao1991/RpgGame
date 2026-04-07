@@ -14,6 +14,9 @@
     {"name":"inst_5A57B29A","path":"rooms/rm_stage_1/rm_stage_1.yy",},
     {"name":"inst_32EA773D","path":"rooms/rm_stage_1/rm_stage_1.yy",},
     {"name":"inst_38119C50","path":"rooms/rm_stage_1/rm_stage_1.yy",},
+    {"name":"inst_1BC93C60","path":"rooms/rm_stage_1/rm_stage_1.yy",},
+    {"name":"inst_10095144","path":"rooms/rm_stage_1/rm_stage_1.yy",},
+    {"name":"inst_D7DD152","path":"rooms/rm_stage_1/rm_stage_1.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -30,6 +33,9 @@
           ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":1184.0,"y":608.0,},
         {"$GMRInstance":"v4","%Name":"inst_4A327BC5","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_4A327BC5","objectId":{"name":"Obj_Player","path":"objects/Obj_Player/Obj_Player.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.05325444,"scaleY":0.061583556,"x":128.0,"y":96.0,},
         {"$GMRInstance":"v4","%Name":"inst_38119C50","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_38119C50","objectId":{"name":"obj_boss_key_2","path":"objects/obj_boss_key_2/obj_boss_key_2.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.5,"scaleY":0.5,"x":352.0,"y":640.0,},
+        {"$GMRInstance":"v4","%Name":"inst_1BC93C60","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1BC93C60","objectId":{"name":"obj_knight_part_1","path":"objects/obj_knight_part_1/obj_knight_part_1.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.03421052,"scaleY":0.031578943,"x":294.5,"y":54.0,},
+        {"$GMRInstance":"v4","%Name":"inst_10095144","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_10095144","objectId":{"name":"obj_knight_part_3","path":"objects/obj_knight_part_3/obj_knight_part_3.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.06315789,"scaleY":0.078947365,"x":646.0,"y":54.0,},
+        {"$GMRInstance":"v4","%Name":"inst_D7DD152","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_D7DD152","objectId":{"name":"obj_knight_part_2","path":"objects/obj_knight_part_2/obj_knight_part_2.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.05448512,"scaleY":0.061842103,"x":1187.3522,"y":54.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Desert_Tiles_Col","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Desert_Tiles_Col","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":46,"SerialiseWidth":80,"TileSerialiseData":[
           0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,

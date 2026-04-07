@@ -61,3 +61,24 @@ global.player_class_stats = {
     agi: 2,
     mag: 2
 };
+
+global.class_parts = ds_map_create();
+
+global.class_parts[? "knight_1"] = false;
+global.class_parts[? "knight_2"] = false;
+global.class_parts[? "knight_3"] = false;
+
+global.class_parts[? "rogue_1"] = false;
+global.class_parts[? "rogue_2"] = false;
+global.class_parts[? "rogue_3"] = false;
+
+global.class_parts[? "wizard_1"] = false;
+global.class_parts[? "wizard_2"] = false;
+global.class_parts[? "wizard_3"] = false;
+
+global.class_unlocked = {
+    adventurer: true,
+    knight: false,
+    rogue: false,
+    wizard: false
+};
