@@ -1,13 +1,14 @@
 // Step instructions helped developed by Gemini
-//Promt: I would like a scroll bar alongside the achievements in 
+//Prompt: I would like a scroll bar alongside the achievements in 
 //the room so it is a third scrolling function
 if (!instance_exists(obj_controller)) exit;
 
 var _inst = obj_controller;
+var _barX = surface_get_width(application_surface) - 40;	// moved barX declaration inside draw and step for dynamic setting.
 
 // Check if mouse is clicking the bar area
 if (mouse_check_button_pressed(mb_left)) {
-    if (device_mouse_x_to_gui(0) > barX && device_mouse_x_to_gui(0) < barX + barWidth) {
+    if (device_mouse_x_to_gui(0) > _barX && device_mouse_x_to_gui(0) < _barX + barWidth) {
         if (device_mouse_y_to_gui(0) > barY && device_mouse_y_to_gui(0) < barY + barHeight) {
             isDragging = true;
         }

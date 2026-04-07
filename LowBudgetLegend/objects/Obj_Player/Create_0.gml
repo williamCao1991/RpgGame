@@ -23,3 +23,5 @@ mag = global.player_class_stats.mag;
 hp = 10 + 10*def;
 hp_total = 10 + 10*def;
 damage = 10*atk;
+eng = 10; // Set to 10 for now. If we need to change for better class implementation, do so.
+eng_total = eng;

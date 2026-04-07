@@ -1,8 +1,8 @@
 {
   "$GMSprite":"v2",
   "%Name":"spr_player_back_idle",
-  "bboxMode":0,
-  "bbox_bottom":620,
+  "bboxMode":2,
+  "bbox_bottom":641,
   "bbox_left":164,
   "bbox_right":511,
   "bbox_top":54,
