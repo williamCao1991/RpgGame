@@ -2127,11 +2127,9 @@
     {"amount":3,"first":123,"second":74,},
   ],
   "last":0,
-<<<<<<< HEAD
+
   "lineHeight":47,
-=======
-  "lineHeight":42,
->>>>>>> main
+
   "maintainGms1Font":false,
   "name":"fnt_menu",
   "parent":{
