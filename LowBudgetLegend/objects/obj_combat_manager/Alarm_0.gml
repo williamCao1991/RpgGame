@@ -1,9 +1,10 @@
 // Applies stored damage to the enemy, then either ends combat or proceeds to the enemy's turn based on remaining HP
-obj_combat_enemy.data.hp -= damage_to_enemy;
-damage_to_enemy = 0;  //reset to 0 so attack won't be applied again in next round of combat
+var dealt_damage = damage_to_enemy;
+obj_combat_enemy.data.hp -= dealt_damage;
+damage_to_enemy = 0;
 
 var dmg_popup = instance_create_layer(obj_combat_enemy.x + 30, obj_combat_enemy.y + 10, "Instances", obj_damage_popup);
-dmg_popup.text = string(floor(damage_to_enemy));
+dmg_popup.text = string(floor(dealt_damage));
 dmg_popup.text_color = c_red;
 
 // spawn attack VFX on enemy

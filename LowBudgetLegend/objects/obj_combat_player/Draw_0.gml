@@ -32,7 +32,7 @@ draw_set_halign(fa_center);
 draw_set_valign(fa_middle);
 
 var tx = _x + (_w * 0.5);
-var ty = _y + _h + 8;
+var ty = _y + _h - 6;
 var txt = string(floor(data.hp)) + " / " + string(floor(data.hp_total));
 
 // outline
