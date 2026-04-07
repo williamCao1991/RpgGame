@@ -2,12 +2,17 @@
 //@param text_id
 //@param has_met
 
-function src_game_txt(_text_id,_has_met)
+function src_game_txt(_text_id,_has_met =false)
+
+/*
+ * 
+ * This is the main scripts of the dialgue option for future characters so it will be  a ease of access instead of in each different npc object
+ */
 {
               switch(_text_id )
               {
                             case "bob":
-                                          if (_has_met = false){
+                                          if (_has_met == false){
                             src_text("Hello there stranger. You seem unsual for the area we are in right now... Are you from here?");
                                 
                                           
