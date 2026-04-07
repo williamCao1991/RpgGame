@@ -12,10 +12,10 @@
   "Folders":[
     {"$GMFolder":"","%Name":"Fonts","folderPath":"folders/Fonts.yy","name":"Fonts","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Objects","folderPath":"folders/Objects.yy","name":"Objects","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"obj_class_parts_folder","folderPath":"folders/Objects/obj_class_parts_folder.yy","name":"obj_class_parts_folder","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"npc_interactions","folderPath":"folders/Objects/npc_interactions.yy","name":"npc_interactions","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"obj_achievements-folder","folderPath":"folders/Objects/obj_achievements-folder.yy","name":"obj_achievements-folder","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"obj_buttons_folder","folderPath":"folders/Objects/obj_buttons_folder.yy","name":"obj_buttons_folder","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"obj_class_parts_folder","folderPath":"folders/Objects/obj_class_parts_folder.yy","name":"obj_class_parts_folder","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"obj_collision","folderPath":"folders/Objects/obj_collision.yy","name":"obj_collision","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"obj_combat_folder","folderPath":"folders/Objects/obj_combat_folder.yy","name":"obj_combat_folder","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"obj_doors","folderPath":"folders/Objects/obj_doors.yy","name":"obj_doors","resourceType":"GMFolder","resourceVersion":"2.0",},
