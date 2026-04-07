@@ -63,13 +63,17 @@ if (_hor != 0 || _ver != 0) {
 //Npc Interactoin step
 /* this can be copied into the main player obj once the player is done being configured */
 
-if (keyboard_check_pressed(vk_space)){
+if (!instance_exists(obj_textbox)) {
+    current_talking = false;
+}
+if (keyboard_check_pressed(ord("E"))){
               if (current_talking == false){
               var npc_obj = instance_place(x,y-1,obj_npc);
               if (npc_obj != noone){
+                            current_talking = true;
                             with(npc_obj){event_user(0);}
               }
                             }
-              else{current_talking = false;}
+             
               
 }

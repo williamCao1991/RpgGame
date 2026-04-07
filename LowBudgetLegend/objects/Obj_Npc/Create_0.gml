@@ -1,6 +1,6 @@
 move_speed = 0;
 interaction_player = false;
-npc_name = "bob;"
+npc_name = "bob"
 
 Dialogue_Interaction = ["Hello there stranger. You seem unsual for the area we are in right now... Are you from here?"
               ,"Like I was saying, Are you from here?"];
