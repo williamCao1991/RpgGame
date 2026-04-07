@@ -40,6 +40,7 @@
   "resources":[
     {"id":{"name":"fnt_achievement_text","path":"fonts/fnt_achievement_text/fnt_achievement_text.yy",},},
     {"id":{"name":"fnt_menu","path":"fonts/fnt_menu/fnt_menu.yy",},},
+    {"id":{"name":"fnt_small","path":"fonts/fnt_small/fnt_small.yy",},},
     {"id":{"name":"Classes","path":"objects/Classes/Classes.yy",},},
     {"id":{"name":"No_button","path":"objects/No_button/No_button.yy",},},
     {"id":{"name":"obj_achievement_parent","path":"objects/obj_achievement_parent/obj_achievement_parent.yy",},},
@@ -80,6 +81,7 @@
     {"id":{"name":"obj_door_entrance","path":"objects/obj_door_entrance/obj_door_entrance.yy",},},
     {"id":{"name":"obj_door_exit","path":"objects/obj_door_exit/obj_door_exit.yy",},},
     {"id":{"name":"obj_door_parent","path":"objects/obj_door_parent/obj_door_parent.yy",},},
+    {"id":{"name":"obj_dropdown_change_class","path":"objects/obj_dropdown_change_class/obj_dropdown_change_class.yy",},},
     {"id":{"name":"Obj_Enemy","path":"objects/Obj_Enemy/Obj_Enemy.yy",},},
     {"id":{"name":"Obj_Item","path":"objects/Obj_Item/Obj_Item.yy",},},
     {"id":{"name":"obj_Keys","path":"objects/obj_Keys/obj_Keys.yy",},},
