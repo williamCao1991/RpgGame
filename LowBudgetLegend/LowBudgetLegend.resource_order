@@ -1,4 +1,26 @@
 {
-  "FolderOrderSettings":[],
-  "ResourceOrderSettings":[],
+  "FolderOrderSettings":[
+    {"name":"Class_Sprites","order":1,"path":"folders/Sprites/Class_Sprites.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"spr_Button_Attack","order":4,"path":"sprites/spr_Button_Attack/spr_Button_Attack.yy",},
+    {"name":"spr_Button_Change_Class","order":2,"path":"sprites/spr_Button_Change_Class/spr_Button_Change_Class.yy",},
+    {"name":"spr_Button_Charge","order":5,"path":"sprites/spr_Button_Charge/spr_Button_Charge.yy",},
+    {"name":"spr_Button_End_Turn","order":3,"path":"sprites/spr_Button_End_Turn/spr_Button_End_Turn.yy",},
+    {"name":"spr_Button_Recover","order":7,"path":"sprites/spr_Button_Recover/spr_Button_Recover.yy",},
+    {"name":"spr_Combat_Screen","order":6,"path":"sprites/spr_Combat_Screen/spr_Combat_Screen.yy",},
+    {"name":"spr_enemy_placeholder","order":8,"path":"sprites/spr_enemy_placeholder/spr_enemy_placeholder.yy",},
+    {"name":"spr_knight_armor","order":1,"path":"sprites/spr_knight_armor/spr_knight_armor.yy",},
+    {"name":"spr_knight_helm","order":2,"path":"sprites/spr_knight_helm/spr_knight_helm.yy",},
+    {"name":"spr_knight_weapon","order":3,"path":"sprites/spr_knight_weapon/spr_knight_weapon.yy",},
+    {"name":"spr_mecharogue","order":4,"path":"sprites/spr_mecharogue/spr_mecharogue.yy",},
+    {"name":"spr_mushroomancer","order":5,"path":"sprites/spr_mushroomancer/spr_mushroomancer.yy",},
+    {"name":"spr_player_placeholder","order":1,"path":"sprites/spr_player_placeholder/spr_player_placeholder.yy",},
+    {"name":"spr_rogue_armor","order":6,"path":"sprites/spr_rogue_armor/spr_rogue_armor.yy",},
+    {"name":"spr_rogue_helm","order":7,"path":"sprites/spr_rogue_helm/spr_rogue_helm.yy",},
+    {"name":"spr_rogue_weapon","order":8,"path":"sprites/spr_rogue_weapon/spr_rogue_weapon.yy",},
+    {"name":"spr_wizard_armor","order":9,"path":"sprites/spr_wizard_armor/spr_wizard_armor.yy",},
+    {"name":"spr_wizard_helm","order":10,"path":"sprites/spr_wizard_helm/spr_wizard_helm.yy",},
+    {"name":"spr_wizard_weapon","order":11,"path":"sprites/spr_wizard_weapon/spr_wizard_weapon.yy",},
+  ],
 }
