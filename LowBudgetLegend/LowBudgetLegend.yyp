@@ -28,7 +28,6 @@
     {"$GMFolder":"","%Name":"Sprites","folderPath":"folders/Sprites.yy","name":"Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Combat_Sprites","folderPath":"folders/Sprites/Combat_Sprites.yy","name":"Combat_Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"Map_Sprites","folderPath":"folders/Sprites/Map_Sprites.yy","name":"Map_Sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"npc_sprites","folderPath":"folders/Sprites/npc_sprites.yy","name":"npc_sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"spr_player_animation","folderPath":"folders/Sprites/spr_player_animation.yy","name":"spr_player_animation","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"TileSets","folderPath":"folders/TileSets.yy","name":"TileSets","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
