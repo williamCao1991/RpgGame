@@ -3,7 +3,7 @@ var paused = layer_get_visible("PauseLayer2");
 var in_settings = layer_get_visible("SettingLayer");
 
 // If either is active, freeze the player
-if (paused || in_settings ) {
+if (paused || in_settings) {
     exit;
 }
 
@@ -78,29 +78,16 @@ if (_hor != 0 || _ver != 0) {
 /* this can be copied into the main player obj once the player is done being configured */
 
 if (!instance_exists(obj_textbox)) {
-
     current_talking = false;
 }
 if (keyboard_check_pressed(ord("E"))){
-              var npc_obj = 0;
-              var npc_obj2 = 0;
-               
-              
               if (current_talking == false){
-                            if (room == rm_stage_1){
-                            npc_obj = instance_place(x,y-1,obj_npc);
-                                          }
-                            if (room == rm_stage_2){}
-                            if (room == rm_stage_3){}
-                            if (room == rm_stage_4){}
-                            
-              if (npc_obj != noone || npc_obj2 != noone){
-                            
-                            
-                            with(npc_obj){event_user(0);
-                                          }
+              var npc_obj = instance_place(x,y-1,obj_npc);
+              if (npc_obj != noone){
+                            current_talking = true;
+                            with(npc_obj){event_user(0);}
               }
                             }
-         
+             
+              
 }
- 
