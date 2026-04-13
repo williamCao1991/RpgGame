@@ -26,6 +26,21 @@ function src_game_txt(_text_id,_has_met =false)
                                           }
                             case "bob -yes":
                                           src_text("Ah....wait...is this what they call....fourth-wall breaking????");
+                                            a = src_text("Well whatever....Since you here already, you can have this. I think this item will help you");
+                                           var b  = "Well whatever....Since you here already, you can have this. I think this item will help you";
+                                          
+                                          
+                                          global.boss_unlock = min(global.boss_unlock + 1, 3);
+                                          instance_destroy(obj_boss_key_2);
+                                          if(global.boss_unlock >0){
+                                          var popup = instance_create_layer(Obj_Player.x, Obj_Player.y - 5, "Instances", obj_pickup_popup);
+                                          
+                                          
+                                          //text popup for player
+                                          popup.text = string_upper("Boss Key 2 Collected");
+                                          popup.text_color = c_yellow;
+                                          }
+                                          
                                           break;
                             case "bob -no":
                                           src_text("Oh, I see.....You do look familiar....are you from the Hit Tv Show PeakyBlinders?");
