@@ -10,6 +10,7 @@ queue_delay_max = 10;
 // Handles the player attacking: stores damage, switches to enemy turn, and starts a delay using an alarm
 player_attack = function(_damage) {
     damage_to_enemy += _damage;
+    obj_combat_player.data.eng -= 1;
     
 
     switch (global.player_class) {
@@ -104,8 +105,13 @@ enqueue_combat = function(_func, _args) {
 
 //dequeues and calls each action in the queue
 empty_queue = function () {
-     processing_queue = true;
-     queue_delay = 0;
+    processing_queue = true;
+    queue_delay = 0; 
+    if ((obj_combat_player.data.eng+ obj_combat_player.data.mag) > obj_combat_player.data.eng_total){
+        exit;
+    }else{
+        obj_combat_player.data.eng += obj_combat_player.data.mag;
+    }
 }
 // Checks if combat should end by seeing if either the player or enemy has 0 or less HP
 check_for_end = function () {
