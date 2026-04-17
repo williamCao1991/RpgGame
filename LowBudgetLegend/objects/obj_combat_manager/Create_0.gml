@@ -95,10 +95,11 @@ funcall = function (call) {
 }
 
 //gives the queue the ability to store functions
-enqueue_combat = function(_func, _args) {
+enqueue_combat = function(_func, _args, _display) {
     var call = {
         func: _func,
-        args: _args
+        args: _args,
+        display: _display
     }
     
     ds_queue_enqueue(obj_combat_switcher.combat_queue, call);
