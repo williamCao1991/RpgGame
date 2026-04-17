@@ -9,8 +9,10 @@ queue_delay_max = 10;
 
 // Handles the player attacking: stores damage, switches to enemy turn, and starts a delay using an alarm
 player_attack = function(_damage) {
-    damage_to_enemy += _damage;
-    obj_combat_player.data.eng -= 1;
+    if obj_combat_player.data.eng > 1 {
+        damage_to_enemy += _damage;
+        obj_combat_player.data.eng -= 1;    
+    }
     
 
     switch (global.player_class) {
