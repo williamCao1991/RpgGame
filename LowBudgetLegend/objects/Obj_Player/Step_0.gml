@@ -84,7 +84,7 @@ if (keyboard_check_pressed(ord("E"))){
               if (current_talking == false){
               var npc_obj = instance_place(x,y-1,obj_npc);
               if (npc_obj != noone){
-                            current_talking = true;
+                            
                             with(npc_obj){event_user(0);}
               }
                             }
