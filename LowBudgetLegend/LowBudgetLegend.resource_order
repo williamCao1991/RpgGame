@@ -2,6 +2,12 @@
   "FolderOrderSettings":[],
   "ResourceOrderSettings":[
     {"name":"obj_npc_2","order":1,"path":"objects/obj_npc_2/obj_npc_2.yy",},
+    {"name":"obj_npc_3","order":2,"path":"objects/obj_npc_3/obj_npc_3.yy",},
+    {"name":"obj_parent","order":3,"path":"objects/obj_parent/obj_parent.yy",},
     {"name":"bob_1","order":1,"path":"sprites/bob_1/bob_1.yy",},
+    {"name":"casey","order":3,"path":"sprites/casey/casey.yy",},
+    {"name":"Chester_frames","order":5,"path":"sprites/Chester_frames/Chester_frames.yy",},
+    {"name":"Chester","order":4,"path":"sprites/Chester/Chester.yy",},
+    {"name":"Sprite64","order":2,"path":"sprites/Sprite64/Sprite64.yy",},
   ],
 }

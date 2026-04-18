@@ -1,20 +1,21 @@
 {
   "$GMObject":"",
-  "%Name":"quest",
+  "%Name":"obj_npc_3",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":64,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":1,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":10,"eventType":7,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"quest",
+  "name":"obj_npc_3",
   "overriddenProperties":[],
   "parent":{
-    "name":"quest_obj",
-    "path":"folders/Objects/quest_obj.yy",
+    "name":"npc_interactions",
+    "path":"folders/Objects/npc_interactions.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_parent",
+    "path":"objects/obj_parent/obj_parent.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -32,7 +33,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"Chester",
+    "path":"sprites/Chester/Chester.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

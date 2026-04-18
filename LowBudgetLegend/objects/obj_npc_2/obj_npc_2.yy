@@ -12,7 +12,10 @@
     "name":"npc_interactions",
     "path":"folders/Objects/npc_interactions.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_parent",
+    "path":"objects/obj_parent/obj_parent.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -31,8 +34,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"bob_1",
-    "path":"sprites/bob_1/bob_1.yy",
+    "name":"casey",
+    "path":"sprites/casey/casey.yy",
   },
   "spriteMaskId":null,
   "visible":true,

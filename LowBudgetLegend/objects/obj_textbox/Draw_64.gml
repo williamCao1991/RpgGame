@@ -66,7 +66,7 @@ if accept_key
                                           
                             }
                             else{
-                                         if (option_number > 0) {
+                                         if option_number > 0{
         src_create_textbox(option_link_id[option_pos]);
     } 
     instance_destroy();

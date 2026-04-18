@@ -29,7 +29,9 @@ function src_game_txt(_text_id,_has_met =false)
                                           src_text("Ah....wait...is this what they call....fourth-wall breaking????");
                                           src_text("Well Whatever");
                                           src_text("Heres The Main Quest");
-                                          //global.quest_array[@ 0,1] =1;
+                                          if (instance_exists(obj_quest)) {
+    obj_quest.ds_quest[# 1, quest.keys] = 0;
+}
                                           
                                           break;
                             case "bob -no":
@@ -45,12 +47,28 @@ function src_game_txt(_text_id,_has_met =false)
                                                         if(global.npc_data.caseop1){
                                                                       src_text("Screw off Dude");
                                                         }else {
+                                                                      if(obj_quest.ds_quest[#1,quest.Loot]==1){
                                                         	src_text("THANK YOU");
                                                                       src_text("Now I CAN FINALLY PLAY FORNITE");
+                                                                                    break;
+                                                                      }
+                                                                      
+                                                                                    src_text("did you find it yet?");
+                                                                      break;
                                                         }
                                           }
                                           
                                            
-                            break;                                         
+                            break;
+                            case "casey-no":
+                                          src_text("SCREW YOU THEN");
+                                          global.npc_data.caseop1 = true;
+                                          break;
+                            case "casey-yes":
+                                          src_text("I CANT WAIT");
+                                          global.npc_data.caseop2 = true;
+                                          obj_quest.ds_quest[# 1,quest.Loot]=0;
+                                          
+                                          break;                                         
               }
 }
