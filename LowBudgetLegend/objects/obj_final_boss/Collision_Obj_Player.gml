@@ -10,7 +10,7 @@ _switcher.enemy_data = {
     hp: 300,
     hp_total: 300,
     enemy_atk: 4,
-    sprite: spr_final_boss,
+    sprite: spr_boss_idle,
     intro_text: "The Infernal Core awakens...",
     defeat_flag: "boss_defeated"
 };
@@ -25,4 +25,4 @@ global.return_eng = Obj_Player.eng;
 global.return_eng_total = Obj_Player.eng_total;
 global.return_room = room;
 
-room_goto(rm_combat_1);
+room_goto(rm_combat_4);

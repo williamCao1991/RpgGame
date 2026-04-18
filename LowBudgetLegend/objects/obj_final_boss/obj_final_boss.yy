@@ -29,7 +29,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_boss_overworld",
+    "path":"sprites/spr_boss_overworld/spr_boss_overworld.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

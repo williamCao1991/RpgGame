@@ -13,12 +13,16 @@ if (obj_combat_enemy.data.is_boss) {
     if (_edata.phase == 1 && _edata.hp <= _edata.hp_total * 0.5) {
         _edata.phase = 2;
         _edata.enemy_atk += 2;
+        _edata.state = "idle";
+
+        obj_combat_enemy.sprite_index = spr_phase2_idle;
 
         var phase_popup = instance_create_layer(obj_combat_enemy.x, obj_combat_enemy.y - 30, "Instances", obj_damage_popup);
         phase_popup.text = "PHASE 2!";
         phase_popup.text_color = c_yellow;
     }
 }
+
 
 // spawn attack VFX on enemy
 var ex = obj_combat_enemy.x;
