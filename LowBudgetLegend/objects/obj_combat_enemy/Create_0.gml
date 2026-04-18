@@ -17,3 +17,19 @@ if (!variable_struct_exists(data, "is_boss")) {
 if (!variable_struct_exists(data, "phase")) {
     data.phase = 1;
 }
+
+image_xscale = 1;
+image_yscale = 1;
+
+if (variable_struct_exists(data, "combat_scale")) {
+    image_xscale = data.combat_scale;
+    image_yscale = data.combat_scale;
+}
+
+if (variable_struct_exists(data, "combat_x")) {
+    x = data.combat_x;
+}
+
+if (variable_struct_exists(data, "combat_y")) {
+    y = data.combat_y;
+}
