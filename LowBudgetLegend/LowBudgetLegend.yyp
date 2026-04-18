@@ -236,18 +236,9 @@
     {"roomId":{"name":"rm_stage_2","path":"rooms/rm_stage_2/rm_stage_2.yy",},},
     {"roomId":{"name":"rm_stage_3","path":"rooms/rm_stage_3/rm_stage_3.yy",},},
     {"roomId":{"name":"rm_stage_4","path":"rooms/rm_stage_4/rm_stage_4.yy",},},
-<<<<<<< HEAD
-<<<<<<< HEAD
-    {"roomId":{"name":"Room8","path":"rooms/Room8/Room8.yy",},},
-    {"roomId":{"name":"Room9","path":"rooms/Room9/Room9.yy",},},
-=======
-    {"roomId":{"name":"rm_combat_4","path":"rooms/rm_combat_4/rm_combat_4.yy",},},
->>>>>>> main
-=======
     {"roomId":{"name":"Room8","path":"rooms/Room8/Room8.yy",},},
     {"roomId":{"name":"Room9","path":"rooms/Room9/Room9.yy",},},
     {"roomId":{"name":"rm_combat_4","path":"rooms/rm_combat_4/rm_combat_4.yy",},},
->>>>>>> f255e1959e8f7d19ef246b4c2c7f30601e947564
   ],
   "templateType":"game",
   "TextureGroups":[
