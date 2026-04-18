@@ -1,6 +1,6 @@
 {
-  "FolderOrderSettings":[
-    {"name":"npc_sprites","order":1,"path":"folders/Sprites/npc_sprites.yy",},
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"obj_combat_queue","order":1,"path":"objects/obj_combat_queue/obj_combat_queue.yy",},
   ],
-  "ResourceOrderSettings":[],
 }
