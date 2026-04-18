@@ -43,7 +43,7 @@ function scr_save_game()
     ds_map_destroy(_map);
 
     global.saveMessage = "Progress Saved!";
-    global.saveMessageTimer = room_speed * 5;
+    global.saveMessageTimer = game_get_speed(gamespeed_fps) * 5;
 }
 
 function scr_load_game()

@@ -33,18 +33,18 @@ draw_set_valign(fa_middle);
 
 var tx = _x + (_w * 0.5);
 var ty = _y + _h - 6;
-var txt = string(floor(data.hp)) + " / " + string(floor(data.hp_total));
+var hp_txt = string(floor(data.hp)) + " / " + string(floor(data.hp_total)); // Changed to hp_txt to avoid error
 
 // outline
 draw_set_color(c_black);
-draw_text(tx - 1, ty, txt);
-draw_text(tx + 1, ty, txt);
-draw_text(tx, ty - 1, txt);
-draw_text(tx, ty + 1, txt);
+draw_text(tx - 1, ty, hp_txt);
+draw_text(tx + 1, ty, hp_txt);
+draw_text(tx, ty - 1, hp_txt);
+draw_text(tx, ty + 1, hp_txt);
 
 // main text
 draw_set_color(c_white);
-draw_text(tx, ty, txt);
+draw_text(tx, ty, hp_txt);
 
 // reset draw settings
 draw_set_halign(fa_left);

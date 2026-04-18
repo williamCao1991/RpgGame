@@ -1,6 +1,8 @@
 enemy_turn = 0;
 damage_to_enemy = 0;
 attack_vfx_sprite = -1;
+current_attacker_index = 0;
+first_turn = true;
 
 // Handles the player attacking: stores damage, switches to enemy turn, and starts a delay using an alarm
 player_attack = function(_damage) {
@@ -75,7 +77,18 @@ player_recover = function(_defense, _mag) {
     alarm[0] = 40;
 }
 
-// Checks if combat should end by seeing if either the player or enemy has 0 or less HP
-check_for_end = function () {
-    return (obj_combat_enemy.data.hp <= 0 || obj_combat_player.data.hp <= 0)
-}
+start_enemy_turn = function() {
+    enemy_turn = 1;
+
+    if (!first_turn) {
+        var _enemies = obj_combat_enemy.data;
+        for (var _i = 0; _i < array_length(_enemies); _i++) {
+            if (_enemies[_i].hp > 0) _enemies[_i].eng = min(_enemies[_i].eng + _enemies[_i].mag, _enemies[_i].eng_total);
+        }
+    } else {
+        first_turn = false;
+    }
+
+    current_attacker_index = find_next_living_enemy(0);
+    alarm[1] = 60;
+};

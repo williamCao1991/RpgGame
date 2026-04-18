@@ -8,6 +8,11 @@ draw_set_valign(fa_middle);
 // Check to see if the achievement is is -1, if so do not read the array
 if (achievement_id == -1) exit;
 
+// Guard against global not being initialized yet
+if (!variable_global_exists("achievements_unlocked")) exit;
+if (!is_array(global.achievements_unlocked)) exit;
+if (achievement_id >= array_length(global.achievements_unlocked)) exit;
+
 // Check global array to see if an achievement is unlocked
 var _is_unlocked = global.achievements_unlocked[achievement_id];
 

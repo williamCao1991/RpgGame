@@ -72,14 +72,21 @@ if (!variable_global_exists("spawn_x")) global.spawn_x = 0;
 if (!variable_global_exists("spawn_y")) global.spawn_y = 0;
     if (!variable_global_exists("door_cooldown")) global.door_cooldown = 0;
 
+if (!variable_global_exists("combat_origin_room")) {
+    global.combat_origin_room = rm_stage_1;
+}
+
 // local controller vars
 scrollY = 0;
 scrollTop = 0;
 scrollBottom = noone;
 dragData = 0;
+scroll_needs_init = true;
 
 scr_scrollable_set_First_Item_Position(id, 27); 
 scr_scrollable_set_Last_Item_Position(id, 1046);
+
+global.achievements_unlocked = [false, false, false, false, false];
 
 
 // leave this disabled for now unless you want save-loading on startup
