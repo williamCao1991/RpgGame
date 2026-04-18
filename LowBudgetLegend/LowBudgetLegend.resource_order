@@ -1,4 +1,19 @@
 {
-  "FolderOrderSettings":[],
-  "ResourceOrderSettings":[],
+  "FolderOrderSettings":[
+    {"name":"NewRooms","order":1,"path":"folders/NewRooms.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"Collisionrm1","order":10,"path":"objects/Collisionrm1/Collisionrm1.yy",},
+    {"name":"Room8","order":3,"path":"rooms/Room8/Room8.yy",},
+    {"name":"Room9","order":4,"path":"rooms/Room9/Room9.yy",},
+    {"name":"Sprite63","order":1,"path":"sprites/Sprite63/Sprite63.yy",},
+    {"name":"Sprite64","order":5,"path":"sprites/Sprite64/Sprite64.yy",},
+    {"name":"Sprite65","order":6,"path":"sprites/Sprite65/Sprite65.yy",},
+    {"name":"Sprite66","order":9,"path":"sprites/Sprite66/Sprite66.yy",},
+    {"name":"Sprite67","order":11,"path":"sprites/Sprite67/Sprite67.yy",},
+    {"name":"TileSet6","order":2,"path":"tilesets/TileSet6/TileSet6.yy",},
+    {"name":"TileSet7","order":7,"path":"tilesets/TileSet7/TileSet7.yy",},
+    {"name":"TileSet8","order":8,"path":"tilesets/TileSet8/TileSet8.yy",},
+    {"name":"TileSet9","order":12,"path":"tilesets/TileSet9/TileSet9.yy",},
+  ],
 }

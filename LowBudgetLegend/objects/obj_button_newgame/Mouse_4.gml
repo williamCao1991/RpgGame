@@ -36,3 +36,5 @@ global.skip_loading = true;
 
 
 room_goto(rm_stage_1);
+
+layer_set_visible("TutorialLayer", true);

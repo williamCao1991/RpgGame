@@ -32,6 +32,9 @@
     {"name":"inst_53FA5505","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_4207054F","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_4E87F30","path":"rooms/rm_menu/rm_menu.yy",},
+    {"name":"inst_5720653","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_D7A4ECD","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_5DDA4B84","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[
