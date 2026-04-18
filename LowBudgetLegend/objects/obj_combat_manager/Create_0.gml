@@ -82,6 +82,23 @@ player_recover = function(_defense, _mag) {
     
 }
 
+//handles the player choosing charge. can only charge if queue is empty
+charge = function() {
+    _data = obj_combat_player.data;
+    added_eng = 3* obj_combat_player.data.mag;
+    if (ds_queue_empty(obj_combat_switcher.combat_queue)) {
+        if ((_data.eng + added_eng)>_data.eng_total) {
+            _data.eng = _data.eng_total;
+        } else {
+            _data.eng += added_eng;
+        }
+        enemy_turn = 1;
+        alarm[0] = 30;
+    } else {
+        exit;
+    }
+}
+
 //creates the ability to call a function from the queue
 funcall = function (call) {
     var args = call.args;
