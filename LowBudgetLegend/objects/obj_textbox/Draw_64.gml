@@ -69,12 +69,6 @@ if accept_key
                                          if (option_number > 0) {
         src_create_textbox(option_link_id[option_pos]);
     } 
-    // 2. If no options, unlock the player
-    else {
-        if (instance_exists(Obj_Player)) Obj_Player.current_talking = false;
-    }
-    
-    // 3. Destroy THIS current textbox so the new one can take over
     instance_destroy();
 }
               }
