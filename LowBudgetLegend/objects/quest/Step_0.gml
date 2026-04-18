@@ -34,7 +34,7 @@ var i = 0; repeat(ds_quest_number){
                             #endregion
                             
                             case quest.Loot:
-                                          if(room == rm_stage_1){
+                                          if(room == rm_stage_2){
 
                                                         if(point_distance(Obj_Player.x,Obj_Player.y, 500,500)){
                                                                       grid[# 1,i]+= 1;

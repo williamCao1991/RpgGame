@@ -31,8 +31,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"Sprite1",
-    "path":"sprites/Sprite1/Sprite1.yy",
+    "name":"bob_1",
+    "path":"sprites/bob_1/bob_1.yy",
   },
   "spriteMaskId":null,
   "visible":true,

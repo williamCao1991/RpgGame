@@ -66,26 +66,27 @@ if accept_key
                                           
                             }
                             else{
-                                          //link text for option
-                                          if option_number > 0
-                                          {
-                                                        src_create_textbox(option_link_id[option_pos]);
-                                          }
-                                          
-                                          
-                                          instance_destroy();
-                            }
+                                         if (option_number > 0) {
+        src_create_textbox(option_link_id[option_pos]);
+    } 
+    // 2. If no options, unlock the player
+    else {
+        if (instance_exists(Obj_Player)) Obj_Player.current_talking = false;
+    }
+    
+    // 3. Destroy THIS current textbox so the new one can take over
+    instance_destroy();
+}
               }
               
               //if not done skipping
               else
               {
                             draw_char = text_length[page]
-              }
+              } 
+
+
 }
-
-
-
 //---------------textbox initial values--------------------
 textb_img += text_img_spd;
 textb_spr_w = sprite_get_width(textb_spr);

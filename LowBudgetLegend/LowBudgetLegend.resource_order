@@ -1,13 +1,7 @@
 {
-<<<<<<< HEAD
-  "FolderOrderSettings":[
-    {"name":"quest_obj","order":1,"path":"folders/Objects/quest_obj.yy",},
-    {"name":"quest","order":1,"path":"folders/Scripts/quest.yy",},
-    {"name":"npc","order":1,"path":"folders/Sprites/npc.yy",},
-  ],
-  
+  "FolderOrderSettings":[],
   "ResourceOrderSettings":[
-    {"name":"obj_combat_queue","order":1,"path":"objects/obj_combat_queue/obj_combat_queue.yy",},
+    {"name":"obj_npc_2","order":1,"path":"objects/obj_npc_2/obj_npc_2.yy",},
+    {"name":"bob_1","order":1,"path":"sprites/bob_1/bob_1.yy",},
   ],
-
 }
