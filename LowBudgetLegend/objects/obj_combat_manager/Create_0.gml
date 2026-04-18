@@ -45,7 +45,7 @@ player_change_class = function(class_name) {
             break;
 
         case "knight":
-            global.player_class_stats = {atk:3, def:5, agi:2, mag:2};
+            global.player_class_stats = {atk:2, def:5, agi:2, mag:3};
             break;
 
         case "rogue":
