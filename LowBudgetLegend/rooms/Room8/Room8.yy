@@ -85,7 +85,7 @@
           -40,-2147483648,3,1288,1289,1290,-12,-2147483648,3,1388,1389,1390,-25,-2147483648,3,1338,1339,1340,-40,
           -2147483648,3,1338,1339,1340,-12,-2147483648,3,1288,1289,1290,-25,-2147483648,3,1388,1389,1390,-40,-2147483648,
           3,1388,1389,1390,-12,-2147483648,3,1338,1339,1340,-83,-2147483648,3,1388,1389,1390,-12,-2147483648,
-        ],"TileDataFormat":1,},"tilesetId":{"name":"TileSet6","path":"tilesets/TileSet6/TileSet6.yy",},"userdefinedDepth":false,"visible":true,"x":0,"y":0,},
+        ],"TileDataFormat":1,},"tilesetId":{"name":"TileSet6","path":"tilesets/TileSet6/TileSet6.yy",},"userdefinedDepth":false,"visible":false,"x":0,"y":0,},
     {"$GMRTileLayer":"","%Name":"Tiles_2","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Tiles_2","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":48,"SerialiseWidth":86,"TileCompressedData":[
           87,1196,1197,1196,1197,1196,1197,1196,1197,1196,1197,1196,1197,1196,1197,1196,1197,1196,1197,1196,1197,
           1196,1197,1196,1197,1196,1197,1196,1197,1196,1197,1196,1197,1196,1197,1196,1197,1196,1197,1196,1197,
