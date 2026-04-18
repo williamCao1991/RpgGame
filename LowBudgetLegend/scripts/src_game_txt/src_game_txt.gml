@@ -29,7 +29,7 @@ function src_game_txt(_text_id,_has_met =false)
                                           src_text("Ah....wait...is this what they call....fourth-wall breaking????");
                                           src_text("Well Whatever");
                                           src_text("Heres The Main Quest");
-                                          global.quest_array[@ 0,1] =1;
+                                          //global.quest_array[@ 0,1] =1;
                                           
                                           break;
                             case "bob -no":

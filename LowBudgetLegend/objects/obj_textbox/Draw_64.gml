@@ -10,7 +10,7 @@ var _w = display_get_gui_width();
 var _h = display_get_gui_height();
 display_set_gui_size(_w,_h);
 
-accept_key = keyboard_check_pressed(ord("E"));
+ accept_key = keyboard_check_pressed(ord("E"));
 
 
            

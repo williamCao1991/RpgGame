@@ -20,7 +20,7 @@
   ],
   "gridX":0,
   "gridY":0,
-  "height":20,
+  "height":271,
   "HTile":false,
   "layers":[
     {"$GMImageLayer":"","%Name":"8a47dc05-f7cc-4e1b-a7e0-12112356c419","blendMode":0,"displayName":"default","isLocked":false,"name":"8a47dc05-f7cc-4e1b-a7e0-12112356c419","opacity":100.0,"resourceType":"GMImageLayer","resourceVersion":"2.0","visible":true,},
@@ -33,10 +33,10 @@
     "guideColour":[4294902015,4294902015,4294902015,4294902015,],
     "highlightColour":1728023040,
     "highlightStyle":0,
-    "left":3,
+    "left":41,
     "resourceType":"GMNineSliceData",
     "resourceVersion":"2.0",
-    "right":3,
+    "right":41,
     "tileMode":[
       0,
       0,
@@ -123,5 +123,5 @@
   },
   "type":0,
   "VTile":false,
-  "width":20,
+  "width":271,
 }
