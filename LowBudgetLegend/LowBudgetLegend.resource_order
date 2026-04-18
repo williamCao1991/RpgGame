@@ -1,4 +1,6 @@
 {
   "FolderOrderSettings":[],
-  "ResourceOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"obj_combat_queue","order":1,"path":"objects/obj_combat_queue/obj_combat_queue.yy",},
+  ],
 }
