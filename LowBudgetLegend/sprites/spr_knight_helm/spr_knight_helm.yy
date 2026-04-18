@@ -44,8 +44,8 @@
   },
   "origin":4,
   "parent":{
-    "name":"Sprites",
-    "path":"folders/Sprites.yy",
+    "name":"Class_Sprites",
+    "path":"folders/Sprites/Class_Sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",
