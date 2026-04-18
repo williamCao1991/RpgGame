@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"quest_script",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"quest_script",
+  "parent":{
+    "name":"quest",
+    "path":"folders/Scripts/quest.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
