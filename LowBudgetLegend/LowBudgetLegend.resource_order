@@ -1,4 +1,8 @@
 {
-  "FolderOrderSettings":[],
+  "FolderOrderSettings":[
+    {"name":"quest_obj","order":1,"path":"folders/Objects/quest_obj.yy",},
+    {"name":"quest","order":1,"path":"folders/Scripts/quest.yy",},
+    {"name":"npc","order":1,"path":"folders/Sprites/npc.yy",},
+  ],
   "ResourceOrderSettings":[],
 }
