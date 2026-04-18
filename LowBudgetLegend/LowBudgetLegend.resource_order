@@ -29,7 +29,7 @@
     {"name":"Combat_Sprites","order":19,"path":"folders/Sprites/Combat_Sprites.yy",},
     {"name":"Map_Sprites","order":20,"path":"folders/Sprites/Map_Sprites.yy",},
     {"name":"spr_player_animation","order":21,"path":"folders/Sprites/spr_player_animation.yy",},
-  ],
+  ], 
   "ResourceOrderSettings":[
     {"name":"Classes","order":20,"path":"objects/Classes/Classes.yy",},
     {"name":"obj_combat_queue","order":22,"path":"objects/obj_combat_queue/obj_combat_queue.yy",},
