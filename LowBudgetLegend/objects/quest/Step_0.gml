@@ -1,4 +1,5 @@
 var grid = ds_quest;
+
 var i = 0; repeat(ds_quest_number){
               
               switch (i){
@@ -33,6 +34,15 @@ var i = 0; repeat(ds_quest_number){
                             #endregion
                             
                             case quest.Loot:
+                                          if(room == rm_stage_1){
+
+                                                        if(point_distance(Obj_Player.x,Obj_Player.y, 500,500)){
+                                                                      grid[# 1,i]+= 1;
+                                                                      jumpscare_active = true;
+                                                                      jumpscare_timer = 60;
+                                                                    
+                                                        }
+                                          }
                                           
                             break;
                             
@@ -44,3 +54,10 @@ var i = 0; repeat(ds_quest_number){
 
               i++
 }
+if (jumpscare_active) {
+    jumpscare_timer -= 1;
+    if (jumpscare_timer <= 0) {
+        jumpscare_active = false;
+    }
+}
+ 
