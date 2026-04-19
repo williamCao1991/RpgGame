@@ -48,5 +48,16 @@ switch (button_id)
 	case 10: // Setting page
 		layer_set_visible("SettingLayer", true);
 		break;
-		
+	
+	case 11: //Tutorial page back button
+		layer_set_visible("TutorialLayer", false);
+		break;
+	
+	case 12: //minus volume
+		global.game_volume -= 0.05;
+		break;
+	
+	case 13: //add volume
+		global.game_volume += 0.05;
+		break;
 }
