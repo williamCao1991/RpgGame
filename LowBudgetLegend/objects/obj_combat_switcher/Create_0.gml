@@ -4,33 +4,49 @@ enemy_data = [];
 combat_bg_frame = 0;
 original_room = rm_stage_1;
 
+// Create fresh queue on first creation
+combat_queue = ds_queue_create();
+
 // Handles the player attacking: stores damage, switches to enemy turn, and starts a delay using an alarm
-player_attack = function (_damage){
-    damage_to_enemy=_damage;
-    enemy_turn=1;
+player_attack = function(_damage) {
+    damage_to_enemy = _damage;
+    enemy_turn = 1;
     alarm[0] = 40;
 }
 
 // Handles the player recovering: stores hp recover, switches to enemy turn, & starts delay
 player_recover = function(_defense, _mag) {
-	var _data = obj_combat_player.data;
-	
-	// Check if player has enough energy for use and not at max hp, if not let user choose again.
-	if (_data.eng < 3) exit;
-	if (_data.hp >= data.hp_total) exit;
-	
-	recover_amount = _defense * _mag; // Calc hp to recover
-	_data.hp = min(_data.hp + recover_amount, _data.hp_total); // If recovered hp > max, cap at max hp.
-	_data.eng -= 3; // After recover, depelete eng by 3.
-	
-	enemy_turn = 1;
-	alarm[0] = 40;
+    var _data = obj_combat_player.data;
+
+    if (_data.eng < 3) exit;
+    if (_data.hp >= data.hp_total) exit;
+
+    recover_amount = _defense * _mag;
+    _data.hp = min(_data.hp + recover_amount, _data.hp_total);
+    _data.eng -= 3;
+
+    enemy_turn = 1;
+    alarm[0] = 40;
 }
 
-// combat is triggered, not just on first creation
+// Resets queue and state for a new encounter
+reset_for_encounter = function() {
+    // Cancel any pending destroy alarm
+    alarm[0] = -1;
+
+    // Clear and recreate the queue
+    if (ds_exists(combat_queue, ds_type_queue)) {
+        ds_queue_destroy(combat_queue);
+    }
+    combat_queue = ds_queue_create();
+}
+
+// Combat is triggered, not just on first creation
 build_encounter = function(_room) {
+    reset_for_encounter();
+
     original_room = _room;
-	global.combat_origin_room = _room;
+    global.combat_origin_room = _room;
 
     var _stage_data = scr_enemy_pools(_room);
     var _pool       = _stage_data.pool;
@@ -56,8 +72,9 @@ build_encounter = function(_room) {
             agi:      _t.agi,
             mag:      _t.mag,
             eng:      0,
-			eng_total: _t.mag * 3,
+            eng_total: _t.mag * 3,
             sprite:   _t.sprite,
+            is_boss:  false,
         });
     }
 };

@@ -1,18 +1,4 @@
 {
-  "FolderOrderSettings":[
-    {"name":"Enemy_Sprites","order":1,"path":"folders/Sprites/Enemy_Sprites.yy",},
-    {"name":"Enemy_Desert","order":1,"path":"folders/Sprites/Enemy_Sprites/Enemy_Desert.yy",},
-    {"name":"Enemy_Lava","order":3,"path":"folders/Sprites/Enemy_Sprites/Enemy_Lava.yy",},
-    {"name":"Enemy_Mushroom","order":2,"path":"folders/Sprites/Enemy_Sprites/Enemy_Mushroom.yy",},
-  ],
-  "ResourceOrderSettings":[
-    {"name":"scr_combat_utiils","order":2,"path":"scripts/scr_combat_utiils/scr_combat_utiils.yy",},
-    {"name":"scr_enemy_pools","order":1,"path":"scripts/scr_enemy_pools/scr_enemy_pools.yy",},
-    {"name":"spr_enemy_artificier","order":1,"path":"sprites/spr_enemy_artificier/spr_enemy_artificier.yy",},
-    {"name":"spr_enemy_bandit","order":2,"path":"sprites/spr_enemy_bandit/spr_enemy_bandit.yy",},
-    {"name":"spr_enemy_outcast","order":2,"path":"sprites/spr_enemy_outcast/spr_enemy_outcast.yy",},
-    {"name":"spr_enemy_snake","order":1,"path":"sprites/spr_enemy_snake/spr_enemy_snake.yy",},
-    {"name":"spr_enemy_sporeling","order":2,"path":"sprites/spr_enemy_sporeling/spr_enemy_sporeling.yy",},
-    {"name":"spr_enemy_undead","order":1,"path":"sprites/spr_enemy_undead/spr_enemy_undead.yy",},
-  ],
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[],
 }

@@ -1,13 +1,21 @@
+//initialize turn, damage, sprite, and queue delay
 enemy_turn = 0;
 damage_to_enemy = 0;
 attack_vfx_sprite = -1;
 current_attacker_index = 0;
 first_turn = true;
 
+processing_queue = false;
+queue_delay = 0;
+queue_delay_max = 10;
+
 // Handles the player attacking: stores damage, switches to enemy turn, and starts a delay using an alarm
 player_attack = function(_damage) {
-    damage_to_enemy = _damage;
-    enemy_turn = 1;
+    if obj_combat_player.data.eng > 1 {
+        damage_to_enemy += _damage;
+        obj_combat_player.data.eng -= 1;    
+    }
+    
 
     switch (global.player_class) {
         case "knight":
@@ -27,7 +35,7 @@ player_attack = function(_damage) {
             break;
     }
 
-    alarm[0] = 40;
+    
 };
 
 player_change_class = function(class_name) {
@@ -39,7 +47,7 @@ player_change_class = function(class_name) {
             break;
 
         case "knight":
-            global.player_class_stats = {atk:3, def:5, agi:2, mag:2};
+            global.player_class_stats = {atk:2, def:5, agi:2, mag:3};
             break;
 
         case "rogue":
@@ -73,17 +81,21 @@ player_recover = function(_defense, _mag) {
     _data.hp = min(_data.hp + recover_amount, _data.hp_total);
     _data.eng -= 3;
 
-    enemy_turn = 1;
-    alarm[0] = 40;
+    
 }
 
+// Begins the enemy turn: regen enemy energy, then kick off the attack chain via alarm[1]
 start_enemy_turn = function() {
+    if (alarm[2] > 0) exit; // combat is already ending, don't restart enemy turn
+    
     enemy_turn = 1;
 
     if (!first_turn) {
         var _enemies = obj_combat_enemy.data;
-        for (var _i = 0; _i < array_length(_enemies); _i++) {
-            if (_enemies[_i].hp > 0) _enemies[_i].eng = min(_enemies[_i].eng + _enemies[_i].mag, _enemies[_i].eng_total);
+        if (is_array(_enemies)) {
+            for (var _i = 0; _i < array_length(_enemies); _i++) {
+                if (_enemies[_i].hp > 0) _enemies[_i].eng = min(_enemies[_i].eng + _enemies[_i].mag, _enemies[_i].eng_total);
+            }
         }
     } else {
         first_turn = false;
@@ -92,3 +104,73 @@ start_enemy_turn = function() {
     current_attacker_index = find_next_living_enemy(0);
     alarm[1] = 60;
 };
+
+// Handles the player choosing charge. Can only charge if queue is empty.
+charge = function() {
+    if (!instance_exists(obj_combat_switcher)) exit;
+    
+    _data = obj_combat_player.data;
+    added_eng = 3 * obj_combat_player.data.mag;
+    if (ds_queue_empty(obj_combat_switcher.combat_queue)) {
+        if ((_data.eng + added_eng) > _data.eng_total) {
+            _data.eng = _data.eng_total;
+        } else {
+            _data.eng += added_eng;
+        }
+        enemy_turn = 1;
+        alarm[0] = 30;
+    } else {
+        exit;
+    }
+}
+
+// Creates the ability to call a function from the queue
+funcall = function(call) {
+    var args = call.args;
+    
+    switch (array_length(args)) {
+        case 0: call.func(); break;
+        case 1: call.func(args[0]); break;
+        case 2: call.func(args[0], args[1]); break;
+        case 3: call.func(args[0], args[1], args[2]); break;
+    }
+}
+
+// Gives the queue the ability to store functions
+enqueue_combat = function(_func, _args, _display) {
+	if (!instance_exists(obj_combat_switcher)) exit;
+	
+    var call = {
+        func: _func,
+        args: _args,
+        display: _display
+    }
+    
+    ds_queue_enqueue(obj_combat_switcher.combat_queue, call);
+}
+
+// Dequeues and calls each action in the queue
+empty_queue = function() {
+    processing_queue = true;
+    queue_delay = 0; 
+    if ((obj_combat_player.data.eng + obj_combat_player.data.mag) > obj_combat_player.data.eng_total) {
+        exit;
+    } else {
+        obj_combat_player.data.eng += obj_combat_player.data.mag;
+    }
+}
+
+// Checks if combat should end by seeing if either the player or all enemies have 0 or less HP
+check_for_end = function() {
+    var _edata = obj_combat_enemy.data;
+    // Boss (struct): check single hp
+    if (!is_array(_edata)) {
+        return (_edata.hp <= 0 || obj_combat_player.data.hp <= 0);
+    }
+    // Multi-enemy (array): check if all enemies are dead
+    var _all_dead = true;
+    for (var _i = 0; _i < array_length(_edata); _i++) {
+        if (_edata[_i].hp > 0) { _all_dead = false; break; }
+    }
+    return (_all_dead || obj_combat_player.data.hp <= 0);
+}
