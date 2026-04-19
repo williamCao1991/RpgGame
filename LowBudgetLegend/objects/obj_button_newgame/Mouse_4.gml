@@ -18,7 +18,6 @@ if (file_exists("save_data.json"))
 if (file_exists("save_data.json"))
 {
     file_delete("save_data.json");
-	layer_set_visible("Popup_SaveCheck",true);
 }
 
 
@@ -35,8 +34,7 @@ global.start_new_game = true;
 // Make sure no load script runs automatically
 global.skip_loading = true;
 
-if (!instance_exists(obj_controller)) {
-    instance_create_depth(0, 0, 0, obj_controller);
-}
 
 room_goto(rm_stage_1);
+
+layer_set_visible("TutorialLayer", true);

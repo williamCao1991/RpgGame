@@ -23,3 +23,5 @@ if (!instance_exists(obj_controller)) {
 
 // Go to first stage
 room_goto(rm_stage_1);
+
+layer_set_visible("TutorialLayer", true);

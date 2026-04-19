@@ -1,9 +1,10 @@
 // Check if either pause or settings UI is active
 var paused = layer_get_visible("PauseLayer2");
 var in_settings = layer_get_visible("SettingLayer");
+var tutorial = layer_get_visible("TutorialLayer");
 
 // If either is active, freeze the player
-if (paused || in_settings) {
+if (paused || in_settings || tutorial) {
     exit;
 }
 
