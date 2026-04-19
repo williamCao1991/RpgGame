@@ -15,6 +15,7 @@
     {"name":"inst_2BBD2AEF","path":"rooms/rm_stage_3/rm_stage_3.yy",},
     {"name":"inst_2BE4D99A","path":"rooms/rm_stage_3/rm_stage_3.yy",},
     {"name":"inst_38CC90FE","path":"rooms/rm_stage_3/rm_stage_3.yy",},
+    {"name":"inst_F204693","path":"rooms/rm_stage_3/rm_stage_3.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -30,6 +31,7 @@
         {"$GMRInstance":"v4","%Name":"inst_2BBD2AEF","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2BBD2AEF","objectId":{"name":"obj_rogue_part_1","path":"objects/obj_rogue_part_1/obj_rogue_part_1.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.094736844,"scaleY":0.094736844,"x":144.0,"y":548.0,},
         {"$GMRInstance":"v4","%Name":"inst_2BE4D99A","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_2BE4D99A","objectId":{"name":"obj_rogue_part_2","path":"objects/obj_rogue_part_2/obj_rogue_part_2.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.07368421,"scaleY":0.07368421,"x":608.0,"y":128.0,},
         {"$GMRInstance":"v4","%Name":"inst_38CC90FE","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_38CC90FE","objectId":{"name":"obj_rogue_part_3","path":"objects/obj_rogue_part_3/obj_rogue_part_3.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.07368421,"scaleY":0.07368421,"x":1088.0,"y":640.0,},
+        {"$GMRInstance":"v4","%Name":"inst_F204693","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_F204693","objectId":{"name":"obj_npc_3","path":"objects/obj_npc_3/obj_npc_3.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":928.0,"y":64.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRTileLayer":"","%Name":"Lava_Tiles_Col","depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Lava_Tiles_Col","properties":[],"resourceType":"GMRTileLayer","resourceVersion":"2.0","tiles":{"SerialiseHeight":46,"SerialiseWidth":80,"TileSerialiseData":[
           0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,
