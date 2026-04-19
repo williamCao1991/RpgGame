@@ -7,7 +7,7 @@ with (_tb) {
     // This calls  central function and passes the NPC's name
     page_number = 0;
     option_number = 0;          
-    src_game_txt(other.npc_name,global.npc_data.caseynpc2_met); 
+    src_game_txt(other.npc_name,global.npc_data.chester); 
     
     // Reset the setup so it calculates lengths for the new text
     setup = false; 
@@ -17,7 +17,7 @@ with (_tb) {
 
 //Clear the input so it doesn't close immediately
 io_clear();
-global.npc_data.caseynpc2_met = true;
+global.npc_data.chester = true;
 
 //Lock the player
 if (instance_exists(Obj_Player)) {

@@ -1,6 +1,5 @@
 draw_set_alpha(1);
 draw_set_colour(c_white);
-show_debug_message("Textbox exists at frame: " + string(get_timer()));
 
 
 
@@ -85,8 +84,6 @@ if accept_key
 textb_img += text_img_spd;
 textb_spr_w = sprite_get_width(textb_spr);
 textb_spr_h = sprite_get_height(textb_spr);
-show_debug_message("Sprite W: " + string(textb_spr_w) + " H: " + string(textb_spr_h));
-show_debug_message("tb_x: " + string(tb_x) + " tb_y: " + string(tb_y));
 
 //-------------------back of the textbox--------------------------
 draw_set_color(c_black);

@@ -1,10 +1,32 @@
-if (obj_combat_enemy.data.hp <= 0 && obj_combat_enemy.data.is_boss) {
-    global.boss_defeated = true;
+// Mark boss as defeated if applicable
+if (instance_exists(obj_combat_enemy)) {
+    var _edata = obj_combat_enemy.data;
+    if (!is_array(_edata) && variable_struct_exists(_edata, "is_boss") && _edata.is_boss && _edata.hp <= 0) {
+        global.boss_defeated = true;
+    }
 }
 
-// Resets player hp/energy the returns the game to the room where combat was initiated
-global.return_hp = obj_combat_player.data.hp;
-global.return_hp_total = obj_combat_player.data.hp_total;
-global.return_eng = obj_combat_player.data.eng;
+// Clamp player hp to 1 minimum before saving return state
+obj_combat_player.data.hp = max(1, obj_combat_player.data.hp);
+
+global.return_hp        = obj_combat_player.data.hp;
+global.return_hp_total  = obj_combat_player.data.hp_total;
+global.return_eng       = obj_combat_player.data.eng;
 global.return_eng_total = obj_combat_player.data.eng_total;
-room_goto(obj_combat_switcher.original_room);
+
+var _return_room = rm_stage_1; // safe fallback
+
+if (instance_exists(obj_combat_switcher)) {
+    _return_room = obj_combat_switcher.original_room;
+} else if (variable_global_exists("combat_origin_room")) {
+    _return_room = global.combat_origin_room;
+}
+
+// If returning to the boss room after a loss, reposition the player
+// away from the boss so the collision doesn't immediately re-trigger
+if (_return_room == rm_stage_4 && !global.boss_defeated) {
+    global.return_x = 1000;
+    global.return_y = 369;
+}
+
+room_goto(_return_room);

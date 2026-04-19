@@ -51,56 +51,48 @@ if (_hor != 0 or _ver != 0) {
     else if (sprite_index == spr_player_rear_view)  sprite_index = spr_player_back_idle;
 }
 
-// Random encounter logic (only increases while moving)
+// Random encounter logic (only increases while moving, never triggers in boss room)
 if (_hor != 0 || _ver != 0) {
     encounter_timer++;
     if (encounter_timer > 60) {
         encounter_timer = 0;
         if (room != rm_stage_4 && random(1) < 0.05) {
-            if (!instance_exists(obj_combat_switcher) && instance_exists(Obj_Enemy)) {
+            if (instance_exists(obj_combat_switcher)) {
+                // Switcher already exists (persistent), just rebuild for this room
+                obj_combat_switcher.build_encounter(room);
+            } else {
                 var _switcher = instance_create_depth(0, 0, 0, obj_combat_switcher);
+                _switcher.build_encounter(room);
                 _switcher.player_data = self;
-                _switcher.enemy_data = {
-                    hp: Obj_Enemy.hp,
-                    hp_total: Obj_Enemy.hp_total,
-                    enemy_atk: Obj_Enemy.enemy_atk,
-                };
-                _switcher.original_room = room;
-
-                global.return_x = x;
-                global.return_y = y;
-                global.return_hp = hp;
-                global.return_hp_total = hp_total;
-                global.return_eng = eng;
-                global.return_eng_total = eng_total;
-                global.return_room = room;
-
-                room_goto(rm_combat_1);
             }
+
+            global.return_x         = x;
+            global.return_y         = y;
+            global.return_hp        = hp;
+            global.return_hp_total  = hp_total;
+            global.return_eng       = eng;
+            global.return_eng_total = eng_total;
+            global.return_room      = room;
+            global.combat_origin_room = room;
+
+            room_goto(rm_combat_1);
         }
     }
 }
 
 
-//Npc Interactoin step
+// NPC Interaction step
 /* this can be copied into the main player obj once the player is done being configured */
 
 if (!instance_exists(obj_textbox)) {
     current_talking = false;
 }
-if (keyboard_check_pressed(ord("E"))){
-              if (current_talking == false){
-                            
-              var npc_obj = instance_place(x,y-1,obj_parent);
-              if (npc_obj != noone){
-                            
-                            with(npc_obj){event_user(0);}
-              }
-                 
-              }
-              }
 
-
-             
-              
-
+if (keyboard_check_pressed(ord("E"))) {
+    if (current_talking == false) {
+        var npc_obj = instance_place(x, y-1, obj_parent);
+        if (npc_obj != noone) {
+            with (npc_obj) { event_user(0); }
+        }
+    }
+}
