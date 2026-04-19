@@ -24,9 +24,12 @@ function src_option(_option,_link_id){
 //@param text_id
 function src_create_textbox(_text_id){
               //this is to create npc text boxes with the potential option
+              
               with (instance_create_depth(0,0,-99999,obj_textbox))
               {
-                src_game_txt(_text_id);
+                  
+        src_game_txt(_text_id);
+                
               }
 }
 
