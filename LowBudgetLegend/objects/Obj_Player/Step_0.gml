@@ -7,6 +7,11 @@ if (paused || in_settings) {
     exit;
 }
 
+//check if players has quest yet
+if (room == rm_stage_2 && obj_quest.ds_quest[# 1, quest.keys] =-1){
+              obj_quest.ds_quest[# 1, quest.keys] =0;
+}
+
 if (global.door_cooldown > 0) {
     global.door_cooldown -= 1;
 
@@ -81,11 +86,11 @@ if (_hor != 0 || _ver != 0) {
 if (!instance_exists(obj_textbox)) {
     current_talking = false;
 }
+
 if (keyboard_check_pressed(ord("E"))) {
     if (current_talking == false) {
-        var npc_obj = instance_place(x, y-1, obj_npc);
+        var npc_obj = instance_place(x, y-1, obj_parent);
         if (npc_obj != noone) {
-            current_talking = true;
             with (npc_obj) { event_user(0); }
         }
     }

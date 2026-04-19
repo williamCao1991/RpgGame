@@ -1,6 +1,5 @@
-//code test
-depth = 99999999;
 
+depth = 99999999;
 textbox_width = 1200;
 textbox_height = 200;
 border =  8;

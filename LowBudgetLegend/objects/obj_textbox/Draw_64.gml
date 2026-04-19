@@ -1,6 +1,5 @@
 draw_set_alpha(1);
 draw_set_colour(c_white);
-show_debug_message("Textbox exists at frame: " + string(get_timer()));
 
 
 
@@ -10,7 +9,7 @@ var _w = display_get_gui_width();
 var _h = display_get_gui_height();
 display_set_gui_size(_w,_h);
 
-accept_key = keyboard_check_pressed(ord("E"));
+ accept_key = keyboard_check_pressed(ord("E"));
 
 
            
@@ -66,32 +65,25 @@ if accept_key
                                           
                             }
                             else{
-                                          //link text for option
-                                          if option_number > 0
-                                          {
-                                                        src_create_textbox(option_link_id[option_pos]);
-                                          }
-                                          
-                                          
-                                          instance_destroy();
-                            }
+                                         if option_number > 0{
+        src_create_textbox(option_link_id[option_pos]);
+    } 
+    instance_destroy();
+}
               }
               
               //if not done skipping
               else
               {
                             draw_char = text_length[page]
-              }
+              } 
+
+
 }
-
-
-
 //---------------textbox initial values--------------------
 textb_img += text_img_spd;
 textb_spr_w = sprite_get_width(textb_spr);
 textb_spr_h = sprite_get_height(textb_spr);
-show_debug_message("Sprite W: " + string(textb_spr_w) + " H: " + string(textb_spr_h));
-show_debug_message("tb_x: " + string(tb_x) + " tb_y: " + string(tb_y));
 
 //-------------------back of the textbox--------------------------
 draw_set_color(c_black);
