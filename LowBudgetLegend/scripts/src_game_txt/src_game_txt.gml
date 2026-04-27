@@ -12,7 +12,7 @@ function src_game_txt(_text_id, _has_met = false)
     {
         case "bob":
             if (_has_met == false) {
-                src_text("Hello there stranger. You seem unsual for the area we are in right now... Are you from here?");
+                src_text("Hello there stranger. You seem unusual for the area we are in right now... Are you from here?");
                 src_option("No, Im from London WagWan G", "bob -no");
                 src_option("Yeah, I am from the place called LOW BUDGET LEGENDS", "bob-yes");
                 break;

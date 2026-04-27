@@ -90,9 +90,14 @@ if (!instance_exists(obj_textbox)) {
 
 if (keyboard_check_pressed(ord("E"))) {
     if (current_talking == false) {
-        var npc_obj = instance_place(x, y-1, obj_parent);
+              var _radius = 32; // Adjust this value for the size of your circle
+              var npc_obj = collision_circle(x, y, _radius, obj_parent, false, true);
         if (npc_obj != noone) {
-            with (npc_obj) { event_user(0); }
+            with (npc_obj) { event_user(0);
+              }
         }
+             
     }
+              
+              
 }
