@@ -25,3 +25,8 @@ if (scroll_needs_init)
 
     scroll_needs_init = false;
 }
+
+// Achievement ID 2: Unlocks when player reaches stage 2 for the first time
+if (room == rm_stage_2) {
+	scr_unlock_achievement(2);
+}

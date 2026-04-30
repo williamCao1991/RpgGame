@@ -20,6 +20,10 @@ function scr_save_game()
     ds_map_add(_map, "wizard_1", global.class_parts[? "wizard_1"]);
     ds_map_add(_map, "wizard_2", global.class_parts[? "wizard_2"]);
     ds_map_add(_map, "wizard_3", global.class_parts[? "wizard_3"]);
+	
+	ds_map_add(_map, "key_1", global.npc_data.key_1);
+	ds_map_add(_map, "key_2", global.npc_data.key_2);
+	ds_map_add(_map, "key_3", global.npc_data.key_3);
 
     // unlocked classes
     ds_map_add(_map, "knight_unlocked", global.class_unlocked.knight);
@@ -84,6 +88,10 @@ function scr_load_game()
     global.class_parts[? "wizard_1"] = _map[? "wizard_1"];
     global.class_parts[? "wizard_2"] = _map[? "wizard_2"];
     global.class_parts[? "wizard_3"] = _map[? "wizard_3"];
+	
+	if (ds_map_exists(_map, "key_1")) global.npc_data.key_1 = _map[? "key_1"];
+	if (ds_map_exists(_map, "key_2")) global.npc_data.key_2 = _map[? "key_2"];
+	if (ds_map_exists(_map, "key_3")) global.npc_data.key_3 = _map[? "key_3"];
 
     // unlocked classes
     global.class_unlocked.knight = _map[? "knight_unlocked"];

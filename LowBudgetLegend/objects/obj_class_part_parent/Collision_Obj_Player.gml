@@ -35,6 +35,7 @@ if (part_class == "rogue") {
 if (part_class == "wizard") {
     if (global.class_parts[? "wizard_1"] && global.class_parts[? "wizard_2"] && global.class_parts[? "wizard_3"]) {
         global.class_unlocked.wizard = true;
+		scr_unlock_achievement(3); // Achievement ID 3: Unlocks when the player gets all parts to wizard and the class unlocks
 
         var unlock_popup = instance_create_layer(x, y - 32, "Instances", obj_pickup_popup);
         unlock_popup.text = "WIZARD UNLOCKED!";
