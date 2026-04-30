@@ -26,7 +26,12 @@ switch (button_id)
 		break;
 	
 	case 6: // Continue game
-		layer_set_visible("PauseLayer", false);
+        if (layer_exists("PauseLayer") && layer_get_visible("PauseLayer")){
+            layer_set_visible("PauseLayer", false);
+        }
+        if (layer_exists("WinLayer") && layer_get_visible("WinLayer")){
+            layer_set_visible("WinLayer", false);
+        }
 		break;
 		
 	case 7: // Save Game
@@ -35,7 +40,13 @@ switch (button_id)
 	
 	case 8: // Exit game
 		// Hide the pause layer
-        layer_set_visible("PauseLayer", false);
+        if (layer_exists("PauseLayer") && layer_get_visible("PauseLayer")){
+            layer_set_visible("PauseLayer", false);
+        }
+        //hide the winlayer
+        if (layer_exists("WinLayer") && layer_get_visible("WinLayer")){
+            layer_set_visible("WinLayer", false);
+        }
 
         // Go to main menu room
         room_goto(rm_menu);

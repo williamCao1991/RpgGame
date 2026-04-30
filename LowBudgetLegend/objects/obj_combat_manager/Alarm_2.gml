@@ -3,6 +3,7 @@ if (instance_exists(obj_combat_enemy)) {
     var _edata = obj_combat_enemy.data;
     if (!is_array(_edata) && variable_struct_exists(_edata, "is_boss") && _edata.is_boss && _edata.hp <= 0) {
         global.boss_defeated = true;
+        layer_set_visible("WinLayer", true);
     }
 }
 
