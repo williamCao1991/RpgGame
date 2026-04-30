@@ -36,9 +36,9 @@ apply_class_change = function() {
             break;
 
         default:
-            sprite_index = spr_player_placeholder;
-            image_xscale = 1;
-            image_yscale = 1;
+            sprite_index = spr_player_front_idle;
+            image_xscale = .08;
+            image_yscale = .08;
             break;
     }
 };
