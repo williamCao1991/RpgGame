@@ -34,17 +34,12 @@ switch (button_id)
 		break;
 	
 	case 8: // Exit game
-		// Hide the pause layer
-        layer_set_visible("PauseLayer", false);
-
-        // Go to main menu room
-        room_goto(rm_menu);
+		layer_set_visible("PauseLayer", false);
+		room_goto(rm_menu);
 		break;
 	
 	case 9: // Achievement page
 		global.previous_room = room;
-		global.pre_achievements_x = Obj_Player.x;
-		global.pre_achievements_y = Obj_Player.y;
 		room_goto(rm_achievements_page);
 		break;
 	

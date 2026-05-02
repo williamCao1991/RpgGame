@@ -76,6 +76,10 @@ if (!variable_global_exists("combat_origin_room")) {
     global.combat_origin_room = rm_stage_1;
 }
 
+if (!instance_exists(obj_quest)) {
+    instance_create_depth(0, 0, 0, obj_quest);
+}
+
 // local controller vars
 scrollY = 0;
 scrollTop = 0;
@@ -88,4 +92,4 @@ scr_scrollable_set_Last_Item_Position(id, 1046);
 
 
 // leave this disabled for now unless you want save-loading on startup
-// scr_load_game();
+scr_load_globals_only();

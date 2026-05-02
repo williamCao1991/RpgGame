@@ -11,8 +11,8 @@ if (file_exists("save_data.json")) {
 }
 
 // No save file exists — start fresh immediately
-global.load_x             = 0;
-global.load_y             = 0;
+global.load_x = undefined;
+global.load_y = undefined;
 global.is_loading_game    = false;
 global.has_saved          = false;
 global.start_new_game     = true;

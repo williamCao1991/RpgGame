@@ -54,5 +54,13 @@ if (!instance_exists(obj_controller)) {
     instance_create_depth(0, 0, 0, obj_controller);
 }
 
+global.return_room      = undefined;
+global.return_x         = undefined;
+global.return_y         = undefined;
+global.return_hp        = undefined;
+global.return_hp_total  = undefined;
+global.return_eng       = undefined;
+global.return_eng_total = undefined;
+
 room_goto(rm_stage_1);
 // Note: TutorialLayer should be shown in rm_stage_1's Room Start, not here
