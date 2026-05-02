@@ -16,10 +16,27 @@ function src_game_txt(_text_id, _has_met = false)
                 src_option("No, Im from London WagWan G", "bob -no");
                 src_option("Yeah, I am from the place called LOW BUDGET LEGENDS", "bob-yes");
                 break;
-            } else {
-                src_text("Shoo....go away now...do your job and or whatever you came here to do");
+            } else if(obj_quest.ds_quest[#1, quest.keys] = 0){
+                src_text("You still want something?");
+                src_text("Fine Heres a key or whatever. Found it while using the restroom.");
+               src_text("Shoo....go away now...do your job and or whatever you came here to do");
+             
+              
+               obj_quest.ds_quest[# 1, quest.keys] = 1;
+              instance_destroy(obj_boss_key_2);
+              global.boss_unlock = min(global.boss_unlock + 1, 3);
+
+var popup = instance_create_layer(x, y - 3, "Instances", obj_pickup_popup);
+popup.text = "KEYS " + string(global.boss_unlock) + "/3";
+popup.text_color = c_yellow;
+              break;
+}
+              else
+                            src_text("leave me be and do what needs to be done.")
+              
                 break;
-            }
+
+            
 
         case "bob-yes":
             src_text("Ah....wait...is this what they call....fourth-wall breaking????");
