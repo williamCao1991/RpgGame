@@ -19,7 +19,7 @@ function src_game_txt(_text_id, _has_met = false)
             } else if(obj_quest.ds_quest[#1, quest.keys] = 0){
                 src_text("You still want something?");
                 src_text("Fine Heres a key or whatever. Found it while using the restroom.");
-               src_text("Shoo....go away now...do your job and or whatever you came here to do");
+               src_text("Shoo....go away now...do your job or whatever you came here to do");
              
               
                obj_quest.ds_quest[# 1, quest.keys] = 1;
@@ -60,9 +60,11 @@ popup.text_color = c_yellow;
                 if (global.npc_data.caseop1) {
                     src_text("Screw off Dude");
                 } else {
-                    if (obj_quest.ds_quest[# 1, quest.Loot] == 1) {
+                    if ((obj_quest.ds_quest[# 1, quest.Loot] == 1 && global.npc_data.caseop2 = true) || obj_quest.ds_quest[#1, quest.Loot] == -1){
                         src_text("THANK YOU");
                         src_text("Now I CAN FINALLY PLAY FORNITE");
+                            global.npc_data.caseop3 = true;
+                            
                         break;
                     }
                     src_text("did you find it yet?");
@@ -91,10 +93,23 @@ popup.text_color = c_yellow;
                 src_text("Oh. A visitor. It has been a while.");
                 src_option("Who are you?", "chester-who");
                 src_option("I'll leave you alone.", "chester-leave");
-            } else {
+            } else if (global.boss_defeated = true){
+                src_text("I see you defeated the Calamity that Plagues the world....");
+                src_text("I guess I can entrust you with one thing.");
+                src_text("In this city of flames...I have a daughter....Christine");
+                src_text("Shes stuck in this...horror and I can't help her.");
+                src_text("Please do me this favor as a worrying Father and I shall assist you in the next stage.");
+                src_option("I mean whats one more damsel I can save hurt me?","chester-accepted");
+                src_option("Im sorry but I feel too tired","chester-denied");
+              break;
+              
+}
+              
+              
+              else if (true){
                 src_text("You again. Good to see you are still standing.");
             }
-            break;
+            
 
         case "chester-who":
             src_text("Chester. That is all you need to know for now.");
@@ -103,6 +118,12 @@ popup.text_color = c_yellow;
 
         case "chester-leave":
             src_text("Wise choice. For now.");
-            break;
+            break;   
+       case "chester-accepted":
+              src_game_txt("Thank you merciful Warrior, I pray for your return with my daughter");
+              
+              break;
+       case "chester-denied":
+              src_text("...That is fine traveler....Be on your way");
     }
 }

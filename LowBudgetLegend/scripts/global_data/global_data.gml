@@ -4,7 +4,11 @@ global.npc_data = {
     caseynpc2_met: false,
     caseop1: false,
     caseop2: false,
-    chester: false
+    caseop3:false,
+    
+    chester: false,
+    chesteracpt: false,
+    chesterdenied: false
 }
 
 global.boss_defeated = false;
