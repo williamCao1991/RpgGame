@@ -47,6 +47,10 @@ switch (button_id)
         if (layer_exists("WinLayer") && layer_get_visible("WinLayer")){
             layer_set_visible("WinLayer", false);
         }
+        //hide the lose layer
+        if (layer_exists("LoseLayer") && layer_get_visible("LoseLayer")){
+            layer_set_visible("LoseLayer", false);
+        }
 
         // Go to main menu room
         room_goto(rm_menu);
@@ -71,4 +75,9 @@ switch (button_id)
 	case 13: //add volume
 		global.game_volume += 0.05;
 		break;
+    
+    case 14: //load game
+        scr_load_game();
+        layer_set_visible("LoseLayer", false);
+        break;
 }

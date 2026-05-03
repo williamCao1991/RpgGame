@@ -7,7 +7,9 @@ if (instance_exists(obj_combat_enemy)) {
     }
 }
 
-// Clamp player hp to 1 minimum before saving return state
+
+if obj_combat_player.data.hp > 0{
+    // Clamp player hp to 1 minimum before saving return state
 obj_combat_player.data.hp = max(1, obj_combat_player.data.hp);
 
 global.return_hp        = obj_combat_player.data.hp;
@@ -31,3 +33,6 @@ if (_return_room == rm_stage_4 && !global.boss_defeated) {
 }
 
 room_goto(_return_room);
+} else {
+    layer_set_visible("LoseLayer", true)
+}
