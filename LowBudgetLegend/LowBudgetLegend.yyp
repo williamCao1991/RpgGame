@@ -155,6 +155,7 @@
     {"id":{"name":"src_game_txt","path":"scripts/src_game_txt/src_game_txt.yy",},},
     {"id":{"name":"txt","path":"scripts/txt/txt.yy",},},
     {"id":{"name":"BackgroundMusic","path":"sounds/BackgroundMusic/BackgroundMusic.yy",},},
+    {"id":{"name":"Daddynite","path":"sounds/Daddynite/Daddynite.yy",},},
     {"id":{"name":"HurtSFX","path":"sounds/HurtSFX/HurtSFX.yy",},},
     {"id":{"name":"arrow","path":"sprites/arrow/arrow.yy",},},
     {"id":{"name":"bob_1","path":"sprites/bob_1/bob_1.yy",},},
