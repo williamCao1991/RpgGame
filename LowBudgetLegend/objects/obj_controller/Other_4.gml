@@ -25,3 +25,25 @@ if (scroll_needs_init)
 
     scroll_needs_init = false;
 }
+
+// Achievement ID 2: Unlocks when player reaches stage 2 for the first time
+if (room == rm_stage_2) {
+	scr_unlock_achievement(2);
+}
+
+// Destroy persistent objects when returning to main menu
+if (room == rm_menu) {
+    if (instance_exists(Obj_Player)) {
+        instance_destroy(Obj_Player);
+    }
+    if (instance_exists(obj_quest)) {
+        instance_destroy(obj_quest);
+    }
+}
+
+// Ensure obj_quest exists in all stage rooms
+if (room == rm_stage_1 || room == rm_stage_2 || room == rm_stage_3 || room == rm_stage_4) {
+    if (!instance_exists(obj_quest)) {
+        instance_create_depth(0, 0, 0, obj_quest);
+    }
+}
