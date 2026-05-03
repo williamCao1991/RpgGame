@@ -10,6 +10,7 @@ if (paused || in_settings || tutorial) {
     exit;
 }
 
+
 //check if players has quest yet
 if (room == rm_stage_2 && instance_exists(obj_quest) && obj_quest.ds_quest[# 1, quest.keys] == -1) {
               obj_quest.ds_quest[# 1, quest.keys] =0;
@@ -29,6 +30,13 @@ var _ver = keyboard_check(ord("S")) - keyboard_check(ord("W"));
 
 
 // Movement and collision
+
+if( current_talking= true){
+              //to help STOP the npc
+            _hor = 0;
+            _ver =0;   
+}
+
 if (_hor != 0) {
     if (!place_meeting(x + _hor * move_speed, y, obj_col_parent)) {
         x += _hor * move_speed;
@@ -39,6 +47,7 @@ if (_ver != 0) {
         y += _ver * move_speed;
     }
 }
+
 
 // Animation
 if (_hor != 0 or _ver != 0) {
@@ -92,9 +101,14 @@ if (!instance_exists(obj_textbox)) {
 
 if (keyboard_check_pressed(ord("E"))) {
     if (current_talking == false) {
-        var npc_obj = instance_place(x, y-1, obj_parent);
+              var _radius = 32; // Adjust this value for the size of your circle
+              var npc_obj = collision_circle(x, y, _radius, obj_parent, false, true);
         if (npc_obj != noone) {
-            with (npc_obj) { event_user(0); }
+            with (npc_obj) { event_user(0);
+              }
         }
+             
     }
+              
+              
 }
