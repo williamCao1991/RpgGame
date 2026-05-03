@@ -37,6 +37,7 @@
     {"name":"rm_combat_4","order":1,"path":"rooms/rm_combat_4/rm_combat_4.yy",},
     {"name":"Room8","order":3,"path":"rooms/Room8/Room8.yy",},
     {"name":"Room9","order":4,"path":"rooms/Room9/Room9.yy",},
+    {"name":"Daddynite","order":1,"path":"sounds/Daddynite/Daddynite.yy",},
     {"name":"arrow","order":3,"path":"sprites/arrow/arrow.yy",},
     {"name":"bob_1","order":1,"path":"sprites/bob_1/bob_1.yy",},
     {"name":"casey","order":3,"path":"sprites/casey/casey.yy",},
@@ -62,6 +63,6 @@
     {"name":"TileSet6","order":2,"path":"tilesets/TileSet6/TileSet6.yy",},
     {"name":"TileSet7","order":7,"path":"tilesets/TileSet7/TileSet7.yy",},
     {"name":"TileSet8","order":8,"path":"tilesets/TileSet8/TileSet8.yy",},
-    {"name":"TileSet9","order":12,"path":"tilesets/TileSet9/TileSet9.yy",},
-  ],
+    {"name":"TileSet9","order":12,"path":"tilesets/TileSet9/TileSet9.yy",}
+  ]
 }
