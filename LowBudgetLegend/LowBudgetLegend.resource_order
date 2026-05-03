@@ -63,6 +63,6 @@
     {"name":"TileSet6","order":2,"path":"tilesets/TileSet6/TileSet6.yy",},
     {"name":"TileSet7","order":7,"path":"tilesets/TileSet7/TileSet7.yy",},
     {"name":"TileSet8","order":8,"path":"tilesets/TileSet8/TileSet8.yy",},
-    {"name":"TileSet9","order":12,"path":"tilesets/TileSet9/TileSet9.yy",},
-  ],
+    {"name":"TileSet9","order":12,"path":"tilesets/TileSet9/TileSet9.yy",}
+  ]
 }
