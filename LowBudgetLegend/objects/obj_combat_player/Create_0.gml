@@ -37,8 +37,8 @@ apply_class_change = function() {
 
         default:
             sprite_index = spr_player_front_idle;
-            image_xscale = .08;
-            image_yscale = .08;
+            image_xscale = 0.08;
+            image_yscale = 0.08;
             break;
     }
 };
