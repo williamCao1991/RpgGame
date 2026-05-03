@@ -1,3 +1,8 @@
+if (instance_number(obj_quest) > 1) {
+    instance_destroy();
+    exit;
+}
+
 enum quest{
               keys,
               Loot,
