@@ -77,7 +77,11 @@ switch (button_id)
 		break;
     
     case 14: //load game
-        scr_load_game();
-        layer_set_visible("LoseLayer", false);
+        if (file_exists("save_data.json")){
+            scr_load_game();
+            layer_set_visible("LoseLayer", false);
+        } else {
+            exit;
+        }
         break;
 }
