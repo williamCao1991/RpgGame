@@ -41,8 +41,74 @@ var i = 0; repeat(ds_quest_number){
     // This debug message will tell you if the switch is even reaching this case
     // show_debug_message("Loot Logic Active - Stage: " + string(grid[# 1, i]));
 
+<<<<<<< Updated upstream
     switch(grid[# 1, i]) {
         case -1: 
+=======
+    switch (i){
+
+        #region Finding all Keys
+        case quest.keys:
+            switch (grid[# 1,i]) {
+                case -1: 
+                    break;
+
+                case 0:
+                    if (global.boss_unlock == 1) {
+                        grid[#1,i] += 1;
+                    }
+                    break;
+
+                case 1:
+                    if (global.boss_unlock == 2) {
+                        grid[#1,i] += 1;
+                    }
+                    break;
+
+                case 2:
+                    if (global.boss_unlock == 3) {
+                        grid[#1,i] += 1;
+                    }
+                    break;
+
+                case 3:
+                    if (global.boss_defeated) {
+                        grid[#1,i] = -1;
+                    }
+                    break;
+            }
+        break;
+        #endregion
+
+
+        case quest.Loot:
+            switch(grid[# 1, i]) {
+
+                case -1:
+                    break;
+
+                case 0:
+                    if (room == rm_stage_2) {
+                        if (point_distance(Obj_Player.x, Obj_Player.y, 31, 700) < 40) {
+                            jumpscare_active = true;
+                            jumpscare_timer = 60;
+                            playAudio(-1, Daddynite);
+                            grid[# 1, i] = 1;
+                        }
+                    }
+                    break;
+
+                case 1:
+                    if (global.npc_data.caseop3) {
+                        grid[# 1, i] = -1;
+                    }
+                    break;
+            }
+        break;
+
+
+        case quest.Rogue:
+>>>>>>> Stashed changes
             break;
 
         case 0:
