@@ -1,7 +1,7 @@
 {
   "$GMRoom":"v1",
   "%Name":"rm_menu",
-  "creationCodeFile":"",
+  "creationCodeFile":"rooms/rm_menu/RoomCreationCode.gml",
   "inheritCode":false,
   "inheritCreationOrder":false,
   "inheritLayers":false,
@@ -35,6 +35,10 @@
     {"name":"inst_5720653","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_D7A4ECD","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_5DDA4B84","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_3EE3C820","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_3D2CEC9F","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_69F6DC2A","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_6BCDBDCC","path":"roomui/RoomUI/RoomUI.yy",},
   ],
   "isDnd":false,
   "layers":[

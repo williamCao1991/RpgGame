@@ -1,3 +1,5 @@
+if (global.player_input_disabled) exit;
+
 // Check if either pause or settings UI is active
 var paused = layer_get_visible("PauseLayer2");
 var in_settings = layer_get_visible("SettingLayer");
@@ -10,7 +12,7 @@ if (paused || in_settings || tutorial) {
 
 
 //check if players has quest yet
-if (room == rm_stage_2 && obj_quest.ds_quest[# 1, quest.keys] =-1){
+if (room == rm_stage_2 && instance_exists(obj_quest) && obj_quest.ds_quest[# 1, quest.keys] == -1) {
               obj_quest.ds_quest[# 1, quest.keys] =0;
 }
 
