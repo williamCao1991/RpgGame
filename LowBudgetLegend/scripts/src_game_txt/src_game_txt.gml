@@ -23,7 +23,9 @@ function src_game_txt(_text_id, _has_met = false)
              
               
                obj_quest.ds_quest[# 1, quest.keys] = 1;
+              if(obj_boss_key_2){
               instance_destroy(obj_boss_key_2);
+              }
               global.boss_unlock = min(global.boss_unlock + 1, 3);
 
 var popup = instance_create_layer(x, y - 3, "Instances", obj_pickup_popup);
