@@ -62,7 +62,7 @@ if (is_array(_enemies)) {
 
             switch (global.player_class) {
                 case "knight":
-                    _enemy_damage = _cataclysm_damage * 0.6;
+                    _enemy_damage = _cataclysm_damage;
                     break;
 
                 case "rogue":
