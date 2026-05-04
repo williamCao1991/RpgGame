@@ -3,12 +3,13 @@ if (instance_exists(obj_combat_enemy)) {
     var _edata = obj_combat_enemy.data;
     if (!is_array(_edata) && variable_struct_exists(_edata, "is_boss") && _edata.is_boss && _edata.hp <= 0) {
         global.boss_defeated = true;
-		scr_unlock_achievement(4); // Achievement ID 4: Unlocks when a boss is defeated
+        layer_set_visible("WinLayer", true);
     }
 }
 
 
-// Clamp player hp to 1 minimum before saving return state
+if obj_combat_player.data.hp > 0{
+    // Clamp player hp to 1 minimum before saving return state
 obj_combat_player.data.hp = max(1, obj_combat_player.data.hp);
 
 global.return_hp        = obj_combat_player.data.hp;
@@ -31,11 +32,7 @@ if (_return_room == rm_stage_4 && !global.boss_defeated) {
     global.return_y = 369;
 }
 
-// Unlock first kill achievement if combat was against normal enemies
-if (is_array(obj_combat_enemy.data)) {
-    global.achievements_unlocked[0] = true;
-}
-
-global.pending_save_on_return = true;  // flag to save once back in the stage
-
 room_goto(_return_room);
+} else {
+    layer_set_visible("LoseLayer", true)
+}
