@@ -96,7 +96,8 @@ popup.text_color = c_yellow;
                 src_option("Who are you?", "chester-who");
                 src_option("I'll leave you alone.", "chester-leave");
               
-            }             if(global.npc_data.chesteracpt){
+            }  else{       
+               if(global.npc_data.chesteracpt){
 src_game_txt("Traveler!");
 src_game_txt("Any Good News Yet?");
 break;
@@ -119,7 +120,7 @@ break;
              
                 src_text("You again. Good to see you are still standing.");
               break;
-            
+}
 
         case "chester-who":
             src_text("Chester. That is all you need to know for now.");
