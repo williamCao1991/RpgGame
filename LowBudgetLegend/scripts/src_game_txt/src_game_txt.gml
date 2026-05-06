@@ -95,7 +95,16 @@ popup.text_color = c_yellow;
                 src_text("Oh. A visitor. It has been a while.");
                 src_option("Who are you?", "chester-who");
                 src_option("I'll leave you alone.", "chester-leave");
-            } else if (global.boss_defeated = true){
+              
+            }             if(global.npc_data.chesteracpt){
+src_game_txt("Traveler!");
+src_game_txt("Any Good News Yet?");
+break;
+} if(global.npc_data.chesterdenied){
+src_game_txt("Hello Traveler");
+break;
+}
+              /*if (global.boss_defeated = true){
                 src_text("I see you defeated the Calamity that Plagues the world....");
                 src_text("I guess I can entrust you with one thing.");
                 src_text("In this city of flames...I have a daughter....Christine");
@@ -103,14 +112,13 @@ popup.text_color = c_yellow;
                 src_text("Please do me this favor as a worrying Father and I shall assist you in the next stage.");
                 src_option("I mean whats one more damsel I can save hurt me?","chester-accepted");
                 src_option("Im sorry but I feel too tired","chester-denied");
-              break;
+              break;}*/
+
+
               
-}
-              
-              
-              else if (true){
+             
                 src_text("You again. Good to see you are still standing.");
-            }
+              break;
             
 
         case "chester-who":
@@ -127,9 +135,11 @@ popup.text_color = c_yellow;
               src_game_txt("Please Find Her.")
               src_game_txt("Thank you merciful Warrior, I pray for your return with my daughter");
               obj_quest.ds_quest[#1, quest.daughter] =0;
+              global.npc_data.chesteracpt = true;
               
               break;
        case "chester-denied":
               src_text("...That is fine traveler....Be on your way");
+              global.npc_data.chesterdenied = true;
     }
 }
