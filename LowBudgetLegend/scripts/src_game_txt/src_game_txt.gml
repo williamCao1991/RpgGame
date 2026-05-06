@@ -122,7 +122,11 @@ popup.text_color = c_yellow;
             src_text("Wise choice. For now.");
             break;   
        case "chester-accepted":
+              src_game_txt("Grace be upon you. My daughter is in one of the ruin cities around here.");
+              src_game_txt("She is lost...and...Something is holding her");
+              src_game_txt("Please Find Her.")
               src_game_txt("Thank you merciful Warrior, I pray for your return with my daughter");
+              obj_quest.ds_quest[#1, quest.daughter] =0;
               
               break;
        case "chester-denied":
