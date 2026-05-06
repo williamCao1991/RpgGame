@@ -12,7 +12,7 @@ enum quest{
               
 }
 var quest_array = [
-              ["Find All the Keys",-1,["Find Desert Key","Find Mushroom Key","Find Ruin Key","Now Its Time to fight the final enemy,Calamity Defeated"]
+              ["Find All the Keys",-1,["Find Desert Key","Find Mushroom Key","Find Ruin Key","Now Its Time to fight the final enemy"]
               ,"Find all the keys to have the Requirements to Defeat the Scorn Of This World"],
               ["Rare Loot?",-1,["Find the Golden Scar","RETURN THE GLORIOUS LOOT"],"A Mythical weapon that is foretold in rumors"],
               ["Unlock The Rogue Class",-1,["Find The First Part","Find the Second Part","Find the Final Part"],"Find the three sacred gear to save the one true light"]
