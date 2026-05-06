@@ -352,3 +352,14 @@
 | Expected Results | Achievements are reset to locked state. |
 | Actual Results | (Test Pending/Failing - Based on TC-02/03 logic) |
 | **Pass / Fail** | **Fail** |
+ 
+
+
+| Field | Details | 
+|---|---| 
+| ** TC-06** | Selecting the back button in the achievements page will always return the player to the previous room, and in the previous state the player was in during gameplay. | 
+| Preconditions | Must be at any point in the game or in a room which can access the achievements page; If in gameplay, user must pause to enter the achievement page. | 
+| Steps | 1. If in gameplay, user esc’s to pause <br> 2. Left click to enter the achievements page <br> 3. In the achievements page, left click the back button | 
+| Expected Results | After selecting the back button, the user is automatically returned to the previous room. If they are at any stage during gameplay, they are returned to the exact location in the stage with the same player stats/item collects. | 
+| Actual Results | After selecting the back button, the user is returned to the first stage (the stage the user was in before pausing), they are returned to the exact position in the stage, with the same stats, items collected, and progress completed during the pause. |
+| **Pass / Fail ** | **Pass** | 
