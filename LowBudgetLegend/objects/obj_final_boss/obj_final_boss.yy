@@ -9,8 +9,8 @@
   "name":"obj_final_boss",
   "overriddenProperties":[],
   "parent":{
-    "name":"Objects",
-    "path":"folders/Objects.yy",
+    "name":"obj_combat_folder",
+    "path":"folders/Objects/obj_combat_folder.yy",
   },
   "parentObjectId":null,
   "persistent":false,

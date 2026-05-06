@@ -1,5 +1,5 @@
 // Check if the current room is one where pausing is allowed
-var can_pause = (room == rm_combat_1 || room == rm_stage_1 || room == rm_stage_2 || room == rm_stage_3);
+var can_pause = (room == rm_combat_1 || room == rm_stage_1 || room == rm_stage_2 || room == rm_stage_3|| room == rm_stage_4);
 
 // Check layers safely — only call layer_get_visible if the layer exists
 var in_settings = layer_exists("SettingLayer") && layer_get_visible("SettingLayer");

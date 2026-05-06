@@ -10,7 +10,6 @@ apply_class_change = function() {
 
     atk = global.player_class_stats.atk;
     def = global.player_class_stats.def;
-    agi = global.player_class_stats.agi;
     mag = global.player_class_stats.mag;
 
     data.hp_total = 10 + 10 * def;
@@ -36,9 +35,9 @@ apply_class_change = function() {
             break;
 
         default:
-            sprite_index = spr_player_placeholder;
-            image_xscale = 1;
-            image_yscale = 1;
+            sprite_index = spr_player_front_idle;
+            image_xscale = 0.08;
+            image_yscale = 0.08;
             break;
     }
 };
