@@ -65,7 +65,7 @@ if (_hor != 0 or _ver != 0) {
 // Random encounter logic (only increases while moving, never triggers in boss room)
 if (_hor != 0 || _ver != 0) {
     encounter_timer++;
-    if (encounter_timer > 60) {
+    if (encounter_timer > 60000) {
         encounter_timer = 0;
         if (room != rm_stage_4 && random(1) < 0.05) {
             if (instance_exists(obj_combat_switcher)) {
